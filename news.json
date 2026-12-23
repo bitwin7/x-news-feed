@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T06:08:49+08:00",
+  "updated_at": "2026-12-24T07:13:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -43,7 +43,7 @@
       "impact": "bullish",
       "summary": "AI股反弹带动纳指100涨1.1%，标普创三周新高",
       "author": "@KobeissiLetter",
-      "engagement": "1.3k赞",
+      "engagement": "1.9k赞",
       "posted_at": "2026-12-24T05:04:32+08:00",
       "url": "https://x.com/KobeissiLetter/status/2135844027501056008"
     },
@@ -54,7 +54,7 @@
       "impact": "neutral",
       "summary": "美11月PCE同比3.8%，核心升至3.4%超预期",
       "author": "@KobeissiLetter",
-      "engagement": "3.6k赞",
+      "engagement": "3.7k赞",
       "posted_at": "2026-12-23T21:33:35+08:00",
       "url": "https://x.com/KobeissiLetter/status/2135730539675996460"
     },
@@ -72,27 +72,16 @@
     {
       "id": "20261224-04",
       "category": "geopolitics",
-      "tag": "稀土",
-      "impact": "bullish",
-      "summary": "路透独家：因美芯片法案博弈，中国考虑扩大稀土出口限制",
-      "author": "@Reuters",
-      "engagement": "199赞",
-      "posted_at": "2026-12-23T19:30:20+08:00",
-      "url": "https://x.com/Reuters/status/2135699522269413761"
+      "tag": "芯片",
+      "impact": "neutral",
+      "summary": "彭博：特朗普暗示或否决对华芯片出口限制法案",
+      "author": "@business",
+      "engagement": "9赞",
+      "posted_at": "2026-12-24T06:54:04+08:00",
+      "url": "https://x.com/business/status/2135871588901826657"
     },
     {
       "id": "20261224-05",
-      "category": "geopolitics",
-      "tag": "俄乌",
-      "impact": "neutral",
-      "summary": "SpaceX确认限制乌克兰星链网速，影响无人机行动",
-      "author": "@DeItaone",
-      "engagement": "232赞",
-      "posted_at": "2026-12-24T03:10:05+08:00",
-      "url": "https://x.com/DeItaone/status/2135815224867385568"
-    },
-    {
-      "id": "20261224-06",
       "category": "geopolitics",
       "tag": "古巴",
       "impact": "risk",
@@ -103,13 +92,24 @@
       "url": "https://x.com/zerohedge/status/2135778964232691882"
     },
     {
+      "id": "20261224-06",
+      "category": "ai",
+      "tag": "AI芯片",
+      "impact": "bullish",
+      "summary": "SK海力士拟投100亿美元设立AI与芯片基金",
+      "author": "@business",
+      "engagement": "1赞",
+      "posted_at": "2026-12-24T07:06:04+08:00",
+      "url": "https://x.com/business/status/2135874608909652302"
+    },
+    {
       "id": "20261224-07",
       "category": "ai",
       "tag": "OpenAI",
       "impact": "neutral",
       "summary": "OpenAI展示新模型GPT-Ada人机协作游戏开发",
       "author": "@OpenAI",
-      "engagement": "10.4k赞",
+      "engagement": "11.0k赞",
       "posted_at": "2026-12-24T01:41:47+08:00",
       "url": "https://x.com/OpenAI/status/2135793003688288338"
     },
@@ -120,7 +120,7 @@
       "impact": "neutral",
       "summary": "Anthropic合作在Lean中形式化量子拓扑数学库",
       "author": "@AnthropicAI",
-      "engagement": "967赞",
+      "engagement": "1.4k赞",
       "posted_at": "2026-12-24T05:17:06+08:00",
       "url": "https://x.com/AnthropicAI/status/2135847190467641383"
     },
@@ -131,7 +131,7 @@
       "impact": "bearish",
       "summary": "比特币四季度跌43%，或创2022年以来最差季度",
       "author": "@KobeissiLetter",
-      "engagement": "680赞",
+      "engagement": "710赞",
       "posted_at": "2026-12-24T01:15:00+08:00",
       "url": "https://x.com/KobeissiLetter/status/2135786262237987205"
     },
@@ -142,7 +142,7 @@
       "impact": "risk",
       "summary": "土耳其交易所Paribu热钱包被盗约1358万美元",
       "author": "@lookonchain",
-      "engagement": "175赞",
+      "engagement": "180赞",
       "posted_at": "2026-12-23T19:33:40+08:00",
       "url": "https://x.com/lookonchain/status/2135700360576799028"
     }
