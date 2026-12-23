@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T04:56:50+08:00",
+  "updated_at": "2026-12-24T05:08:26+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -13,18 +13,26 @@
     {
       "severity": "high",
       "category": "geopolitics",
-      "tag": "地缘",
-      "title": "伊拉克巴士拉港外三艘油轮遇袭",
-      "posted_at": "2026-12-24T04:00:08+08:00",
-      "url": "https://x.com/Reuters/status/2135827820546810169"
+      "tag": "俄乌",
+      "title": "俄乌启动48小时节日停火",
+      "posted_at": "2026-12-24T05:06:28+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135844514300633216"
+    },
+    {
+      "severity": "high",
+      "category": "macro",
+      "tag": "中美",
+      "title": "美财长贝森特：中美将贸易休战协议延长六个月",
+      "posted_at": "2026-12-24T05:06:04+08:00",
+      "url": "https://x.com/business/status/2135844409816097249"
     },
     {
       "severity": "high",
       "category": "geopolitics",
-      "tag": "稀土",
-      "title": "路透：若特朗普签芯片出口法案，中国或全面禁稀土出口",
-      "posted_at": "2026-12-23T18:42:38+08:00",
-      "url": "https://x.com/DeItaone/status/2135687521656877238"
+      "tag": "地缘",
+      "title": "伊拉克巴士拉港外三艘油轮遇袭",
+      "posted_at": "2026-12-24T04:00:08+08:00",
+      "url": "https://x.com/Reuters/status/2135827820546810169"
     }
   ],
   "items": [
