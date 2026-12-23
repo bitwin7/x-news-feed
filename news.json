@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T05:08:26+08:00",
+  "updated_at": "2026-12-24T05:08:34+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
       "美债收益率破5%",
-      "中美芯片与稀土博弈",
-      "Anthropic量子密码研究"
+      "伊拉克油轮遇袭",
+      "中美芯片稀土博弈"
     ]
   },
   "alerts": [
@@ -39,64 +39,64 @@
     {
       "id": "20261224-01",
       "category": "macro",
-      "tag": "黄金",
-      "impact": "bearish",
-      "summary": "金价连续第三日下跌，跌破每盎司3600美元",
-      "author": "@FirstSquawk",
-      "engagement": "49赞",
-      "posted_at": "2026-12-23T08:04:56+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135527038857642213"
+      "tag": "美股",
+      "impact": "bullish",
+      "summary": "AI股反弹带动纳指100涨1.1%，标普创三周新高",
+      "author": "@KobeissiLetter",
+      "engagement": "126赞",
+      "posted_at": "2026-12-24T05:04:32+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2135844027501056008"
     },
     {
       "id": "20261224-02",
       "category": "macro",
-      "tag": "原油",
-      "impact": "bearish",
-      "summary": "特朗普称暂无打击伊朗计划，油价跌破82美元",
-      "author": "@BullTheoryio",
-      "engagement": "1.9k赞",
-      "posted_at": "2026-12-23T17:50:27+08:00",
-      "url": "https://x.com/BullTheoryio/status/2135674386472685678"
-    },
-    {
-      "id": "20261224-03",
-      "category": "macro",
-      "tag": "美债",
-      "impact": "risk",
-      "summary": "核心PCE超预期，美10年期国债收益率升至5.03%",
-      "author": "@newsinvesting",
-      "engagement": "0赞",
-      "posted_at": "2026-12-23T23:12:06+08:00",
-      "url": "https://x.com/newsinvesting/status/2135755334962819319"
-    },
-    {
-      "id": "20261224-04",
-      "category": "macro",
       "tag": "通胀",
-      "impact": "bearish",
-      "summary": "美国11月PCE同比3.8%，核心PCE升至3.4%",
+      "impact": "neutral",
+      "summary": "美11月PCE同比3.8%，核心升至3.4%超预期",
       "author": "@KobeissiLetter",
       "engagement": "3.6k赞",
       "posted_at": "2026-12-23T21:33:35+08:00",
       "url": "https://x.com/KobeissiLetter/status/2135730539675996460"
     },
     {
+      "id": "20261224-03",
+      "category": "macro",
+      "tag": "美债",
+      "impact": "bearish",
+      "summary": "美国10年期国债收益率盘中升至5.03%高位",
+      "author": "@zerohedge",
+      "engagement": "345赞",
+      "posted_at": "2026-12-23T23:01:27+08:00",
+      "url": "https://x.com/zerohedge/status/2135752651044520258"
+    },
+    {
+      "id": "20261224-04",
+      "category": "geopolitics",
+      "tag": "稀土",
+      "impact": "bullish",
+      "summary": "路透独家：因美芯片法案博弈，中国考虑扩大稀土出口限制",
+      "author": "@Reuters",
+      "engagement": "190赞",
+      "posted_at": "2026-12-23T19:30:20+08:00",
+      "url": "https://x.com/Reuters/status/2135699522269413761"
+    },
+    {
       "id": "20261224-05",
       "category": "geopolitics",
       "tag": "俄乌",
       "impact": "neutral",
-      "summary": "泽连斯基提议将俄乌停火延长至1月8日之后",
-      "author": "@FirstSquawk",
-      "engagement": "39赞",
-      "posted_at": "2026-12-24T03:38:04+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135822267930362332"
+      "summary": "SpaceX确认在乌克兰限制星链网速，影响乌军无人机行动",
+      "author": "@DeItaone",
+      "engagement": "198赞",
+      "posted_at": "2026-12-24T03:10:05+08:00",
+      "url": "https://x.com/DeItaone/status/2135815224867385568"
     },
     {
       "id": "20261224-06",
       "category": "geopolitics",
       "tag": "古巴",
       "impact": "risk",
-      "summary": "纽约时报：美国正制定可能打击古巴的计划",
+      "summary": "纽约时报：美国正制定可能打击古巴的军事计划",
       "author": "@zerohedge",
       "engagement": "1.1k赞",
       "posted_at": "2026-12-24T00:46:00+08:00",
@@ -105,24 +105,24 @@
     {
       "id": "20261224-07",
       "category": "ai",
-      "tag": "AI突破",
-      "impact": "bullish",
-      "summary": "Anthropic在GitHub公开密码学研究笔记",
-      "author": "@crypto_banter",
-      "engagement": "75赞",
-      "posted_at": "2026-12-23T14:07:05+08:00",
-      "url": "https://x.com/crypto_banter/status/2135618175421067546"
+      "tag": "OpenAI",
+      "impact": "neutral",
+      "summary": "OpenAI展示新模型GPT-Ada人机协作游戏开发",
+      "author": "@OpenAI",
+      "engagement": "9.7k赞",
+      "posted_at": "2026-12-24T01:41:47+08:00",
+      "url": "https://x.com/OpenAI/status/2135793003688288338"
     },
     {
       "id": "20261224-08",
       "category": "ai",
-      "tag": "AI安全",
-      "impact": "risk",
-      "summary": "METR评估：Anthropic大量研发交给AI智能体",
-      "author": "@JoshAEngels",
-      "engagement": "4.8k赞",
-      "posted_at": "2026-12-23T06:34:45+08:00",
-      "url": "https://x.com/JoshAEngels/status/2135504342455033877"
+      "tag": "AI开源",
+      "impact": "neutral",
+      "summary": "Anthropic在GitHub公开密码学研究笔记",
+      "author": "anthropics/crypto-notes",
+      "engagement": "GitHub开源",
+      "posted_at": "2026-12-23T14:07:05+08:00",
+      "url": "https://github.com/anthropics/crypto-notes"
     },
     {
       "id": "20261224-09",
@@ -131,7 +131,7 @@
       "impact": "bearish",
       "summary": "比特币四季度跌43%，或创2022年以来最差季度",
       "author": "@KobeissiLetter",
-      "engagement": "625赞",
+      "engagement": "628赞",
       "posted_at": "2026-12-24T01:15:00+08:00",
       "url": "https://x.com/KobeissiLetter/status/2135786262237987205"
     },
