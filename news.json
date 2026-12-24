@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T10:20:01+08:00",
+  "updated_at": "2026-12-24T11:08:14+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
       "胡塞袭沙特炼厂",
-      "中美休战延半年",
-      "金价破3620"
+      "美芯片管制摩擦",
+      "日经破60500"
     ]
   },
   "alerts": [
@@ -41,66 +41,66 @@
       "category": "macro",
       "tag": "中美",
       "impact": "neutral",
-      "summary": "美财长贝森特：中美贸易休战协议延长六个月",
-      "author": "@business",
-      "engagement": "63赞",
-      "posted_at": "2026-12-24T05:06:04+08:00",
-      "url": "https://x.com/business/status/2135844409816097249"
+      "summary": "路透：尽管芯片摩擦升级，中美仍将贸易休战延长半年",
+      "author": "@Reuters",
+      "engagement": "23赞",
+      "posted_at": "2026-12-24T09:10:13+08:00",
+      "url": "https://x.com/Reuters/status/2135905852200493338"
     },
     {
       "id": "20261224-02",
       "category": "macro",
-      "tag": "亚太股市",
+      "tag": "日经225",
       "impact": "bullish",
-      "summary": "受美科技股与中美休战带动，日韩台股指期货走高",
+      "summary": "日经225指数早盘收涨0.5%，报60517.11点",
       "author": "@FirstSquawk",
-      "engagement": "15赞",
-      "posted_at": "2026-12-24T08:32:50+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135896445417103677"
+      "engagement": "7赞",
+      "posted_at": "2026-12-24T10:32:10+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135926478231703680"
     },
     {
       "id": "20261224-03",
       "category": "macro",
       "tag": "黄金",
       "impact": "bullish",
-      "summary": "现货黄金涨0.7%至3623.36美元/盎司",
-      "author": "@FirstSquawk",
-      "engagement": "26赞",
-      "posted_at": "2026-12-24T07:35:37+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135882048271458601"
+      "summary": "彭博：美11月消费回暖引发利率评估，金价维持小幅上涨",
+      "author": "@business",
+      "engagement": "61赞",
+      "posted_at": "2026-12-24T08:15:07+08:00",
+      "url": "https://x.com/business/status/2135891986800406903"
     },
     {
       "id": "20261224-04",
-      "category": "macro",
-      "tag": "美联储",
-      "impact": "neutral",
-      "summary": "路透：美国通胀黏性令美联储维持2027年加息路径",
-      "author": "@Reuters",
-      "engagement": "20赞",
-      "posted_at": "2026-12-24T07:45:06+08:00",
-      "url": "https://x.com/Reuters/status/2135884434255605988"
-    },
-    {
-      "id": "20261224-05",
       "category": "geopolitics",
       "tag": "原油",
       "impact": "risk",
       "summary": "路透：伊拉克巴士拉港附近三艘油轮遇袭",
       "author": "@Reuters",
-      "engagement": "30赞",
+      "engagement": "33赞",
       "posted_at": "2026-12-24T08:10:05+08:00",
       "url": "https://x.com/Reuters/status/2135890719713771557"
+    },
+    {
+      "id": "20261224-05",
+      "category": "geopolitics",
+      "tag": "半导体",
+      "impact": "risk",
+      "summary": "彭博：中方警告就美收紧半导体出口管制采取反制",
+      "author": "@business",
+      "engagement": "29赞",
+      "posted_at": "2026-12-24T09:15:07+08:00",
+      "url": "https://x.com/business/status/2135907086651347384"
     },
     {
       "id": "20261224-06",
       "category": "geopolitics",
       "tag": "俄乌",
       "impact": "neutral",
-      "summary": "路透：SpaceX称因违规用于无人机而限速乌克兰星链",
-      "author": "@Reuters",
-      "engagement": "26赞",
-      "posted_at": "2026-12-24T09:30:09+08:00",
-      "url": "https://x.com/Reuters/status/2135910869322088521"
+      "summary": "彭博：卫星图像显示朝鲜对俄弹药运输几乎完全停滞",
+      "author": "@business",
+      "engagement": "50赞",
+      "posted_at": "2026-12-24T09:21:04+08:00",
+      "url": "https://x.com/business/status/2135908585200611381"
     },
     {
       "id": "20261224-07",
@@ -109,7 +109,7 @@
       "impact": "neutral",
       "summary": "奥特曼称AI进入紧迫阶段，呼吁美联邦政府高度关注",
       "author": "@sama",
-      "engagement": "28.0k赞",
+      "engagement": "31.4k赞",
       "posted_at": "2026-12-24T04:56:00+08:00",
       "url": "https://x.com/sama/status/2135841878721589325"
     },
@@ -131,20 +131,20 @@
       "impact": "neutral",
       "summary": "美财政部正式敲定GENIUS法案稳定币州级监管细则",
       "author": "@WatcherGuru",
-      "engagement": "3.9k赞",
+      "engagement": "4.1k赞",
       "posted_at": "2026-12-24T04:14:02+08:00",
       "url": "https://x.com/WatcherGuru/status/2135831318579818620"
     },
     {
       "id": "20261224-10",
       "category": "crypto",
-      "tag": "BTC",
-      "impact": "bearish",
-      "summary": "巨鲸割肉抛售2500枚BTC，套现1.17亿美元",
+      "tag": "BTC/ETH",
+      "impact": "neutral",
+      "summary": "巨鲸累计将4408枚BTC换仓为14.2万枚ETH",
       "author": "@lookonchain",
-      "engagement": "51赞",
-      "posted_at": "2026-12-24T09:39:20+08:00",
-      "url": "https://x.com/lookonchain/status/2135913179872137599"
+      "engagement": "70赞",
+      "posted_at": "2026-12-24T10:35:54+08:00",
+      "url": "https://x.com/lookonchain/status/2135927415792930925"
     }
   ]
 }
