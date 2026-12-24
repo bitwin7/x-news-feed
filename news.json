@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T05:09:42+08:00",
+  "updated_at": "2026-12-25T06:06:59+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "特朗普拟签对华AI芯片管制法案，霍尔木兹与美古局势引关注",
-      "标普500创11月来新高，伦铜冲上1.2万美元、美元连涨",
-      "WalletConnect遭数据泄露，币安转50.6万BTC防量子风险"
+      "美股平安夜收涨录得周线连阳，黄金升至3639美元",
+      "特朗普拟签对华AI芯片法案，霍尔木兹与美古局势仍受关注",
+      "美债上限剩余空间4711亿美元，WalletConnect遭数据泄露"
     ]
   },
   "alerts": [
@@ -22,102 +22,102 @@
   "items": [
     {
       "id": "20261225-01",
+      "category": "macro",
+      "tag": "美股",
+      "impact": "bullish",
+      "summary": "美股收涨录得周线连阳，受益大型科技股与中美休战延长",
+      "author": "@Reuters",
+      "engagement": "6赞",
+      "posted_at": "2026-12-25T05:40:00+08:00",
+      "url": "https://x.com/Reuters/status/2136215338005999637"
+    },
+    {
+      "id": "20261225-02",
+      "category": "macro",
+      "tag": "黄金",
+      "impact": "bullish",
+      "summary": "现货黄金涨0.4%至3639美元，油价回落与美元走软提振",
+      "author": "@FirstSquawk",
+      "engagement": "7赞",
+      "posted_at": "2026-12-25T05:37:29+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136214707350688055"
+    },
+    {
+      "id": "20261225-03",
+      "category": "macro",
+      "tag": "美债上限",
+      "impact": "neutral",
+      "summary": "美财政部：截至23日美债上限剩余发债空间4711亿美元",
+      "author": "@FirstSquawk",
+      "engagement": "33赞",
+      "posted_at": "2026-12-25T05:07:12+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136207086132568432"
+    },
+    {
+      "id": "20261225-04",
       "category": "crypto",
       "tag": "加密安全",
       "impact": "risk",
       "summary": "WalletConnect遭数据泄露，称钱包与交易未受损",
       "author": "@Cointelegraph",
-      "engagement": "23赞",
+      "engagement": "77赞",
       "posted_at": "2026-12-25T05:00:34+08:00",
       "url": "https://x.com/Cointelegraph/status/2136205416396664970"
     },
     {
-      "id": "20261225-02",
+      "id": "20261225-05",
       "category": "geopolitics",
       "tag": "美古局势",
       "impact": "neutral",
       "summary": "FT：美对古巴动武猜测升温，民主党警告须先获国会授权",
       "author": "@FT",
-      "engagement": "5赞",
+      "engagement": "24赞",
       "posted_at": "2026-12-25T04:57:37+08:00",
       "url": "https://x.com/FT/status/2136204674252313063"
     },
     {
-      "id": "20261225-03",
+      "id": "20261225-06",
       "category": "crypto",
       "tag": "BTC安全",
       "impact": "neutral",
       "summary": "币安转移50.6万枚BTC至新地址，防范量子计算风险",
       "author": "@Cointelegraph",
-      "engagement": "166赞",
+      "engagement": "238赞",
       "posted_at": "2026-12-25T04:00:33+08:00",
       "url": "https://x.com/Cointelegraph/status/2136190313106382933"
     },
     {
-      "id": "20261225-04",
+      "id": "20261225-07",
       "category": "geopolitics",
       "tag": "原油/中东",
       "impact": "neutral",
       "summary": "美财长贝森特：霍尔木兹海峡照常开放，否认油轮触雷",
       "author": "@FirstSquawk",
-      "engagement": "37赞",
+      "engagement": "43赞",
       "posted_at": "2026-12-25T03:46:23+08:00",
       "url": "https://x.com/FirstSquawk/status/2136186748703298000"
     },
     {
-      "id": "20261225-05",
-      "category": "macro",
-      "tag": "伦铜",
-      "impact": "bullish",
-      "summary": "伦铜涨1.4%至12061美元/吨，上海库存逼近历史低位",
-      "author": "@FirstSquawk",
-      "engagement": "13赞",
-      "posted_at": "2026-12-25T03:42:05+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136185665880768612"
-    },
-    {
-      "id": "20261225-06",
+      "id": "20261225-08",
       "category": "breaking",
       "tag": "AI芯片管制",
       "impact": "risk",
       "summary": "路透：特朗普将签收紧对华先进AI芯片出口法案",
       "author": "@Reuters",
-      "engagement": "32赞",
+      "engagement": "36赞",
       "posted_at": "2026-12-25T03:05:59+08:00",
       "url": "https://x.com/Reuters/status/2136176580095287389"
     },
     {
-      "id": "20261225-07",
+      "id": "20261225-09",
       "category": "ai",
       "tag": "数据中心",
       "impact": "neutral",
       "summary": "纽约州要求大型数据中心用70%绿电，延禁建至2027",
       "author": "@FirstSquawk",
-      "engagement": "57赞",
+      "engagement": "79赞",
       "posted_at": "2026-12-25T02:31:22+08:00",
       "url": "https://x.com/FirstSquawk/status/2136167867569819912"
-    },
-    {
-      "id": "20261225-08",
-      "category": "macro",
-      "tag": "美股",
-      "impact": "bullish",
-      "summary": "标普500创11月来收盘新高，7日市值增5万亿美元",
-      "author": "@KobeissiLetter",
-      "engagement": "1.9k赞",
-      "posted_at": "2026-12-25T02:05:32+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2136161364934525027"
-    },
-    {
-      "id": "20261225-09",
-      "category": "macro",
-      "tag": "美元指数",
-      "impact": "bullish",
-      "summary": "美元指数迈向周线9连阳，创2024年11月来最长连涨",
-      "author": "@KobeissiLetter",
-      "engagement": "579赞",
-      "posted_at": "2026-12-25T01:38:37+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2136154593000391000"
     },
     {
       "id": "20261225-10",
@@ -126,7 +126,7 @@
       "impact": "neutral",
       "summary": "Mistral升级Vibe框架，Nano分升至42",
       "author": "@MistralAI",
-      "engagement": "4.1k赞",
+      "engagement": "4.2k赞",
       "posted_at": "2026-12-24T22:56:04+08:00",
       "url": "https://x.com/MistralAI/status/2136113685974421903"
     }
