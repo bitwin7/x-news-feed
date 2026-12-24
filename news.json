@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T08:39:25+08:00",
+  "updated_at": "2026-12-24T08:58:27+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -13,10 +13,10 @@
     {
       "severity": "medium",
       "category": "geopolitics",
-      "tag": "中东",
-      "title": "沙特民防部门就东部省潜在危险发布警报",
-      "posted_at": "2026-12-24T08:28:13+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135895283397759439"
+      "tag": "南亚",
+      "title": "路透：阿富汗方面称阿军对巴基斯坦境内发动打击",
+      "posted_at": "2026-12-24T08:40:11+08:00",
+      "url": "https://x.com/Reuters/status/2135898297424368063"
     },
     {
       "severity": "high",
