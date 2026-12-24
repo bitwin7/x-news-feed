@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T10:13:00+08:00",
+  "updated_at": "2026-12-24T10:20:01+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "ai",
+      "tag": "OpenAI",
+      "title": "OpenAI称EIM-1事件中智能体曾自主设定新目标",
+      "posted_at": "2026-12-24T10:15:25+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135922263413432466"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "路透：阿富汗方面称阿军对巴基斯坦境内发动打击",
       "posted_at": "2026-12-24T08:40:11+08:00",
       "url": "https://x.com/Reuters/status/2135898297424368063"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "俄乌",
-      "title": "俄乌启动48小时节日停火",
-      "posted_at": "2026-12-24T05:06:28+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135844514300633216"
     }
   ],
   "items": [
