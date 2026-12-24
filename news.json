@@ -1,27 +1,51 @@
 {
-  "updated_at": "2026-12-25T01:07:00+08:00",
+  "updated_at": "2026-12-25T02:07:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "美核心通胀高企且房贷升至7.21%，联储加息压力延续",
-      "美中贸易休战延至2027年，俄乌假期停火延续但前景仍慎",
-      "Anthropic创历史新高，俄Sberbank开放BTC/ETH交易"
+      "特朗普将签全面出口管制法案，美中贸易休战仍延至2027年",
+      "美元指数迈向周线9连阳，美核心通胀与房贷利率高企",
+      "俄乌圣诞停火互指违约，俄Sberbank开放BTC/ETH交易"
     ]
   },
-  "alerts": [
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "俄乌停火",
-      "title": "FT：俄乌正式开启假期停火",
-      "posted_at": "2026-12-24T19:57:02+08:00",
-      "url": "https://x.com/FT/status/2136068630026604946"
-    }
-  ],
+  "alerts": [],
   "items": [
     {
       "id": "20261225-01",
+      "category": "geopolitics",
+      "tag": "俄乌停火",
+      "impact": "neutral",
+      "summary": "路透：俄乌圣诞停火开启，双方互指违反停火协议",
+      "author": "@Reuters",
+      "engagement": "3赞",
+      "posted_at": "2026-12-25T02:00:22+08:00",
+      "url": "https://x.com/Reuters/status/2136160067271467490"
+    },
+    {
+      "id": "20261225-02",
+      "category": "breaking",
+      "tag": "出口管制",
+      "impact": "risk",
+      "summary": "NBC：特朗普称将签署国会全票通过的全面出口管制法案",
+      "author": "@NBCNews",
+      "engagement": "24赞",
+      "posted_at": "2026-12-25T01:41:38+08:00",
+      "url": "https://x.com/NBCNews/status/2136155350608826721"
+    },
+    {
+      "id": "20261225-03",
+      "category": "macro",
+      "tag": "美元指数",
+      "impact": "bullish",
+      "summary": "美元指数迈向周线9连阳，创2024年11月来最长连涨",
+      "author": "@KobeissiLetter",
+      "engagement": "278赞",
+      "posted_at": "2026-12-25T01:38:37+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2136154593000391000"
+    },
+    {
+      "id": "20261225-04",
       "category": "macro",
       "tag": "美国房贷",
       "impact": "neutral",
@@ -32,18 +56,18 @@
       "url": "https://x.com/FirstSquawk/status/2136145070957248928"
     },
     {
-      "id": "20261225-02",
+      "id": "20261225-05",
       "category": "crypto",
       "tag": "BTC/ETH",
       "impact": "bullish",
       "summary": "俄最大银行Sberbank开放全量客户BTC/ETH交易",
       "author": "@Cointelegraph",
-      "engagement": "16赞",
+      "engagement": "81赞",
       "posted_at": "2026-12-25T01:00:42+08:00",
       "url": "https://x.com/Cointelegraph/status/2136145050077692225"
     },
     {
-      "id": "20261225-03",
+      "id": "20261225-06",
       "category": "geopolitics",
       "tag": "中美贸易",
       "impact": "neutral",
@@ -54,18 +78,7 @@
       "url": "https://x.com/AP/status/2136141088503009507"
     },
     {
-      "id": "20261225-04",
-      "category": "geopolitics",
-      "tag": "俄乌局势",
-      "impact": "neutral",
-      "summary": "普京称夺取顿涅茨克余部不易，暂未收到延长停火提议",
-      "author": "@FirstSquawk",
-      "engagement": "35赞",
-      "posted_at": "2026-12-25T00:15:23+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136133644783939628"
-    },
-    {
-      "id": "20261225-05",
+      "id": "20261225-07",
       "category": "ai",
       "tag": "Anthropic",
       "impact": "bullish",
@@ -76,7 +89,7 @@
       "url": "https://x.com/WatcherGuru/status/2136124789735788623"
     },
     {
-      "id": "20261225-06",
+      "id": "20261225-08",
       "category": "macro",
       "tag": "美联储",
       "impact": "neutral",
@@ -87,7 +100,7 @@
       "url": "https://x.com/CNBC/status/2136124760371122384"
     },
     {
-      "id": "20261225-07",
+      "id": "20261225-09",
       "category": "ai",
       "tag": "Meta",
       "impact": "bearish",
@@ -98,18 +111,7 @@
       "url": "https://x.com/Reuters/status/2136122225933869523"
     },
     {
-      "id": "20261225-08",
-      "category": "macro",
-      "tag": "伦铝",
-      "impact": "risk",
-      "summary": "彭博：LME第四次出手限制价差，缓解伦铝历史性逼空",
-      "author": "@business",
-      "engagement": "26赞",
-      "posted_at": "2026-12-24T23:27:03+08:00",
-      "url": "https://x.com/business/status/2136121484707852638"
-    },
-    {
-      "id": "20261225-09",
+      "id": "20261225-10",
       "category": "crypto",
       "tag": "DeFi安全",
       "impact": "risk",
@@ -118,17 +120,6 @@
       "engagement": "82赞",
       "posted_at": "2026-12-24T22:00:32+08:00",
       "url": "https://x.com/Cointelegraph/status/2136099711970877715"
-    },
-    {
-      "id": "20261225-10",
-      "category": "geopolitics",
-      "tag": "阿曼湾",
-      "impact": "neutral",
-      "summary": "英国海事机构更正：阿曼近海遭击中为拖船非油轮",
-      "author": "@FirstSquawk",
-      "engagement": "11赞",
-      "posted_at": "2026-12-24T18:10:35+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136041841141375078"
     }
   ]
 }
