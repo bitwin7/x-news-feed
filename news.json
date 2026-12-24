@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T22:07:44+08:00",
+  "updated_at": "2026-12-24T23:08:45+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "中美贸易休战提振美股圣诞反弹，美伊降温拖累油价走低",
-      "美元走软推高金价，芯片管制与新加坡涉走私起诉升温",
-      "Butter Network遭280万美元攻击，俄大行上线加密交易"
+      "中美贸易休战提振美股走高，美伊降温拖累油价延续跌势",
+      "美元走软推高金价，稀土与AI芯片博弈及伊朗航运风险犹存",
+      "现货BTC ETF净流入与俄大行上线加密，DeFi安全事件频发"
     ]
   },
   "alerts": [
@@ -39,79 +39,79 @@
     {
       "id": "20261224-01",
       "category": "crypto",
+      "tag": "加密ETF",
+      "impact": "neutral",
+      "summary": "美现货BTC ETF净流入1982万美元，ETH小幅流出",
+      "author": "@Cointelegraph",
+      "engagement": "30赞",
+      "posted_at": "2026-12-24T23:00:44+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136114859297165735"
+    },
+    {
+      "id": "20261224-02",
+      "category": "macro",
+      "tag": "美股",
+      "impact": "bullish",
+      "summary": "彭博：中美贸易休战延长提振美股圣诞前走高",
+      "author": "@business",
+      "engagement": "13赞",
+      "posted_at": "2026-12-24T22:30:15+08:00",
+      "url": "https://x.com/business/status/2136107190838542385"
+    },
+    {
+      "id": "20261224-03",
+      "category": "crypto",
       "tag": "DeFi安全",
       "impact": "risk",
-      "summary": "Butter Network遭多链攻击损失约280万美元",
+      "summary": "Butter Network遭攻击，损失约280万美元",
       "author": "@Cointelegraph",
-      "engagement": "16赞",
+      "engagement": "58赞",
       "posted_at": "2026-12-24T22:00:32+08:00",
       "url": "https://x.com/Cointelegraph/status/2136099711970877715"
     },
     {
-      "id": "20261224-02",
+      "id": "20261224-04",
       "category": "geopolitics",
       "tag": "伊朗航运",
       "impact": "risk",
       "summary": "伊朗称恢复航运正常须美方先满足谈判条件",
       "author": "@FirstSquawk",
-      "engagement": "12赞",
+      "engagement": "61赞",
       "posted_at": "2026-12-24T21:56:01+08:00",
       "url": "https://x.com/FirstSquawk/status/2136098575147036925"
     },
     {
-      "id": "20261224-03",
-      "category": "geopolitics",
-      "tag": "英伟达芯片",
-      "impact": "neutral",
-      "summary": "路透：新加坡拟起诉涉英伟达芯片走私云企",
-      "author": "@Reuters",
-      "engagement": "6赞",
-      "posted_at": "2026-12-24T21:40:05+08:00",
-      "url": "https://x.com/Reuters/status/2136094565605974085"
-    },
-    {
-      "id": "20261224-04",
-      "category": "geopolitics",
-      "tag": "AI芯片",
-      "impact": "neutral",
-      "summary": "路透：中方警告若美推进AI芯片新禁令将坚决反制",
-      "author": "@Reuters",
-      "engagement": "61赞",
-      "posted_at": "2026-12-24T21:00:02+08:00",
-      "url": "https://x.com/Reuters/status/2136084486886736088"
-    },
-    {
       "id": "20261224-05",
-      "category": "macro",
-      "tag": "美股",
-      "impact": "bullish",
-      "summary": "路透：中美贸易休战提振股市迎来圣诞反弹",
-      "author": "@Reuters",
-      "engagement": "25赞",
-      "posted_at": "2026-12-24T20:45:07+08:00",
-      "url": "https://x.com/Reuters/status/2136080730472006072"
-    },
-    {
-      "id": "20261224-06",
       "category": "macro",
       "tag": "原油",
       "impact": "bearish",
       "summary": "路透：特朗普排除立即对伊动武，国际油价延续跌势",
       "author": "@Reuters",
-      "engagement": "15赞",
+      "engagement": "17赞",
       "posted_at": "2026-12-24T20:15:00+08:00",
       "url": "https://x.com/Reuters/status/2136073151427527149"
     },
     {
-      "id": "20261224-07",
+      "id": "20261224-06",
       "category": "macro",
       "tag": "黄金",
       "impact": "bullish",
       "summary": "路透：美元走软推高金价，美联储加息担忧犹存",
       "author": "@Reuters",
-      "engagement": "74赞",
+      "engagement": "84赞",
       "posted_at": "2026-12-24T20:10:04+08:00",
       "url": "https://x.com/Reuters/status/2136071912522494064"
+    },
+    {
+      "id": "20261224-07",
+      "category": "geopolitics",
+      "tag": "AI芯片",
+      "impact": "risk",
+      "summary": "路透：中方评估全面稀土出口禁令反制美AI芯片限制",
+      "author": "@Reuters",
+      "engagement": "63赞",
+      "posted_at": "2026-12-24T20:00:12+08:00",
+      "url": "https://x.com/Reuters/status/2136069429280506039"
     },
     {
       "id": "20261224-08",
@@ -120,7 +120,7 @@
       "impact": "neutral",
       "summary": "路透：OpenAI将恢复内部使用争议AI智能体模型",
       "author": "@Reuters",
-      "engagement": "88赞",
+      "engagement": "107赞",
       "posted_at": "2026-12-24T19:35:03+08:00",
       "url": "https://x.com/Reuters/status/2136063100239393099"
     },
@@ -131,7 +131,7 @@
       "impact": "bullish",
       "summary": "俄罗斯最大银行Sberbank在应用内正式上线加密交易",
       "author": "@WatcherGuru",
-      "engagement": "2.5k赞",
+      "engagement": "2.8k赞",
       "posted_at": "2026-12-24T15:13:24+08:00",
       "url": "https://x.com/WatcherGuru/status/2135997251562389987"
     },
