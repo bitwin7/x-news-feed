@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T16:39:27+08:00",
+  "updated_at": "2026-12-24T17:05:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "中东冲突预警与油价回落、金价走高",
-      "俄乌圣诞停火监督与中印投资松绑",
-      "SK海力士百亿投AI与俄最大行开加密交易"
+      "中东航运与导弹风险升温，黄金小幅走高",
+      "中美贸易休战与俄乌停火提振股市情绪",
+      "SK海力士百亿投AI，俄最大行开加密交易"
     ]
   },
   "alerts": [
@@ -38,61 +38,83 @@
   "items": [
     {
       "id": "20261224-01",
+      "category": "geopolitics",
+      "tag": "中东",
+      "impact": "neutral",
+      "summary": "路透：胡塞宣称袭沙特之际，沙特联军拦截其导弹",
+      "author": "@Reuters",
+      "engagement": "12赞",
+      "posted_at": "2026-12-24T16:40:06+08:00",
+      "url": "https://x.com/Reuters/status/2136019069958533511"
+    },
+    {
+      "id": "20261224-02",
+      "category": "macro",
+      "tag": "美国通胀",
+      "impact": "neutral",
+      "summary": "彭博：美零售柴油自7月来首破5美元，缓解通胀压力",
+      "author": "@business",
+      "engagement": "6赞",
+      "posted_at": "2026-12-24T16:39:03+08:00",
+      "url": "https://x.com/business/status/2136018807697158303"
+    },
+    {
+      "id": "20261224-03",
+      "category": "macro",
+      "tag": "全球股市",
+      "impact": "bullish",
+      "summary": "路透：中美延长贸易休战期，提振全球股市圣诞行情",
+      "author": "@Reuters",
+      "engagement": "11赞",
+      "posted_at": "2026-12-24T16:35:04+08:00",
+      "url": "https://x.com/Reuters/status/2136017805166207103"
+    },
+    {
+      "id": "20261224-04",
+      "category": "geopolitics",
+      "tag": "俄乌停火",
+      "impact": "neutral",
+      "summary": "法德英意波及欧盟领导人称俄乌停火系持久和平契机",
+      "author": "@FirstSquawk",
+      "engagement": "7赞",
+      "posted_at": "2026-12-24T16:33:52+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136017503600226658"
+    },
+    {
+      "id": "20261224-05",
       "category": "macro",
       "tag": "黄金",
       "impact": "bullish",
       "summary": "路透：美元涨势暂歇，现货黄金小幅走高",
       "author": "@Reuters",
-      "engagement": "5赞",
+      "engagement": "22赞",
       "posted_at": "2026-12-24T16:00:23+08:00",
       "url": "https://x.com/Reuters/status/2136009077159285099"
     },
     {
-      "id": "20261224-02",
+      "id": "20261224-06",
       "category": "macro",
       "tag": "铜",
       "impact": "bullish",
       "summary": "彭博：英美资源智利铜矿停产再延15个工作日",
       "author": "@business",
-      "engagement": "7赞",
+      "engagement": "14赞",
       "posted_at": "2026-12-24T15:42:03+08:00",
       "url": "https://x.com/business/status/2136004461940162696"
     },
     {
-      "id": "20261224-03",
-      "category": "geopolitics",
-      "tag": "俄乌停火",
-      "impact": "neutral",
-      "summary": "乌高官称美国已建立圣诞节停火监督机制",
-      "author": "@FirstSquawk",
-      "engagement": "8赞",
-      "posted_at": "2026-12-24T15:41:36+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136004347817582765"
-    },
-    {
-      "id": "20261224-04",
+      "id": "20261224-07",
       "category": "ai",
       "tag": "AI芯片",
       "impact": "bullish",
       "summary": "路透：SK海力士将向AI与半导体投资100亿美元",
       "author": "@Reuters",
-      "engagement": "18赞",
+      "engagement": "24赞",
       "posted_at": "2026-12-24T15:35:03+08:00",
       "url": "https://x.com/Reuters/status/2136002701481607302"
     },
     {
-      "id": "20261224-05",
-      "category": "geopolitics",
-      "tag": "中印投资",
-      "impact": "neutral",
-      "summary": "彭博：印度放宽对中国等邻国赴印投资披露要求",
-      "author": "@business",
-      "engagement": "21赞",
-      "posted_at": "2026-12-24T15:24:03+08:00",
-      "url": "https://x.com/business/status/2135999934293742046"
-    },
-    {
-      "id": "20261224-06",
+      "id": "20261224-08",
       "category": "crypto",
       "tag": "加密ETF",
       "impact": "neutral",
@@ -103,37 +125,15 @@
       "url": "https://x.com/WuBlockchain/status/2135998241875595366"
     },
     {
-      "id": "20261224-07",
+      "id": "20261224-09",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bullish",
       "summary": "俄罗斯最大银行Sberbank在应用内正式上线加密交易",
       "author": "@WatcherGuru",
-      "engagement": "783赞",
+      "engagement": "1.1k赞",
       "posted_at": "2026-12-24T15:13:24+08:00",
       "url": "https://x.com/WatcherGuru/status/2135997251562389987"
-    },
-    {
-      "id": "20261224-08",
-      "category": "macro",
-      "tag": "原油",
-      "impact": "bearish",
-      "summary": "路透：特朗普称排除立即对伊行动，国际油价走低",
-      "author": "@Reuters",
-      "engagement": "9赞",
-      "posted_at": "2026-12-24T15:00:29+08:00",
-      "url": "https://x.com/Reuters/status/2135994001228488823"
-    },
-    {
-      "id": "20261224-09",
-      "category": "geopolitics",
-      "tag": "台海",
-      "impact": "neutral",
-      "summary": "路透：中方在台湾以东海域开展海上执法行动",
-      "author": "@Reuters",
-      "engagement": "23赞",
-      "posted_at": "2026-12-24T14:30:12+08:00",
-      "url": "https://x.com/Reuters/status/2135986380912173090"
     },
     {
       "id": "20261224-10",
