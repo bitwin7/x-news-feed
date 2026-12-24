@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T02:27:29+08:00",
+  "updated_at": "2026-12-25T03:10:55+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "特朗普将签全面出口管制法案，美中贸易休战仍延至2027年",
-      "美元指数迈向周线9连阳，美核心通胀与房贷利率高企",
-      "俄乌圣诞停火互指违约，俄Sberbank开放BTC/ETH交易"
+      "特朗普将签对华AI芯片管制法案，霍尔木兹油轮再起火",
+      "美债收益率升至5.03%，美元指数迈向周线9连阳",
+      "俄Sberbank开放BTC/ETH交易，纽约收紧数据中心绿电"
     ]
   },
   "alerts": [
@@ -22,6 +22,39 @@
   "items": [
     {
       "id": "20261225-01",
+      "category": "breaking",
+      "tag": "AI芯片管制",
+      "impact": "risk",
+      "summary": "路透：特朗普将签收紧对华先进AI芯片出口法案",
+      "author": "@Reuters",
+      "engagement": "4赞",
+      "posted_at": "2026-12-25T03:05:59+08:00",
+      "url": "https://x.com/Reuters/status/2136176580095287389"
+    },
+    {
+      "id": "20261225-02",
+      "category": "macro",
+      "tag": "全球市场",
+      "impact": "neutral",
+      "summary": "美债收益率升至5.03%，BTC大涨4.8%破4.9万",
+      "author": "@FirstSquawk",
+      "engagement": "13赞",
+      "posted_at": "2026-12-25T02:36:48+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136169235760246964"
+    },
+    {
+      "id": "20261225-03",
+      "category": "ai",
+      "tag": "数据中心",
+      "impact": "neutral",
+      "summary": "纽约州要求大型数据中心用70%绿电，延禁建至2027",
+      "author": "@FirstSquawk",
+      "engagement": "10赞",
+      "posted_at": "2026-12-25T02:31:22+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136167867569819912"
+    },
+    {
+      "id": "20261225-04",
       "category": "geopolitics",
       "tag": "俄乌停火",
       "impact": "neutral",
@@ -32,18 +65,7 @@
       "url": "https://x.com/Reuters/status/2136160067271467490"
     },
     {
-      "id": "20261225-02",
-      "category": "breaking",
-      "tag": "出口管制",
-      "impact": "risk",
-      "summary": "NBC：特朗普称将签署国会全票通过的全面出口管制法案",
-      "author": "@NBCNews",
-      "engagement": "24赞",
-      "posted_at": "2026-12-25T01:41:38+08:00",
-      "url": "https://x.com/NBCNews/status/2136155350608826721"
-    },
-    {
-      "id": "20261225-03",
+      "id": "20261225-05",
       "category": "macro",
       "tag": "美元指数",
       "impact": "bullish",
@@ -54,48 +76,26 @@
       "url": "https://x.com/KobeissiLetter/status/2136154593000391000"
     },
     {
-      "id": "20261225-04",
-      "category": "macro",
-      "tag": "美国房贷",
-      "impact": "neutral",
-      "summary": "房地美：美国30年期固定房贷利率升至7.21%",
-      "author": "@FirstSquawk",
-      "engagement": "6赞",
-      "posted_at": "2026-12-25T01:00:47+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136145070957248928"
-    },
-    {
-      "id": "20261225-05",
+      "id": "20261225-06",
       "category": "crypto",
       "tag": "BTC/ETH",
       "impact": "bullish",
       "summary": "俄最大银行Sberbank开放全量客户BTC/ETH交易",
       "author": "@Cointelegraph",
-      "engagement": "81赞",
+      "engagement": "109赞",
       "posted_at": "2026-12-25T01:00:42+08:00",
       "url": "https://x.com/Cointelegraph/status/2136145050077692225"
     },
     {
-      "id": "20261225-06",
+      "id": "20261225-07",
       "category": "geopolitics",
       "tag": "中美贸易",
       "impact": "neutral",
       "summary": "美联社：美中同意将贸易休战延长半年至2027年7月",
       "author": "@AP",
-      "engagement": "12赞",
+      "engagement": "27赞",
       "posted_at": "2026-12-25T00:44:57+08:00",
       "url": "https://x.com/AP/status/2136141088503009507"
-    },
-    {
-      "id": "20261225-07",
-      "category": "ai",
-      "tag": "Anthropic",
-      "impact": "bullish",
-      "summary": "Anthropic股价突破160美元，创历史新高",
-      "author": "@WatcherGuru",
-      "engagement": "1.5k赞",
-      "posted_at": "2026-12-24T23:40:11+08:00",
-      "url": "https://x.com/WatcherGuru/status/2136124789735788623"
     },
     {
       "id": "20261225-08",
@@ -104,31 +104,31 @@
       "impact": "neutral",
       "summary": "CNBC：美11月核心通胀创多年新高，施压联储继续加息",
       "author": "@CNBC",
-      "engagement": "9赞",
+      "engagement": "14赞",
       "posted_at": "2026-12-24T23:40:04+08:00",
       "url": "https://x.com/CNBC/status/2136124760371122384"
     },
     {
       "id": "20261225-09",
-      "category": "ai",
-      "tag": "Meta",
-      "impact": "bearish",
-      "summary": "路透：荷兰法院以隐私风险为由禁售Meta智能眼镜",
-      "author": "@Reuters",
-      "engagement": "78赞",
-      "posted_at": "2026-12-24T23:30:00+08:00",
-      "url": "https://x.com/Reuters/status/2136122225933869523"
-    },
-    {
-      "id": "20261225-10",
       "category": "crypto",
       "tag": "DeFi安全",
       "impact": "risk",
       "summary": "Butter Network遭攻击，损失约280万美元",
       "author": "@Cointelegraph",
-      "engagement": "82赞",
+      "engagement": "95赞",
       "posted_at": "2026-12-24T22:00:32+08:00",
       "url": "https://x.com/Cointelegraph/status/2136099711970877715"
+    },
+    {
+      "id": "20261225-10",
+      "category": "ai",
+      "tag": "AI科研",
+      "impact": "neutral",
+      "summary": "Anthropic携手数学家在Lean形式化量子拓扑库",
+      "author": "@AnthropicAI",
+      "engagement": "3.4k赞",
+      "posted_at": "2026-12-24T05:17:06+08:00",
+      "url": "https://x.com/AnthropicAI/status/2135847190467641383"
     }
   ]
 }
