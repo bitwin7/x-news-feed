@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T10:08:34+08:00",
+  "updated_at": "2026-12-24T10:13:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
+      "胡塞袭沙特炼厂",
       "中美休战延半年",
-      "伊拉克油轮遇袭",
       "金价破3620"
     ]
   },
@@ -39,46 +39,46 @@
     {
       "id": "20261224-01",
       "category": "macro",
+      "tag": "中美",
+      "impact": "neutral",
+      "summary": "美财长贝森特：中美贸易休战协议延长六个月",
+      "author": "@business",
+      "engagement": "63赞",
+      "posted_at": "2026-12-24T05:06:04+08:00",
+      "url": "https://x.com/business/status/2135844409816097249"
+    },
+    {
+      "id": "20261224-02",
+      "category": "macro",
       "tag": "亚太股市",
       "impact": "bullish",
       "summary": "受美科技股与中美休战带动，日韩台股指期货走高",
       "author": "@FirstSquawk",
-      "engagement": "7赞",
+      "engagement": "15赞",
       "posted_at": "2026-12-24T08:32:50+08:00",
       "url": "https://x.com/FirstSquawk/status/2135896445417103677"
     },
     {
-      "id": "20261224-02",
+      "id": "20261224-03",
       "category": "macro",
       "tag": "黄金",
       "impact": "bullish",
       "summary": "现货黄金涨0.7%至3623.36美元/盎司",
       "author": "@FirstSquawk",
-      "engagement": "15赞",
+      "engagement": "26赞",
       "posted_at": "2026-12-24T07:35:37+08:00",
       "url": "https://x.com/FirstSquawk/status/2135882048271458601"
     },
     {
-      "id": "20261224-03",
+      "id": "20261224-04",
       "category": "macro",
       "tag": "美联储",
       "impact": "neutral",
-      "summary": "特朗普称美联储是比中国更大的“问题”",
-      "author": "@KobeissiLetter",
-      "engagement": "2.2k赞",
-      "posted_at": "2026-12-24T07:38:57+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2135882884821192821"
-    },
-    {
-      "id": "20261224-04",
-      "category": "macro",
-      "tag": "加央行",
-      "impact": "neutral",
-      "summary": "加拿大央行纪要：已就加息抗通胀达成明确共识",
+      "summary": "路透：美国通胀黏性令美联储维持2027年加息路径",
       "author": "@Reuters",
-      "engagement": "12赞",
-      "posted_at": "2026-12-24T07:40:14+08:00",
-      "url": "https://x.com/Reuters/status/2135883207241244832"
+      "engagement": "20赞",
+      "posted_at": "2026-12-24T07:45:06+08:00",
+      "url": "https://x.com/Reuters/status/2135884434255605988"
     },
     {
       "id": "20261224-05",
@@ -87,42 +87,42 @@
       "impact": "risk",
       "summary": "路透：伊拉克巴士拉港附近三艘油轮遇袭",
       "author": "@Reuters",
-      "engagement": "22赞",
+      "engagement": "30赞",
       "posted_at": "2026-12-24T08:10:05+08:00",
       "url": "https://x.com/Reuters/status/2135890719713771557"
     },
     {
       "id": "20261224-06",
       "category": "geopolitics",
-      "tag": "俄能源",
+      "tag": "俄乌",
       "impact": "neutral",
-      "summary": "路透：尽管油价大涨，俄油气收入料创六年新低",
+      "summary": "路透：SpaceX称因违规用于无人机而限速乌克兰星链",
       "author": "@Reuters",
-      "engagement": "18赞",
-      "posted_at": "2026-12-24T07:30:12+08:00",
-      "url": "https://x.com/Reuters/status/2135880684895891786"
+      "engagement": "26赞",
+      "posted_at": "2026-12-24T09:30:09+08:00",
+      "url": "https://x.com/Reuters/status/2135910869322088521"
     },
     {
       "id": "20261224-07",
       "category": "ai",
       "tag": "OpenAI",
       "impact": "neutral",
-      "summary": "OpenAI展示新模型GPT-Ada人机协作开发成果",
-      "author": "@OpenAI",
-      "engagement": "12.2k赞",
-      "posted_at": "2026-12-24T01:41:47+08:00",
-      "url": "https://x.com/OpenAI/status/2135793003688288338"
+      "summary": "奥特曼称AI进入紧迫阶段，呼吁美联邦政府高度关注",
+      "author": "@sama",
+      "engagement": "28.0k赞",
+      "posted_at": "2026-12-24T04:56:00+08:00",
+      "url": "https://x.com/sama/status/2135841878721589325"
     },
     {
       "id": "20261224-08",
       "category": "ai",
-      "tag": "Anthropic",
+      "tag": "NVIDIA开源",
       "impact": "neutral",
-      "summary": "Anthropic合作在Lean中形式化量子拓扑数学库",
-      "author": "@AnthropicAI",
-      "engagement": "1.8k赞",
-      "posted_at": "2026-12-24T05:17:06+08:00",
-      "url": "https://x.com/AnthropicAI/status/2135847190467641383"
+      "summary": "英伟达开源沙箱电脑操作智能体NOCA登GitHub热榜",
+      "author": "NVIDIA/NOCA",
+      "engagement": "GitHub热榜",
+      "posted_at": "2026-12-24T10:08:01+08:00",
+      "url": "https://github.com/NVIDIA/NOCA"
     },
     {
       "id": "20261224-09",
@@ -131,7 +131,7 @@
       "impact": "neutral",
       "summary": "美财政部正式敲定GENIUS法案稳定币州级监管细则",
       "author": "@WatcherGuru",
-      "engagement": "3.7k赞",
+      "engagement": "3.9k赞",
       "posted_at": "2026-12-24T04:14:02+08:00",
       "url": "https://x.com/WatcherGuru/status/2135831318579818620"
     },
@@ -140,11 +140,11 @@
       "category": "crypto",
       "tag": "BTC",
       "impact": "bearish",
-      "summary": "比特币四季度跌43%，或创2022年以来最差季度",
-      "author": "@KobeissiLetter",
-      "engagement": "736赞",
-      "posted_at": "2026-12-24T01:15:00+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2135786262237987205"
+      "summary": "巨鲸割肉抛售2500枚BTC，套现1.17亿美元",
+      "author": "@lookonchain",
+      "engagement": "51赞",
+      "posted_at": "2026-12-24T09:39:20+08:00",
+      "url": "https://x.com/lookonchain/status/2135913179872137599"
     }
   ]
 }
