@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T09:08:58+08:00",
+  "updated_at": "2026-12-24T10:08:34+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "中东",
+      "title": "也门胡塞武装称袭击沙特利雅得与延布炼油厂",
+      "posted_at": "2026-12-24T10:03:41+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135919308878614794"
+    },
     {
       "severity": "medium",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "俄乌启动48小时节日停火",
       "posted_at": "2026-12-24T05:06:28+08:00",
       "url": "https://x.com/FirstSquawk/status/2135844514300633216"
-    },
-    {
-      "severity": "high",
-      "category": "macro",
-      "tag": "中美",
-      "title": "美财长贝森特：中美将贸易休战协议延长六个月",
-      "posted_at": "2026-12-24T05:06:04+08:00",
-      "url": "https://x.com/business/status/2135844409816097249"
     }
   ],
   "items": [
