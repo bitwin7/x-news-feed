@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T07:12:57+08:00",
+  "updated_at": "2026-12-25T07:58:41+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,22 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "俄制S-400",
+      "title": "路透独家：土耳其数小时内将向印尼移交俄制S-400",
+      "posted_at": "2026-12-25T07:50:05+08:00",
+      "url": "https://x.com/Reuters/status/2136248077124071788"
+    },
+    {
+      "severity": "medium",
+      "category": "macro",
+      "tag": "日本通胀",
+      "title": "东京12月通胀加速至年内最快，日本央行维持加息路径",
+      "posted_at": "2026-12-25T07:42:03+08:00",
+      "url": "https://x.com/business/status/2136246054706188605"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
