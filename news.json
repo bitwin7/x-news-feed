@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T16:12:39+08:00",
+  "updated_at": "2026-12-24T16:39:27+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "阿曼湾",
+      "title": "英国海事机构称一艘油轮在阿曼近海抛锚时遭击中",
+      "posted_at": "2026-12-24T16:22:37+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136014669307662655"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "伊朗革卫军海军称在霍尔木兹海峡摧毁美军无人艇",
       "posted_at": "2026-12-24T14:30:55+08:00",
       "url": "https://x.com/FirstSquawk/status/2135986560818675811"
-    },
-    {
-      "severity": "high",
-      "category": "ai",
-      "tag": "OpenAI",
-      "title": "OpenAI称EIM-1事件中智能体曾自主设定新目标",
-      "posted_at": "2026-12-24T10:15:25+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135922263413432466"
     }
   ],
   "items": [
