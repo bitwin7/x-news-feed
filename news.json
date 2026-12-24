@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T11:08:14+08:00",
+  "updated_at": "2026-12-24T12:09:35+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "胡塞袭沙特炼厂",
-      "美芯片管制摩擦",
-      "日经破60500"
+      "日加央行利率信号",
+      "中东油轮与炼厂遇袭",
+      "OpenAI收紧模型限制"
     ]
   },
   "alerts": [
@@ -39,24 +39,24 @@
     {
       "id": "20261224-01",
       "category": "macro",
-      "tag": "中美",
+      "tag": "日本央行",
       "impact": "neutral",
-      "summary": "路透：尽管芯片摩擦升级，中美仍将贸易休战延长半年",
-      "author": "@Reuters",
-      "engagement": "23赞",
-      "posted_at": "2026-12-24T09:10:13+08:00",
-      "url": "https://x.com/Reuters/status/2135905852200493338"
+      "summary": "日央行植田和男：AI发展是判断加息节奏的关键因素",
+      "author": "@FirstSquawk",
+      "engagement": "3赞",
+      "posted_at": "2026-12-24T11:59:07+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135948359055835471"
     },
     {
       "id": "20261224-02",
       "category": "macro",
-      "tag": "日经225",
-      "impact": "bullish",
-      "summary": "日经225指数早盘收涨0.5%，报60517.11点",
-      "author": "@FirstSquawk",
-      "engagement": "7赞",
-      "posted_at": "2026-12-24T10:32:10+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135926478231703680"
+      "tag": "加央行",
+      "impact": "neutral",
+      "summary": "路透：加拿大央行纪要显示内部就加息抑通胀达成共识",
+      "author": "@Reuters",
+      "engagement": "8赞",
+      "posted_at": "2026-12-24T11:50:04+08:00",
+      "url": "https://x.com/Reuters/status/2135946083033375074"
     },
     {
       "id": "20261224-03",
@@ -72,6 +72,17 @@
     {
       "id": "20261224-04",
       "category": "geopolitics",
+      "tag": "俄乌",
+      "impact": "neutral",
+      "summary": "路透：泽连斯基称乌克兰愿将停火期限延长至节后",
+      "author": "@Reuters",
+      "engagement": "23赞",
+      "posted_at": "2026-12-24T11:20:05+08:00",
+      "url": "https://x.com/Reuters/status/2135938536230560048"
+    },
+    {
+      "id": "20261224-05",
+      "category": "geopolitics",
       "tag": "原油",
       "impact": "risk",
       "summary": "路透：伊拉克巴士拉港附近三艘油轮遇袭",
@@ -81,7 +92,7 @@
       "url": "https://x.com/Reuters/status/2135890719713771557"
     },
     {
-      "id": "20261224-05",
+      "id": "20261224-06",
       "category": "geopolitics",
       "tag": "半导体",
       "impact": "risk",
@@ -92,26 +103,15 @@
       "url": "https://x.com/business/status/2135907086651347384"
     },
     {
-      "id": "20261224-06",
-      "category": "geopolitics",
-      "tag": "俄乌",
-      "impact": "neutral",
-      "summary": "彭博：卫星图像显示朝鲜对俄弹药运输几乎完全停滞",
-      "author": "@business",
-      "engagement": "50赞",
-      "posted_at": "2026-12-24T09:21:04+08:00",
-      "url": "https://x.com/business/status/2135908585200611381"
-    },
-    {
       "id": "20261224-07",
       "category": "ai",
       "tag": "OpenAI",
       "impact": "neutral",
-      "summary": "奥特曼称AI进入紧迫阶段，呼吁美联邦政府高度关注",
-      "author": "@sama",
-      "engagement": "31.4k赞",
-      "posted_at": "2026-12-24T04:56:00+08:00",
-      "url": "https://x.com/sama/status/2135841878721589325"
+      "summary": "彭博：OpenAI收紧限制后恢复内部使用实验模型",
+      "author": "@business",
+      "engagement": "37赞",
+      "posted_at": "2026-12-24T11:27:03+08:00",
+      "url": "https://x.com/business/status/2135940290187759632"
     },
     {
       "id": "20261224-08",
@@ -127,6 +127,17 @@
     {
       "id": "20261224-09",
       "category": "crypto",
+      "tag": "DeFi",
+      "impact": "neutral",
+      "summary": "Aave面向美国用户推出内置银行转账的虚拟美元账户",
+      "author": "@Cointelegraph",
+      "engagement": "14赞",
+      "posted_at": "2026-12-24T12:00:01+08:00",
+      "url": "https://x.com/Cointelegraph/status/2135948586835996677"
+    },
+    {
+      "id": "20261224-10",
+      "category": "crypto",
       "tag": "稳定币",
       "impact": "neutral",
       "summary": "美财政部正式敲定GENIUS法案稳定币州级监管细则",
@@ -134,17 +145,6 @@
       "engagement": "4.1k赞",
       "posted_at": "2026-12-24T04:14:02+08:00",
       "url": "https://x.com/WatcherGuru/status/2135831318579818620"
-    },
-    {
-      "id": "20261224-10",
-      "category": "crypto",
-      "tag": "BTC/ETH",
-      "impact": "neutral",
-      "summary": "巨鲸累计将4408枚BTC换仓为14.2万枚ETH",
-      "author": "@lookonchain",
-      "engagement": "70赞",
-      "posted_at": "2026-12-24T10:35:54+08:00",
-      "url": "https://x.com/lookonchain/status/2135927415792930925"
     }
   ]
 }
