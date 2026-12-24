@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T07:13:00+08:00",
+  "updated_at": "2026-12-24T08:12:05+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
       "中美休战延半年",
-      "俄乌节日停火",
-      "美债收益率破5%"
+      "金价破3620",
+      "美稳定币细则落地"
     ]
   },
   "alerts": [
@@ -39,77 +39,77 @@
     {
       "id": "20261224-01",
       "category": "macro",
-      "tag": "美股",
+      "tag": "黄金",
       "impact": "bullish",
-      "summary": "AI股反弹带动纳指100涨1.1%，标普创三周新高",
-      "author": "@KobeissiLetter",
-      "engagement": "1.9k赞",
-      "posted_at": "2026-12-24T05:04:32+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2135844027501056008"
+      "summary": "现货黄金涨0.7%至3623.36美元/盎司",
+      "author": "@FirstSquawk",
+      "engagement": "15赞",
+      "posted_at": "2026-12-24T07:35:37+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135882048271458601"
     },
     {
       "id": "20261224-02",
       "category": "macro",
-      "tag": "通胀",
+      "tag": "加央行",
       "impact": "neutral",
-      "summary": "美11月PCE同比3.8%，核心升至3.4%超预期",
-      "author": "@KobeissiLetter",
-      "engagement": "3.7k赞",
-      "posted_at": "2026-12-23T21:33:35+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2135730539675996460"
+      "summary": "加拿大央行纪要：已就加息抗通胀达成明确共识",
+      "author": "@Reuters",
+      "engagement": "12赞",
+      "posted_at": "2026-12-24T07:40:14+08:00",
+      "url": "https://x.com/Reuters/status/2135883207241244832"
     },
     {
       "id": "20261224-03",
       "category": "macro",
-      "tag": "美债",
-      "impact": "bearish",
-      "summary": "美国10年期国债收益率盘中升至5.03%高位",
-      "author": "@zerohedge",
-      "engagement": "352赞",
-      "posted_at": "2026-12-23T23:01:27+08:00",
-      "url": "https://x.com/zerohedge/status/2135752651044520258"
+      "tag": "美联储",
+      "impact": "neutral",
+      "summary": "特朗普称美联储是比中国更大的“问题”",
+      "author": "@KobeissiLetter",
+      "engagement": "788赞",
+      "posted_at": "2026-12-24T07:38:57+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2135882884821192821"
     },
     {
       "id": "20261224-04",
-      "category": "geopolitics",
-      "tag": "芯片",
-      "impact": "neutral",
-      "summary": "彭博：特朗普暗示或否决对华芯片出口限制法案",
-      "author": "@business",
-      "engagement": "9赞",
-      "posted_at": "2026-12-24T06:54:04+08:00",
-      "url": "https://x.com/business/status/2135871588901826657"
+      "category": "macro",
+      "tag": "美股",
+      "impact": "bullish",
+      "summary": "AI股反弹带动纳指100涨1.1%，标普创三周新高",
+      "author": "@KobeissiLetter",
+      "engagement": "2.2k赞",
+      "posted_at": "2026-12-24T05:04:32+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2135844027501056008"
     },
     {
       "id": "20261224-05",
       "category": "geopolitics",
-      "tag": "古巴",
-      "impact": "risk",
-      "summary": "纽约时报：美国正制定可能打击古巴的军事计划",
-      "author": "@zerohedge",
-      "engagement": "1.2k赞",
-      "posted_at": "2026-12-24T00:46:00+08:00",
-      "url": "https://x.com/zerohedge/status/2135778964232691882"
+      "tag": "俄能源",
+      "impact": "neutral",
+      "summary": "路透：尽管油价大涨，俄油气收入料创六年新低",
+      "author": "@Reuters",
+      "engagement": "18赞",
+      "posted_at": "2026-12-24T07:30:12+08:00",
+      "url": "https://x.com/Reuters/status/2135880684895891786"
     },
     {
       "id": "20261224-06",
-      "category": "ai",
-      "tag": "AI芯片",
-      "impact": "bullish",
-      "summary": "SK海力士拟投100亿美元设立AI与芯片基金",
-      "author": "@business",
-      "engagement": "1赞",
-      "posted_at": "2026-12-24T07:06:04+08:00",
-      "url": "https://x.com/business/status/2135874608909652302"
+      "category": "geopolitics",
+      "tag": "星链",
+      "impact": "neutral",
+      "summary": "SpaceX证实星链限速措施干扰了乌克兰无人机行动",
+      "author": "@DeItaone",
+      "engagement": "271赞",
+      "posted_at": "2026-12-24T03:10:05+08:00",
+      "url": "https://x.com/DeItaone/status/2135815224867385568"
     },
     {
       "id": "20261224-07",
       "category": "ai",
       "tag": "OpenAI",
       "impact": "neutral",
-      "summary": "OpenAI展示新模型GPT-Ada人机协作游戏开发",
+      "summary": "OpenAI展示新模型GPT-Ada人机协作开发成果",
       "author": "@OpenAI",
-      "engagement": "11.0k赞",
+      "engagement": "11.7k赞",
       "posted_at": "2026-12-24T01:41:47+08:00",
       "url": "https://x.com/OpenAI/status/2135793003688288338"
     },
@@ -120,31 +120,31 @@
       "impact": "neutral",
       "summary": "Anthropic合作在Lean中形式化量子拓扑数学库",
       "author": "@AnthropicAI",
-      "engagement": "1.4k赞",
+      "engagement": "1.6k赞",
       "posted_at": "2026-12-24T05:17:06+08:00",
       "url": "https://x.com/AnthropicAI/status/2135847190467641383"
     },
     {
       "id": "20261224-09",
       "category": "crypto",
-      "tag": "BTC",
-      "impact": "bearish",
-      "summary": "比特币四季度跌43%，或创2022年以来最差季度",
-      "author": "@KobeissiLetter",
-      "engagement": "710赞",
-      "posted_at": "2026-12-24T01:15:00+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2135786262237987205"
+      "tag": "稳定币",
+      "impact": "neutral",
+      "summary": "美财政部正式敲定GENIUS法案稳定币州级监管细则",
+      "author": "@WatcherGuru",
+      "engagement": "3.5k赞",
+      "posted_at": "2026-12-24T04:14:02+08:00",
+      "url": "https://x.com/WatcherGuru/status/2135831318579818620"
     },
     {
       "id": "20261224-10",
       "category": "crypto",
-      "tag": "安全",
-      "impact": "risk",
-      "summary": "土耳其交易所Paribu热钱包被盗约1358万美元",
-      "author": "@lookonchain",
-      "engagement": "180赞",
-      "posted_at": "2026-12-23T19:33:40+08:00",
-      "url": "https://x.com/lookonchain/status/2135700360576799028"
+      "tag": "BTC",
+      "impact": "bearish",
+      "summary": "比特币四季度跌43%，或创2022年以来最差季度",
+      "author": "@KobeissiLetter",
+      "engagement": "736赞",
+      "posted_at": "2026-12-24T01:15:00+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2135786262237987205"
     }
   ]
 }
