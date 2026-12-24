@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T00:09:30+08:00",
+  "updated_at": "2026-12-25T01:07:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "中美休战提振美股，联储紧缩言论与美元走软推高金价",
-      "俄乌开启停火且美伊降温压低油价，伊朗航运风险犹存",
-      "Anthropic创历史新高，BTC ETF净流入伴DeFi安全事件"
+      "美核心通胀高企且房贷升至7.21%，联储加息压力延续",
+      "美中贸易休战延至2027年，俄乌假期停火延续但前景仍慎",
+      "Anthropic创历史新高，俄Sberbank开放BTC/ETH交易"
     ]
   },
   "alerts": [
@@ -17,126 +17,118 @@
       "title": "FT：俄乌正式开启假期停火",
       "posted_at": "2026-12-24T19:57:02+08:00",
       "url": "https://x.com/FT/status/2136068630026604946"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "阿曼湾",
-      "title": "英国海事机构更正：阿曼近海遭击中为拖船非油轮",
-      "posted_at": "2026-12-24T18:10:35+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136041841141375078"
     }
   ],
   "items": [
     {
       "id": "20261225-01",
-      "category": "geopolitics",
-      "tag": "俄乌局势",
+      "category": "macro",
+      "tag": "美国房贷",
       "impact": "neutral",
-      "summary": "俄媒：普京称俄方寻求与乌克兰实现持久和平",
+      "summary": "房地美：美国30年期固定房贷利率升至7.21%",
       "author": "@FirstSquawk",
-      "engagement": "1赞",
-      "posted_at": "2026-12-25T00:06:41+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136131456607068537"
+      "engagement": "6赞",
+      "posted_at": "2026-12-25T01:00:47+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136145070957248928"
     },
     {
       "id": "20261225-02",
+      "category": "crypto",
+      "tag": "BTC/ETH",
+      "impact": "bullish",
+      "summary": "俄最大银行Sberbank开放全量客户BTC/ETH交易",
+      "author": "@Cointelegraph",
+      "engagement": "16赞",
+      "posted_at": "2026-12-25T01:00:42+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136145050077692225"
+    },
+    {
+      "id": "20261225-03",
+      "category": "geopolitics",
+      "tag": "中美贸易",
+      "impact": "neutral",
+      "summary": "美联社：美中同意将贸易休战延长半年至2027年7月",
+      "author": "@AP",
+      "engagement": "12赞",
+      "posted_at": "2026-12-25T00:44:57+08:00",
+      "url": "https://x.com/AP/status/2136141088503009507"
+    },
+    {
+      "id": "20261225-04",
+      "category": "geopolitics",
+      "tag": "俄乌局势",
+      "impact": "neutral",
+      "summary": "普京称夺取顿涅茨克余部不易，暂未收到延长停火提议",
+      "author": "@FirstSquawk",
+      "engagement": "35赞",
+      "posted_at": "2026-12-25T00:15:23+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136133644783939628"
+    },
+    {
+      "id": "20261225-05",
       "category": "ai",
       "tag": "Anthropic",
       "impact": "bullish",
       "summary": "Anthropic股价突破160美元，创历史新高",
       "author": "@WatcherGuru",
-      "engagement": "891赞",
+      "engagement": "1.5k赞",
       "posted_at": "2026-12-24T23:40:11+08:00",
       "url": "https://x.com/WatcherGuru/status/2136124789735788623"
     },
     {
-      "id": "20261225-03",
-      "category": "crypto",
-      "tag": "加密ETF",
-      "impact": "neutral",
-      "summary": "美现货BTC ETF净流入1982万美元，ETH流出",
-      "author": "@Cointelegraph",
-      "engagement": "119赞",
-      "posted_at": "2026-12-24T23:00:44+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136114859297165735"
-    },
-    {
-      "id": "20261225-04",
+      "id": "20261225-06",
       "category": "macro",
       "tag": "美联储",
       "impact": "neutral",
-      "summary": "纽约联储主席威廉姆斯称明年或需进一步紧缩控通胀",
-      "author": "@unusual_whales",
-      "engagement": "243赞",
-      "posted_at": "2026-12-24T22:37:00+08:00",
-      "url": "https://x.com/unusual_whales/status/2136108886767935807"
-    },
-    {
-      "id": "20261225-05",
-      "category": "crypto",
-      "tag": "DeFi安全",
-      "impact": "risk",
-      "summary": "Butter Network遭攻击，损失约280万美元",
-      "author": "@Cointelegraph",
-      "engagement": "69赞",
-      "posted_at": "2026-12-24T22:00:32+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136099711970877715"
-    },
-    {
-      "id": "20261225-06",
-      "category": "geopolitics",
-      "tag": "伊朗航运",
-      "impact": "risk",
-      "summary": "伊朗称恢复航运正常须美方先满足谈判条件",
-      "author": "@FirstSquawk",
-      "engagement": "61赞",
-      "posted_at": "2026-12-24T21:56:01+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136098575147036925"
+      "summary": "CNBC：美11月核心通胀创多年新高，施压联储继续加息",
+      "author": "@CNBC",
+      "engagement": "9赞",
+      "posted_at": "2026-12-24T23:40:04+08:00",
+      "url": "https://x.com/CNBC/status/2136124760371122384"
     },
     {
       "id": "20261225-07",
-      "category": "macro",
-      "tag": "美股",
-      "impact": "bullish",
-      "summary": "路透：中美贸易休战提振美股圣诞前夕走高",
-      "author": "@Reuters",
-      "engagement": "29赞",
-      "posted_at": "2026-12-24T20:45:07+08:00",
-      "url": "https://x.com/Reuters/status/2136080730472006072"
-    },
-    {
-      "id": "20261225-08",
       "category": "ai",
       "tag": "Meta",
       "impact": "bearish",
       "summary": "路透：荷兰法院以隐私风险为由禁售Meta智能眼镜",
       "author": "@Reuters",
-      "engagement": "85赞",
-      "posted_at": "2026-12-24T20:40:05+08:00",
-      "url": "https://x.com/Reuters/status/2136079464589124089"
+      "engagement": "78赞",
+      "posted_at": "2026-12-24T23:30:00+08:00",
+      "url": "https://x.com/Reuters/status/2136122225933869523"
+    },
+    {
+      "id": "20261225-08",
+      "category": "macro",
+      "tag": "伦铝",
+      "impact": "risk",
+      "summary": "彭博：LME第四次出手限制价差，缓解伦铝历史性逼空",
+      "author": "@business",
+      "engagement": "26赞",
+      "posted_at": "2026-12-24T23:27:03+08:00",
+      "url": "https://x.com/business/status/2136121484707852638"
     },
     {
       "id": "20261225-09",
-      "category": "macro",
-      "tag": "原油",
-      "impact": "bearish",
-      "summary": "路透：特朗普排除立即对伊动武，国际油价延续跌势",
-      "author": "@Reuters",
-      "engagement": "20赞",
-      "posted_at": "2026-12-24T20:15:00+08:00",
-      "url": "https://x.com/Reuters/status/2136073151427527149"
+      "category": "crypto",
+      "tag": "DeFi安全",
+      "impact": "risk",
+      "summary": "Butter Network遭攻击，损失约280万美元",
+      "author": "@Cointelegraph",
+      "engagement": "82赞",
+      "posted_at": "2026-12-24T22:00:32+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136099711970877715"
     },
     {
       "id": "20261225-10",
-      "category": "macro",
-      "tag": "黄金",
-      "impact": "bullish",
-      "summary": "路透：美元走软推高金价，美联储加息担忧犹存",
-      "author": "@Reuters",
-      "engagement": "97赞",
-      "posted_at": "2026-12-24T20:10:04+08:00",
-      "url": "https://x.com/Reuters/status/2136071912522494064"
+      "category": "geopolitics",
+      "tag": "阿曼湾",
+      "impact": "neutral",
+      "summary": "英国海事机构更正：阿曼近海遭击中为拖船非油轮",
+      "author": "@FirstSquawk",
+      "engagement": "11赞",
+      "posted_at": "2026-12-24T18:10:35+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136041841141375078"
     }
   ]
 }
