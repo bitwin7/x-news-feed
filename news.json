@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24T15:04:51+08:00",
+  "updated_at": "2026-12-24T16:12:39+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "霍尔木兹与沙特能源遇袭风险",
-      "中美贸易休战延六个月与台海执法",
-      "日加央行利率信号与AI监管升温"
+      "中东冲突预警与油价回落、金价走高",
+      "俄乌圣诞停火监督与中印投资松绑",
+      "SK海力士百亿投AI与俄最大行开加密交易"
     ]
   },
   "alerts": [
@@ -38,6 +38,94 @@
   "items": [
     {
       "id": "20261224-01",
+      "category": "macro",
+      "tag": "黄金",
+      "impact": "bullish",
+      "summary": "路透：美元涨势暂歇，现货黄金小幅走高",
+      "author": "@Reuters",
+      "engagement": "5赞",
+      "posted_at": "2026-12-24T16:00:23+08:00",
+      "url": "https://x.com/Reuters/status/2136009077159285099"
+    },
+    {
+      "id": "20261224-02",
+      "category": "macro",
+      "tag": "铜",
+      "impact": "bullish",
+      "summary": "彭博：英美资源智利铜矿停产再延15个工作日",
+      "author": "@business",
+      "engagement": "7赞",
+      "posted_at": "2026-12-24T15:42:03+08:00",
+      "url": "https://x.com/business/status/2136004461940162696"
+    },
+    {
+      "id": "20261224-03",
+      "category": "geopolitics",
+      "tag": "俄乌停火",
+      "impact": "neutral",
+      "summary": "乌高官称美国已建立圣诞节停火监督机制",
+      "author": "@FirstSquawk",
+      "engagement": "8赞",
+      "posted_at": "2026-12-24T15:41:36+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136004347817582765"
+    },
+    {
+      "id": "20261224-04",
+      "category": "ai",
+      "tag": "AI芯片",
+      "impact": "bullish",
+      "summary": "路透：SK海力士将向AI与半导体投资100亿美元",
+      "author": "@Reuters",
+      "engagement": "18赞",
+      "posted_at": "2026-12-24T15:35:03+08:00",
+      "url": "https://x.com/Reuters/status/2136002701481607302"
+    },
+    {
+      "id": "20261224-05",
+      "category": "geopolitics",
+      "tag": "中印投资",
+      "impact": "neutral",
+      "summary": "彭博：印度放宽对中国等邻国赴印投资披露要求",
+      "author": "@business",
+      "engagement": "21赞",
+      "posted_at": "2026-12-24T15:24:03+08:00",
+      "url": "https://x.com/business/status/2135999934293742046"
+    },
+    {
+      "id": "20261224-06",
+      "category": "crypto",
+      "tag": "加密ETF",
+      "impact": "neutral",
+      "summary": "美比特币现货ETF净流入1982万美元，以太坊净流出",
+      "author": "@WuBlockchain",
+      "engagement": "11赞",
+      "posted_at": "2026-12-24T15:17:20+08:00",
+      "url": "https://x.com/WuBlockchain/status/2135998241875595366"
+    },
+    {
+      "id": "20261224-07",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "bullish",
+      "summary": "俄罗斯最大银行Sberbank在应用内正式上线加密交易",
+      "author": "@WatcherGuru",
+      "engagement": "783赞",
+      "posted_at": "2026-12-24T15:13:24+08:00",
+      "url": "https://x.com/WatcherGuru/status/2135997251562389987"
+    },
+    {
+      "id": "20261224-08",
+      "category": "macro",
+      "tag": "原油",
+      "impact": "bearish",
+      "summary": "路透：特朗普称排除立即对伊行动，国际油价走低",
+      "author": "@Reuters",
+      "engagement": "9赞",
+      "posted_at": "2026-12-24T15:00:29+08:00",
+      "url": "https://x.com/Reuters/status/2135994001228488823"
+    },
+    {
+      "id": "20261224-09",
       "category": "geopolitics",
       "tag": "台海",
       "impact": "neutral",
@@ -46,94 +134,6 @@
       "engagement": "23赞",
       "posted_at": "2026-12-24T14:30:12+08:00",
       "url": "https://x.com/Reuters/status/2135986380912173090"
-    },
-    {
-      "id": "20261224-02",
-      "category": "crypto",
-      "tag": "以太坊",
-      "impact": "neutral",
-      "summary": "以太坊基金会推出EthBench评测AI对协议理解力",
-      "author": "@Cointelegraph",
-      "engagement": "105赞",
-      "posted_at": "2026-12-24T14:00:05+08:00",
-      "url": "https://x.com/Cointelegraph/status/2135978799690813599"
-    },
-    {
-      "id": "20261224-03",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "巨鲸再提493枚BTC，近两月累计提币浮亏1.28亿美元",
-      "author": "@lookonchain",
-      "engagement": "93赞",
-      "posted_at": "2026-12-24T13:43:40+08:00",
-      "url": "https://x.com/lookonchain/status/2135974669337649192"
-    },
-    {
-      "id": "20261224-04",
-      "category": "macro",
-      "tag": "美股",
-      "impact": "bullish",
-      "summary": "FT：华尔街今年股票回购达1.2万亿美元创历史新高",
-      "author": "@FT",
-      "engagement": "3赞",
-      "posted_at": "2026-12-24T13:37:06+08:00",
-      "url": "https://x.com/FT/status/2135973016550924366"
-    },
-    {
-      "id": "20261224-05",
-      "category": "macro",
-      "tag": "日本央行",
-      "impact": "neutral",
-      "summary": "彭博：日央行植田和男称AI热潮是决定加息节奏关键因素",
-      "author": "@business",
-      "engagement": "12赞",
-      "posted_at": "2026-12-24T13:21:04+08:00",
-      "url": "https://x.com/business/status/2135968981668237793"
-    },
-    {
-      "id": "20261224-06",
-      "category": "geopolitics",
-      "tag": "中美贸易",
-      "impact": "neutral",
-      "summary": "路透：中美同意将贸易休战延长六个月，芯片摩擦仍存",
-      "author": "@Reuters",
-      "engagement": "40赞",
-      "posted_at": "2026-12-24T13:20:04+08:00",
-      "url": "https://x.com/Reuters/status/2135968731813626195"
-    },
-    {
-      "id": "20261224-07",
-      "category": "ai",
-      "tag": "英伟达",
-      "impact": "risk",
-      "summary": "彭博：新加坡就涉英伟达芯片走私案起诉Megaspeed",
-      "author": "@business",
-      "engagement": "35赞",
-      "posted_at": "2026-12-24T12:54:04+08:00",
-      "url": "https://x.com/business/status/2135962186098856385"
-    },
-    {
-      "id": "20261224-08",
-      "category": "macro",
-      "tag": "加拿大央行",
-      "impact": "neutral",
-      "summary": "路透：加央行纪要显示已就加息抗通胀达成明确共识",
-      "author": "@Reuters",
-      "engagement": "33赞",
-      "posted_at": "2026-12-24T11:50:04+08:00",
-      "url": "https://x.com/Reuters/status/2135946083033375074"
-    },
-    {
-      "id": "20261224-09",
-      "category": "ai",
-      "tag": "OpenAI",
-      "impact": "neutral",
-      "summary": "彭博：OpenAI收紧限制后恢复内部使用实验性智能体模型",
-      "author": "@business",
-      "engagement": "80赞",
-      "posted_at": "2026-12-24T11:27:03+08:00",
-      "url": "https://x.com/business/status/2135940290187759632"
     },
     {
       "id": "20261224-10",
