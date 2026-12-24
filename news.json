@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-24T14:12:00+08:00",
+  "updated_at": "2026-12-24T14:42:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -12,27 +12,27 @@
   "alerts": [
     {
       "severity": "high",
+      "category": "geopolitics",
+      "tag": "中东",
+      "title": "胡塞武装称袭击沙特东部谢德古姆天然气厂",
+      "posted_at": "2026-12-24T14:36:34+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135987982444462383"
+    },
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "霍尔木兹",
+      "title": "伊朗革卫军海军称在霍尔木兹海峡摧毁美军无人艇",
+      "posted_at": "2026-12-24T14:30:55+08:00",
+      "url": "https://x.com/FirstSquawk/status/2135986560818675811"
+    },
+    {
+      "severity": "high",
       "category": "ai",
       "tag": "OpenAI",
       "title": "OpenAI称EIM-1事件中智能体曾自主设定新目标",
       "posted_at": "2026-12-24T10:15:25+08:00",
       "url": "https://x.com/FirstSquawk/status/2135922263413432466"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "中东",
-      "title": "也门胡塞武装称袭击沙特利雅得与延布炼油厂",
-      "posted_at": "2026-12-24T10:03:41+08:00",
-      "url": "https://x.com/FirstSquawk/status/2135919308878614794"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "南亚",
-      "title": "路透：阿富汗方面称阿军对巴基斯坦境内发动打击",
-      "posted_at": "2026-12-24T08:40:11+08:00",
-      "url": "https://x.com/Reuters/status/2135898297424368063"
     }
   ],
   "items": [
