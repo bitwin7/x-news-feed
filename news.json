@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-24T20:24:47+08:00",
+  "updated_at": "2026-12-24T21:10:29+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "霍尔木兹局势叠加台海动态，特朗普表态后油价企稳",
-      "欧日央行释放利率信号，美元暂歇助黄金小幅走高",
+      "俄乌假期停火与美伊降温施压油价，中美芯片博弈升温",
+      "美元走软推高金价，美联储加息担忧与欧日央行信号交织",
       "OpenAI恢复争议模型内测，俄大行上线加密交易"
     ]
   },
@@ -38,6 +38,39 @@
   "items": [
     {
       "id": "20261224-01",
+      "category": "geopolitics",
+      "tag": "AI芯片",
+      "impact": "neutral",
+      "summary": "路透：中方警告若美推进AI芯片新禁令将坚决反制",
+      "author": "@Reuters",
+      "engagement": "0赞",
+      "posted_at": "2026-12-24T21:00:02+08:00",
+      "url": "https://x.com/Reuters/status/2136084486886736088"
+    },
+    {
+      "id": "20261224-02",
+      "category": "macro",
+      "tag": "原油",
+      "impact": "bearish",
+      "summary": "路透：特朗普排除立即对伊动武，国际油价延续跌势",
+      "author": "@Reuters",
+      "engagement": "1赞",
+      "posted_at": "2026-12-24T20:15:00+08:00",
+      "url": "https://x.com/Reuters/status/2136073151427527149"
+    },
+    {
+      "id": "20261224-03",
+      "category": "macro",
+      "tag": "黄金",
+      "impact": "bullish",
+      "summary": "路透：美元走软推高金价，美联储加息担忧犹存",
+      "author": "@Reuters",
+      "engagement": "15赞",
+      "posted_at": "2026-12-24T20:10:04+08:00",
+      "url": "https://x.com/Reuters/status/2136071912522494064"
+    },
+    {
+      "id": "20261224-04",
       "category": "ai",
       "tag": "OpenAI",
       "impact": "neutral",
@@ -48,18 +81,7 @@
       "url": "https://x.com/Reuters/status/2136063100239393099"
     },
     {
-      "id": "20261224-02",
-      "category": "macro",
-      "tag": "原油",
-      "impact": "neutral",
-      "summary": "路透：特朗普淡化对伊担忧，油轮遇袭后国际油价企稳",
-      "author": "@Reuters",
-      "engagement": "28赞",
-      "posted_at": "2026-12-24T19:10:04+08:00",
-      "url": "https://x.com/Reuters/status/2136056812231127042"
-    },
-    {
-      "id": "20261224-03",
+      "id": "20261224-05",
       "category": "geopolitics",
       "tag": "台海",
       "impact": "neutral",
@@ -70,7 +92,7 @@
       "url": "https://x.com/Reuters/status/2136048000686268449"
     },
     {
-      "id": "20261224-04",
+      "id": "20261224-06",
       "category": "macro",
       "tag": "日本央行",
       "impact": "neutral",
@@ -81,18 +103,7 @@
       "url": "https://x.com/Reuters/status/2136035441174323571"
     },
     {
-      "id": "20261224-05",
-      "category": "ai",
-      "tag": "AI芯片",
-      "impact": "neutral",
-      "summary": "路透：新加坡将起诉英伟达芯片走私案核心云商",
-      "author": "@Reuters",
-      "engagement": "10赞",
-      "posted_at": "2026-12-24T17:35:04+08:00",
-      "url": "https://x.com/Reuters/status/2136032905478476071"
-    },
-    {
-      "id": "20261224-06",
+      "id": "20261224-07",
       "category": "macro",
       "tag": "欧洲央行",
       "impact": "neutral",
@@ -101,17 +112,6 @@
       "engagement": "68赞",
       "posted_at": "2026-12-24T17:19:55+08:00",
       "url": "https://x.com/FirstSquawk/status/2136029090776039793"
-    },
-    {
-      "id": "20261224-07",
-      "category": "geopolitics",
-      "tag": "中美贸易",
-      "impact": "neutral",
-      "summary": "路透：中美延长贸易休战半年，中方仍评估反制新法案",
-      "author": "@Reuters",
-      "engagement": "36赞",
-      "posted_at": "2026-12-24T17:15:00+08:00",
-      "url": "https://x.com/Reuters/status/2136027852965552461"
     },
     {
       "id": "20261224-08",
@@ -126,17 +126,6 @@
     },
     {
       "id": "20261224-09",
-      "category": "macro",
-      "tag": "黄金",
-      "impact": "bullish",
-      "summary": "路透：美元涨势暂歇，现货黄金小幅走高",
-      "author": "@Reuters",
-      "engagement": "61赞",
-      "posted_at": "2026-12-24T16:00:23+08:00",
-      "url": "https://x.com/Reuters/status/2136009077159285099"
-    },
-    {
-      "id": "20261224-10",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bullish",
@@ -145,6 +134,17 @@
       "engagement": "2.0k赞",
       "posted_at": "2026-12-24T15:13:24+08:00",
       "url": "https://x.com/WatcherGuru/status/2135997251562389987"
+    },
+    {
+      "id": "20261224-10",
+      "category": "ai",
+      "tag": "开源推理",
+      "impact": "neutral",
+      "summary": "Rust开源引擎支持苹果芯片23GB内存跑95B模型",
+      "author": "erfanzar/inferrax",
+      "engagement": "573★",
+      "posted_at": "2026-12-24T03:35:01+08:00",
+      "url": "https://github.com/erfanzar/inferrax"
     }
   ]
 }
