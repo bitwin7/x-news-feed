@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T06:06:59+08:00",
+  "updated_at": "2026-12-25T07:12:57+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "美股平安夜收涨录得周线连阳，黄金升至3639美元",
-      "特朗普拟签对华AI芯片法案，霍尔木兹与美古局势仍受关注",
-      "美债上限剩余空间4711亿美元，WalletConnect遭数据泄露"
+      "特朗普拟签对华AI芯片出口法案，中方警告反制",
+      "美股收涨黄金升至3639美元，美天然气因暖冬走低",
+      "美伊与美古局势仍受关注，俄最大银行上线BTC/ETH交易"
     ]
   },
   "alerts": [
@@ -22,111 +22,111 @@
   "items": [
     {
       "id": "20261225-01",
+      "category": "breaking",
+      "tag": "AI芯片管制",
+      "impact": "risk",
+      "summary": "路透：特朗普将签对华AI芯片限令，中方警告采取反制",
+      "author": "@Reuters",
+      "engagement": "2赞",
+      "posted_at": "2026-12-25T07:10:05+08:00",
+      "url": "https://x.com/Reuters/status/2136238007480893520"
+    },
+    {
+      "id": "20261225-02",
+      "category": "macro",
+      "tag": "天然气",
+      "impact": "bearish",
+      "summary": "暖冬预期压低需求，美天然气期货跌2.8%至3.44美元",
+      "author": "@FirstSquawk",
+      "engagement": "3赞",
+      "posted_at": "2026-12-25T07:01:29+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136235847213285562"
+    },
+    {
+      "id": "20261225-03",
+      "category": "geopolitics",
+      "tag": "美伊局势",
+      "impact": "neutral",
+      "summary": "特朗普称美掌控伊朗局势，警告伊朗若不收敛后果严重",
+      "author": "@FirstSquawk",
+      "engagement": "36赞",
+      "posted_at": "2026-12-25T06:32:16+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136228491234549925"
+    },
+    {
+      "id": "20261225-04",
       "category": "macro",
       "tag": "美股",
       "impact": "bullish",
-      "summary": "美股收涨录得周线连阳，受益大型科技股与中美休战延长",
+      "summary": "美股收涨录得周线连阳，科技股与中美休战延长提振",
       "author": "@Reuters",
       "engagement": "6赞",
       "posted_at": "2026-12-25T05:40:00+08:00",
       "url": "https://x.com/Reuters/status/2136215338005999637"
     },
     {
-      "id": "20261225-02",
+      "id": "20261225-05",
       "category": "macro",
       "tag": "黄金",
       "impact": "bullish",
       "summary": "现货黄金涨0.4%至3639美元，油价回落与美元走软提振",
       "author": "@FirstSquawk",
-      "engagement": "7赞",
+      "engagement": "11赞",
       "posted_at": "2026-12-25T05:37:29+08:00",
       "url": "https://x.com/FirstSquawk/status/2136214707350688055"
     },
     {
-      "id": "20261225-03",
-      "category": "macro",
-      "tag": "美债上限",
-      "impact": "neutral",
-      "summary": "美财政部：截至23日美债上限剩余发债空间4711亿美元",
-      "author": "@FirstSquawk",
-      "engagement": "33赞",
-      "posted_at": "2026-12-25T05:07:12+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136207086132568432"
-    },
-    {
-      "id": "20261225-04",
+      "id": "20261225-06",
       "category": "crypto",
       "tag": "加密安全",
       "impact": "risk",
       "summary": "WalletConnect遭数据泄露，称钱包与交易未受损",
       "author": "@Cointelegraph",
-      "engagement": "77赞",
+      "engagement": "89赞",
       "posted_at": "2026-12-25T05:00:34+08:00",
       "url": "https://x.com/Cointelegraph/status/2136205416396664970"
     },
     {
-      "id": "20261225-05",
+      "id": "20261225-07",
       "category": "geopolitics",
       "tag": "美古局势",
       "impact": "neutral",
-      "summary": "FT：美对古巴动武猜测升温，民主党警告须先获国会授权",
+      "summary": "FT：美对古巴动武猜测升温，民主党警告须获国会授权",
       "author": "@FT",
       "engagement": "24赞",
       "posted_at": "2026-12-25T04:57:37+08:00",
       "url": "https://x.com/FT/status/2136204674252313063"
     },
     {
-      "id": "20261225-06",
-      "category": "crypto",
-      "tag": "BTC安全",
-      "impact": "neutral",
-      "summary": "币安转移50.6万枚BTC至新地址，防范量子计算风险",
-      "author": "@Cointelegraph",
-      "engagement": "238赞",
-      "posted_at": "2026-12-25T04:00:33+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136190313106382933"
-    },
-    {
-      "id": "20261225-07",
-      "category": "geopolitics",
-      "tag": "原油/中东",
-      "impact": "neutral",
-      "summary": "美财长贝森特：霍尔木兹海峡照常开放，否认油轮触雷",
-      "author": "@FirstSquawk",
-      "engagement": "43赞",
-      "posted_at": "2026-12-25T03:46:23+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136186748703298000"
-    },
-    {
       "id": "20261225-08",
-      "category": "breaking",
-      "tag": "AI芯片管制",
-      "impact": "risk",
-      "summary": "路透：特朗普将签收紧对华先进AI芯片出口法案",
-      "author": "@Reuters",
-      "engagement": "36赞",
-      "posted_at": "2026-12-25T03:05:59+08:00",
-      "url": "https://x.com/Reuters/status/2136176580095287389"
+      "category": "crypto",
+      "tag": "BTC/ETH",
+      "impact": "bullish",
+      "summary": "俄最大银行上线BTC/ETH交易，钱包申请超4万",
+      "author": "@Cointelegraph",
+      "engagement": "156赞",
+      "posted_at": "2026-12-25T01:00:42+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136145050077692225"
     },
     {
       "id": "20261225-09",
       "category": "ai",
-      "tag": "数据中心",
+      "tag": "开源Agent",
       "impact": "neutral",
-      "summary": "纽约州要求大型数据中心用70%绿电，延禁建至2027",
-      "author": "@FirstSquawk",
-      "engagement": "79赞",
-      "posted_at": "2026-12-25T02:31:22+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136167867569819912"
+      "summary": "英伟达开源电脑操作框架NOCA，GitHub热议",
+      "author": "NVIDIA/NOCA",
+      "engagement": "12.2k stars",
+      "posted_at": "2026-12-24T23:03:00+08:00",
+      "url": "https://github.com/NVIDIA/NOCA"
     },
     {
       "id": "20261225-10",
       "category": "ai",
       "tag": "Mistral",
       "impact": "neutral",
-      "summary": "Mistral升级Vibe框架，Nano分升至42",
+      "summary": "Mistral升级Vibe编码框架，Nano分升至42",
       "author": "@MistralAI",
-      "engagement": "4.2k赞",
+      "engagement": "4.4k赞",
       "posted_at": "2026-12-24T22:56:04+08:00",
       "url": "https://x.com/MistralAI/status/2136113685974421903"
     }
