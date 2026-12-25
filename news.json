@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T00:05:25+08:00",
+  "updated_at": "2026-12-26T00:15:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "Coinbase失窃逾8000万美元，BTC ETF净流入逾1亿",
-      "俄乌圣诞停火维持，中美芯片博弈升温",
-      "华尔街聚焦黄金2027年复苏与美联储利率路径"
+      "芬兰称击落物体疑为俄巡航导弹，俄乌停火承压",
+      "美股增发远超回购，中国央行表态维稳金融市场",
+      "Coinbase失窃逾8000万，BTC ETF单日净流入逾1亿"
     ]
   },
   "alerts": [
@@ -37,106 +37,106 @@
   ],
   "items": [
     {
-      "id": "20261225-01",
+      "id": "20261226-01",
+      "category": "macro",
+      "tag": "美股供给",
+      "impact": "neutral",
+      "summary": "彭博：美股股票发行远超回购，近半来自Anthropic等",
+      "author": "@unusual_whales",
+      "engagement": "60赞",
+      "posted_at": "2026-12-26T00:01:00+08:00",
+      "url": "https://x.com/unusual_whales/status/2136492415309533635"
+    },
+    {
+      "id": "20261226-02",
+      "category": "macro",
+      "tag": "中国央行",
+      "impact": "neutral",
+      "summary": "路透：中国央行表态将坚决维护金融市场稳定",
+      "author": "@Reuters",
+      "engagement": "13赞",
+      "posted_at": "2026-12-25T23:45:04+08:00",
+      "url": "https://x.com/Reuters/status/2136488406360195524"
+    },
+    {
+      "id": "20261226-03",
       "category": "geopolitics",
       "tag": "俄乌局势",
       "impact": "neutral",
       "summary": "美军欧洲司令部：俄乌圣诞停火协议目前维持有效",
       "author": "@DeItaone",
-      "engagement": "150赞",
+      "engagement": "234赞",
       "posted_at": "2026-12-25T22:25:45+08:00",
       "url": "https://x.com/DeItaone/status/2136468442622620064"
     },
     {
-      "id": "20261225-02",
+      "id": "20261226-04",
       "category": "crypto",
       "tag": "BTC ETF",
       "impact": "bullish",
       "summary": "比特币ETF单日净流入1.09亿美元，增持2187枚",
       "author": "@lookonchain",
-      "engagement": "44赞",
+      "engagement": "73赞",
       "posted_at": "2026-12-25T22:22:59+08:00",
       "url": "https://x.com/lookonchain/status/2136467748725395531"
     },
     {
-      "id": "20261225-03",
+      "id": "20261226-05",
       "category": "macro",
       "tag": "黄金",
       "impact": "neutral",
       "summary": "FT：华尔街投行料黄金年底重挫后于2027年复苏",
       "author": "@FT",
-      "engagement": "33赞",
+      "engagement": "94赞",
       "posted_at": "2026-12-25T22:12:30+08:00",
       "url": "https://x.com/FT/status/2136465108616323518"
     },
     {
-      "id": "20261225-04",
+      "id": "20261226-06",
       "category": "crypto",
       "tag": "加密监管",
       "impact": "neutral",
       "summary": "阿根廷2027年起扩大加密税务数据共享，豁免自托管钱包",
       "author": "@Cointelegraph",
-      "engagement": "92赞",
+      "engagement": "134赞",
       "posted_at": "2026-12-25T22:01:33+08:00",
       "url": "https://x.com/Cointelegraph/status/2136462353088524792"
     },
     {
-      "id": "20261225-05",
+      "id": "20261226-07",
       "category": "breaking",
       "tag": "加密安全",
       "impact": "neutral",
       "summary": "Coinbase证实漏洞致8000万美元公司资金被盗",
       "author": "@WatcherGuru",
-      "engagement": "3.2k赞",
+      "engagement": "3.9k赞",
       "posted_at": "2026-12-25T21:06:40+08:00",
       "url": "https://x.com/WatcherGuru/status/2136448541086331070"
     },
     {
-      "id": "20261225-06",
-      "category": "macro",
-      "tag": "黄金利率",
-      "impact": "neutral",
-      "summary": "瑞银料黄金3500美元盘整，预计美联储明年初再加息两次",
-      "author": "@unusual_whales",
-      "engagement": "257赞",
-      "posted_at": "2026-12-25T21:01:00+08:00",
-      "url": "https://x.com/unusual_whales/status/2136447116310454604"
-    },
-    {
-      "id": "20261225-07",
+      "id": "20261226-08",
       "category": "geopolitics",
-      "tag": "中美芯片",
+      "tag": "北约俄乌",
       "impact": "neutral",
-      "summary": "特朗普称将签署法案，收紧中国获取美国先进AI芯片",
+      "summary": "芬兰称此前击落的闯境物体极可能为俄罗斯巡航导弹",
       "author": "@Reuters",
-      "engagement": "16赞",
-      "posted_at": "2026-12-25T21:00:11+08:00",
-      "url": "https://x.com/Reuters/status/2136446909619327246"
+      "engagement": "796赞",
+      "posted_at": "2026-12-25T19:35:05+08:00",
+      "url": "https://x.com/Reuters/status/2136425493557555442"
     },
     {
-      "id": "20261225-08",
-      "category": "macro",
-      "tag": "中国财政",
-      "impact": "neutral",
-      "summary": "路透：中国计划明年扩大财政支出以提振经济",
-      "author": "@Reuters",
-      "engagement": "3赞",
-      "posted_at": "2026-12-25T20:00:10+08:00",
-      "url": "https://x.com/Reuters/status/2136431807952261443"
-    },
-    {
-      "id": "20261225-09",
+      "id": "20261226-09",
       "category": "ai",
       "tag": "AI电商",
       "impact": "neutral",
       "summary": "FT：亚马逊向AI购物助手敞开大门，权衡广告收入风险",
       "author": "@FT",
-      "engagement": "16赞",
+      "engagement": "63赞",
       "posted_at": "2026-12-25T19:36:36+08:00",
       "url": "https://x.com/FT/status/2136425878502449648"
     },
     {
-      "id": "20261225-10",
+      "id": "20261226-10",
       "category": "ai",
       "tag": "开源Agent",
       "impact": "neutral",
