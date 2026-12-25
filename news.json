@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T20:10:00+08:00",
+  "updated_at": "2026-12-25T21:10:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "中美出口管制博弈升级，芬兰确认击落俄巡航导弹",
-      "中国明年拟扩大财政支出，日本创纪录预算引担忧",
-      "比特币重返5万美元，Coinbase现8000万美元异常提币"
+      "Coinbase证实8000万美元被盗，比特币守稳5万美元",
+      "特朗普拟签对华AI芯片限制法案，红海船只再遇袭",
+      "中国明年拟扩财政支出，爱尔兰组建加密政策顾问团"
     ]
   },
   "alerts": [
@@ -38,6 +38,50 @@
   "items": [
     {
       "id": "20261225-01",
+      "category": "breaking",
+      "tag": "加密安全",
+      "impact": "neutral",
+      "summary": "Coinbase证实漏洞致8000万美元公司资金被盗",
+      "author": "@WatcherGuru",
+      "engagement": "126赞",
+      "posted_at": "2026-12-25T21:06:40+08:00",
+      "url": "https://x.com/WatcherGuru/status/2136448541086331070"
+    },
+    {
+      "id": "20261225-02",
+      "category": "geopolitics",
+      "tag": "中美芯片",
+      "impact": "neutral",
+      "summary": "特朗普称将签署法案，收紧中国获取美国先进AI芯片",
+      "author": "@Reuters",
+      "engagement": "2赞",
+      "posted_at": "2026-12-25T21:00:11+08:00",
+      "url": "https://x.com/Reuters/status/2136446909619327246"
+    },
+    {
+      "id": "20261225-03",
+      "category": "geopolitics",
+      "tag": "红海航运",
+      "impact": "neutral",
+      "summary": "军方消息称也门拉斯伊萨港一艘船只遇袭，红海风险升温",
+      "author": "@Reuters",
+      "engagement": "13赞",
+      "posted_at": "2026-12-25T20:35:05+08:00",
+      "url": "https://x.com/Reuters/status/2136440592607391849"
+    },
+    {
+      "id": "20261225-04",
+      "category": "crypto",
+      "tag": "加密监管",
+      "impact": "neutral",
+      "summary": "爱尔兰邀瑞波、贝莱德与Kraken高管任加密顾问",
+      "author": "@Cointelegraph",
+      "engagement": "173赞",
+      "posted_at": "2026-12-25T20:01:08+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136432052039770198"
+    },
+    {
+      "id": "20261225-05",
       "category": "macro",
       "tag": "中国财政",
       "impact": "neutral",
@@ -48,18 +92,7 @@
       "url": "https://x.com/Reuters/status/2136431807952261443"
     },
     {
-      "id": "20261225-02",
-      "category": "breaking",
-      "tag": "加密安全",
-      "impact": "neutral",
-      "summary": "Coinbase约8000万美元异动，疑涉机构或银行被盗",
-      "author": "@WuBlockchain",
-      "engagement": "19赞",
-      "posted_at": "2026-12-25T19:53:39+08:00",
-      "url": "https://x.com/WuBlockchain/status/2136430169187356719"
-    },
-    {
-      "id": "20261225-03",
+      "id": "20261225-06",
       "category": "ai",
       "tag": "AI电商",
       "impact": "neutral",
@@ -70,7 +103,7 @@
       "url": "https://x.com/FT/status/2136425878502449648"
     },
     {
-      "id": "20261225-04",
+      "id": "20261225-07",
       "category": "geopolitics",
       "tag": "俄芬局势",
       "impact": "neutral",
@@ -81,29 +114,7 @@
       "url": "https://x.com/Reuters/status/2136425493557555442"
     },
     {
-      "id": "20261225-05",
-      "category": "geopolitics",
-      "tag": "日美防务",
-      "impact": "neutral",
-      "summary": "日本同意创纪录支付100亿美元驻日美军分摊费用",
-      "author": "@Reuters",
-      "engagement": "17赞",
-      "posted_at": "2026-12-25T18:35:03+08:00",
-      "url": "https://x.com/Reuters/status/2136410388560273569"
-    },
-    {
-      "id": "20261225-06",
-      "category": "crypto",
-      "tag": "日元稳定币",
-      "impact": "neutral",
-      "summary": "SBI与Startale将于1月6日在以太坊推日元稳定币",
-      "author": "@Cointelegraph",
-      "engagement": "87赞",
-      "posted_at": "2026-12-25T18:30:50+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136409325933338677"
-    },
-    {
-      "id": "20261225-07",
+      "id": "20261225-08",
       "category": "macro",
       "tag": "日本财政",
       "impact": "neutral",
@@ -114,7 +125,7 @@
       "url": "https://x.com/Reuters/status/2136404099717341348"
     },
     {
-      "id": "20261225-08",
+      "id": "20261225-09",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bullish",
@@ -125,7 +136,7 @@
       "url": "https://x.com/WatcherGuru/status/2136370230561779856"
     },
     {
-      "id": "20261225-09",
+      "id": "20261225-10",
       "category": "ai",
       "tag": "开源Agent",
       "impact": "neutral",
@@ -134,17 +145,6 @@
       "engagement": "12.8k stars",
       "posted_at": "2026-12-25T10:31:01+08:00",
       "url": "https://github.com/NVIDIA/NOCA"
-    },
-    {
-      "id": "20261225-10",
-      "category": "ai",
-      "tag": "Grok 4.8",
-      "impact": "neutral",
-      "summary": "马斯克：Grok 4.8选定1.8T循环模型并进RL",
-      "author": "@elonmusk",
-      "engagement": "43.5k赞",
-      "posted_at": "2026-12-25T06:08:59+08:00",
-      "url": "https://x.com/elonmusk/status/2136222634945790377"
     }
   ]
 }
