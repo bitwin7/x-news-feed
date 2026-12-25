@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T08:08:36+08:00",
+  "updated_at": "2026-12-25T09:06:59+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "东京通胀加速支撑日银加息，外资大举净买日股",
-      "特朗普拟签对华AI芯片限令，美乌美伊及S-400动向受关注",
-      "现货黄金升至3639美元，币安大额迁址防范BTC量子风险"
+      "日本批9370亿美元创纪录预算，东京通胀加速支撑加息",
+      "特朗普拟签对华AI芯片限令，美乌军援与煤关税受关注",
+      "马斯克预告Grok 4.8圣诞后发测，币安迁址防量子风险"
     ]
   },
   "alerts": [
@@ -25,49 +25,41 @@
       "title": "东京12月通胀加速至年内最快，日本央行维持加息路径",
       "posted_at": "2026-12-25T07:42:03+08:00",
       "url": "https://x.com/business/status/2136246054706188605"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "霍尔木兹",
-      "title": "伊朗军方称霍尔木兹海峡以东又一油轮起火",
-      "posted_at": "2026-12-25T02:18:42+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136164680385306708"
     }
   ],
   "items": [
     {
       "id": "20261225-01",
-      "category": "geopolitics",
-      "tag": "美乌军援",
+      "category": "macro",
+      "tag": "日本财政",
       "impact": "neutral",
-      "summary": "特朗普称美将助乌获爱国者导弹系统，称基辅需要",
-      "author": "@FirstSquawk",
-      "engagement": "20赞",
-      "posted_at": "2026-12-25T07:41:28+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136245907477967044"
+      "summary": "日本内阁批准9370亿美元创纪录预算，加剧财政担忧",
+      "author": "@business",
+      "engagement": "12赞",
+      "posted_at": "2026-12-25T08:45:06+08:00",
+      "url": "https://x.com/business/status/2136261921691086878"
     },
     {
       "id": "20261225-02",
-      "category": "macro",
-      "tag": "日本股市",
-      "impact": "bullish",
-      "summary": "外资今年买入日股规模有望创2013年来新高",
+      "category": "geopolitics",
+      "tag": "美乌军援",
+      "impact": "neutral",
+      "summary": "特朗普称美将经北约盟友向乌提供新一批爱国者导弹",
       "author": "@business",
-      "engagement": "7赞",
-      "posted_at": "2026-12-25T07:39:03+08:00",
-      "url": "https://x.com/business/status/2136245300725473764"
+      "engagement": "22赞",
+      "posted_at": "2026-12-25T08:33:04+08:00",
+      "url": "https://x.com/business/status/2136258891000222176"
     },
     {
       "id": "20261225-03",
       "category": "geopolitics",
-      "tag": "美伊局势",
+      "tag": "美国关税",
       "impact": "neutral",
-      "summary": "特朗普称美方力求在伊朗取胜，未完成前不宣布胜利",
+      "summary": "特朗普签署文件对无烟煤进口加征100%关税扶持美煤企",
       "author": "@FirstSquawk",
-      "engagement": "46赞",
-      "posted_at": "2026-12-25T07:29:41+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136242940074983867"
+      "engagement": "37赞",
+      "posted_at": "2026-12-25T08:08:55+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136252817346351220"
     },
     {
       "id": "20261225-04",
@@ -82,14 +74,14 @@
     },
     {
       "id": "20261225-05",
-      "category": "macro",
-      "tag": "天然气",
-      "impact": "bearish",
-      "summary": "暖冬预期压低需求，美天然气期货跌2.8%至3.44美元",
-      "author": "@FirstSquawk",
-      "engagement": "5赞",
-      "posted_at": "2026-12-25T07:01:29+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136235847213285562"
+      "category": "ai",
+      "tag": "Grok 4.8",
+      "impact": "neutral",
+      "summary": "马斯克：Grok 4.8圣诞后发测，3.6T版已开训",
+      "author": "@elonmusk",
+      "engagement": "22.2k赞",
+      "posted_at": "2026-12-25T06:08:59+08:00",
+      "url": "https://x.com/elonmusk/status/2136222634945790377"
     },
     {
       "id": "20261225-06",
@@ -105,27 +97,38 @@
     {
       "id": "20261225-07",
       "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "币安转移50.6万枚BTC至新址，防量子风险降公钥暴露",
+      "tag": "WalletConnect",
+      "impact": "risk",
+      "summary": "WalletConnect确认用户信息泄露，暂未波及交易",
       "author": "@Cointelegraph",
-      "engagement": "320赞",
-      "posted_at": "2026-12-25T04:00:33+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136190313106382933"
+      "engagement": "100赞",
+      "posted_at": "2026-12-25T05:00:34+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136205416396664970"
     },
     {
       "id": "20261225-08",
       "category": "crypto",
-      "tag": "BTC/ETH",
-      "impact": "bullish",
-      "summary": "俄最大银行上线BTC/ETH交易，钱包申请超4万",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "币安转移50.6万枚BTC至新址，防量子风险降公钥暴露",
       "author": "@Cointelegraph",
-      "engagement": "168赞",
-      "posted_at": "2026-12-25T01:00:42+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136145050077692225"
+      "engagement": "385赞",
+      "posted_at": "2026-12-25T04:00:33+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136190313106382933"
     },
     {
       "id": "20261225-09",
+      "category": "geopolitics",
+      "tag": "原油",
+      "impact": "risk",
+      "summary": "伊朗军方称霍尔木兹海峡以东又一油轮起火，航运风险升",
+      "author": "@FirstSquawk",
+      "engagement": "51赞",
+      "posted_at": "2026-12-25T02:18:42+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136164680385306708"
+    },
+    {
+      "id": "20261225-10",
       "category": "ai",
       "tag": "开源Agent",
       "impact": "neutral",
@@ -134,17 +137,6 @@
       "engagement": "12.2k stars",
       "posted_at": "2026-12-24T23:03:00+08:00",
       "url": "https://github.com/NVIDIA/NOCA"
-    },
-    {
-      "id": "20261225-10",
-      "category": "ai",
-      "tag": "Mistral",
-      "impact": "neutral",
-      "summary": "Mistral升级Vibe编码框架，Nano分升至42",
-      "author": "@MistralAI",
-      "engagement": "4.5k赞",
-      "posted_at": "2026-12-24T22:56:04+08:00",
-      "url": "https://x.com/MistralAI/status/2136113685974421903"
     }
   ]
 }
