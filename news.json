@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T20:07:00+08:00",
+  "updated_at": "2026-12-25T20:10:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "霍尔木兹油轮触雷，芬兰称击落疑似俄导弹",
-      "中国央行重申适度宽松，日本创纪录预算引财政担忧",
-      "比特币重返5万美元，巨鲸大举增持ETH与日元稳定币落地"
+      "中美出口管制博弈升级，芬兰确认击落俄巡航导弹",
+      "中国明年拟扩大财政支出，日本创纪录预算引担忧",
+      "比特币重返5万美元，Coinbase现8000万美元异常提币"
     ]
   },
   "alerts": [
@@ -38,17 +38,50 @@
   "items": [
     {
       "id": "20261225-01",
-      "category": "geopolitics",
-      "tag": "俄芬局势",
+      "category": "macro",
+      "tag": "中国财政",
       "impact": "neutral",
-      "summary": "芬兰总统称本周击落一枚疑似俄罗斯导弹",
-      "author": "@FirstSquawk",
-      "engagement": "4赞",
-      "posted_at": "2026-12-25T18:51:04+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136414417285968102"
+      "summary": "路透：中国计划明年扩大财政支出以提振经济",
+      "author": "@Reuters",
+      "engagement": "3赞",
+      "posted_at": "2026-12-25T20:00:10+08:00",
+      "url": "https://x.com/Reuters/status/2136431807952261443"
     },
     {
       "id": "20261225-02",
+      "category": "breaking",
+      "tag": "加密安全",
+      "impact": "neutral",
+      "summary": "Coinbase约8000万美元异动，疑涉机构或银行被盗",
+      "author": "@WuBlockchain",
+      "engagement": "19赞",
+      "posted_at": "2026-12-25T19:53:39+08:00",
+      "url": "https://x.com/WuBlockchain/status/2136430169187356719"
+    },
+    {
+      "id": "20261225-03",
+      "category": "ai",
+      "tag": "AI电商",
+      "impact": "neutral",
+      "summary": "FT：亚马逊向AI购物助手敞开大门，权衡广告收入风险",
+      "author": "@FT",
+      "engagement": "16赞",
+      "posted_at": "2026-12-25T19:36:36+08:00",
+      "url": "https://x.com/FT/status/2136425878502449648"
+    },
+    {
+      "id": "20261225-04",
+      "category": "geopolitics",
+      "tag": "俄芬局势",
+      "impact": "neutral",
+      "summary": "芬兰确认本周击落的物体为俄罗斯巡航导弹",
+      "author": "@Reuters",
+      "engagement": "85赞",
+      "posted_at": "2026-12-25T19:35:05+08:00",
+      "url": "https://x.com/Reuters/status/2136425493557555442"
+    },
+    {
+      "id": "20261225-05",
       "category": "geopolitics",
       "tag": "日美防务",
       "impact": "neutral",
@@ -59,40 +92,18 @@
       "url": "https://x.com/Reuters/status/2136410388560273569"
     },
     {
-      "id": "20261225-03",
+      "id": "20261225-06",
       "category": "crypto",
       "tag": "日元稳定币",
       "impact": "neutral",
       "summary": "SBI与Startale将于1月6日在以太坊推日元稳定币",
       "author": "@Cointelegraph",
-      "engagement": "39赞",
+      "engagement": "87赞",
       "posted_at": "2026-12-25T18:30:50+08:00",
       "url": "https://x.com/Cointelegraph/status/2136409325933338677"
     },
     {
-      "id": "20261225-04",
-      "category": "crypto",
-      "tag": "ETH",
-      "impact": "bullish",
-      "summary": "疑似巨鲸提8600万美元并买入41791枚ETH",
-      "author": "@lookonchain",
-      "engagement": "75赞",
-      "posted_at": "2026-12-25T18:24:34+08:00",
-      "url": "https://x.com/lookonchain/status/2136407750443966845"
-    },
-    {
-      "id": "20261225-05",
-      "category": "macro",
-      "tag": "中国央行",
-      "impact": "neutral",
-      "summary": "中国央行重申维持适度宽松货币政策立场",
-      "author": "@FirstSquawk",
-      "engagement": "9赞",
-      "posted_at": "2026-12-25T18:16:15+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136405656181817498"
-    },
-    {
-      "id": "20261225-06",
+      "id": "20261225-07",
       "category": "macro",
       "tag": "日本财政",
       "impact": "neutral",
@@ -101,17 +112,6 @@
       "engagement": "16赞",
       "posted_at": "2026-12-25T18:10:04+08:00",
       "url": "https://x.com/Reuters/status/2136404099717341348"
-    },
-    {
-      "id": "20261225-07",
-      "category": "breaking",
-      "tag": "韩国网络安全",
-      "impact": "neutral",
-      "summary": "韩国海关疑遭AI黑客攻破，约86万旅客个人信息泄露",
-      "author": "@Reuters",
-      "engagement": "13赞",
-      "posted_at": "2026-12-25T16:36:31+08:00",
-      "url": "https://x.com/Reuters/status/2136380558871814608"
     },
     {
       "id": "20261225-08",
@@ -131,7 +131,7 @@
       "impact": "neutral",
       "summary": "英伟达开源电脑代理NOCA爆火，支持桌面终端隔离执行",
       "author": "NVIDIA/NOCA",
-      "engagement": "12.7k stars",
+      "engagement": "12.8k stars",
       "posted_at": "2026-12-25T10:31:01+08:00",
       "url": "https://github.com/NVIDIA/NOCA"
     },
@@ -142,7 +142,7 @@
       "impact": "neutral",
       "summary": "马斯克：Grok 4.8选定1.8T循环模型并进RL",
       "author": "@elonmusk",
-      "engagement": "42.3k赞",
+      "engagement": "43.5k赞",
       "posted_at": "2026-12-25T06:08:59+08:00",
       "url": "https://x.com/elonmusk/status/2136222634945790377"
     }
