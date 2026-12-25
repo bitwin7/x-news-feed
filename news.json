@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T05:04:19+08:00",
+  "updated_at": "2026-12-26T05:42:12+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -11,20 +11,20 @@
   },
   "alerts": [
     {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "中东局势",
+      "title": "伊朗支持的伊拉克民兵称袭击了科威特境内的美军基地",
+      "posted_at": "2026-12-26T05:30:06+08:00",
+      "url": "https://x.com/Reuters/status/2136575234538926434"
+    },
+    {
       "severity": "medium",
       "category": "geopolitics",
       "tag": "中东局势",
       "title": "科威特外交部称针对本国的无人机袭击自伊拉克境内发动",
       "posted_at": "2026-12-26T01:20:10+08:00",
       "url": "https://x.com/Reuters/status/2136512338962354615"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "北约俄乌",
-      "title": "芬兰称此前击落的闯境物体极可能为俄罗斯巡航导弹",
-      "posted_at": "2026-12-25T23:40:06+08:00",
-      "url": "https://x.com/Reuters/status/2136487154658226394"
     }
   ],
   "items": [
