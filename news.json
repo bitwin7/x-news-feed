@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T05:42:12+08:00",
+  "updated_at": "2026-12-26T06:06:16+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "霍尔木兹4油轮触雷起火，中东与北欧地缘升温",
+      "中东紧张：科威特美军基地遇袭，霍尔木兹4油轮触雷",
       "东京核心通胀升至3.1%，美区域银行与金银承压",
       "支付商Nexi与银行遭网攻，Coinbase失窃8560万美元"
     ]
@@ -31,68 +31,68 @@
     {
       "id": "20261226-01",
       "category": "breaking",
+      "tag": "中东局势",
+      "impact": "neutral",
+      "summary": "路透：伊朗支持的伊拉克民兵称袭击科威特美军基地",
+      "author": "@Reuters",
+      "engagement": "9赞",
+      "posted_at": "2026-12-26T05:30:06+08:00",
+      "url": "https://x.com/Reuters/status/2136575234538926434"
+    },
+    {
+      "id": "20261226-02",
+      "category": "breaking",
       "tag": "支付安全",
       "impact": "neutral",
       "summary": "路透：意大利支付商Nexi遭黑客入侵，支付数据被窃",
       "author": "@Reuters",
-      "engagement": "7赞",
+      "engagement": "30赞",
       "posted_at": "2026-12-26T04:50:04+08:00",
       "url": "https://x.com/Reuters/status/2136565161959752101"
     },
     {
-      "id": "20261226-02",
+      "id": "20261226-03",
       "category": "geopolitics",
       "tag": "霍尔木兹油轮",
       "impact": "risk",
       "summary": "伊朗革命卫队称霍尔木兹海峡周五共4艘油轮触雷起火",
       "author": "@anadoluagency",
-      "engagement": "0赞",
+      "engagement": "1赞",
       "posted_at": "2026-12-26T04:38:05+08:00",
       "url": "https://x.com/anadoluagency/status/2136562143767965787"
     },
     {
-      "id": "20261226-03",
+      "id": "20261226-04",
       "category": "macro",
       "tag": "美区域银行",
       "impact": "bearish",
       "summary": "美区域银行相对标普500比率跌至0.016创新低",
       "author": "@KobeissiLetter",
-      "engagement": "243赞",
+      "engagement": "352赞",
       "posted_at": "2026-12-26T04:04:22+08:00",
       "url": "https://x.com/KobeissiLetter/status/2136553660024828093"
     },
     {
-      "id": "20261226-04",
+      "id": "20261226-05",
       "category": "macro",
       "tag": "日本央行",
       "impact": "neutral",
       "summary": "东京核心通胀升至3.1%创18个月新高，强化加息预期",
       "author": "@Cointelegraph",
-      "engagement": "69赞",
+      "engagement": "94赞",
       "posted_at": "2026-12-26T04:00:56+08:00",
       "url": "https://x.com/Cointelegraph/status/2136552797109616879"
     },
     {
-      "id": "20261226-05",
+      "id": "20261226-06",
       "category": "macro",
       "tag": "黄金白银",
       "impact": "bearish",
       "summary": "年内金价跌15.9%白银跌40%，双创多年最差年度表现",
       "author": "@KobeissiLetter",
-      "engagement": "577赞",
+      "engagement": "672赞",
       "posted_at": "2026-12-26T02:47:58+08:00",
       "url": "https://x.com/KobeissiLetter/status/2136534432320254425"
-    },
-    {
-      "id": "20261226-06",
-      "category": "geopolitics",
-      "tag": "中东局势",
-      "impact": "neutral",
-      "summary": "路透：科威特称针对本国的无人机袭击自伊拉克境内发动",
-      "author": "@Reuters",
-      "engagement": "121赞",
-      "posted_at": "2026-12-26T01:20:10+08:00",
-      "url": "https://x.com/Reuters/status/2136512338962354615"
     },
     {
       "id": "20261226-07",
@@ -101,7 +101,7 @@
       "impact": "neutral",
       "summary": "FT：黑客门槛大幅降低，多国银行面临AI辅助网攻潮",
       "author": "@FT",
-      "engagement": "95赞",
+      "engagement": "124赞",
       "posted_at": "2026-12-26T00:53:00+08:00",
       "url": "https://x.com/FT/status/2136505503110824424"
     },
@@ -112,31 +112,31 @@
       "impact": "bullish",
       "summary": "比特币ETF单日净流入1.09亿美元，增持2187枚",
       "author": "@lookonchain",
-      "engagement": "104赞",
+      "engagement": "110赞",
       "posted_at": "2026-12-25T22:22:59+08:00",
       "url": "https://x.com/lookonchain/status/2136467748725395531"
     },
     {
       "id": "20261226-09",
-      "category": "breaking",
+      "category": "crypto",
       "tag": "加密安全",
       "impact": "neutral",
       "summary": "Coinbase证实漏洞致8560万美元公司资金被盗",
       "author": "@lookonchain",
-      "engagement": "354赞",
+      "engagement": "363赞",
       "posted_at": "2026-12-25T21:36:54+08:00",
       "url": "https://x.com/lookonchain/status/2136456151743267327"
     },
     {
       "id": "20261226-10",
-      "category": "ai",
-      "tag": "开源Agent",
+      "category": "geopolitics",
+      "tag": "俄乌北约",
       "impact": "neutral",
-      "summary": "英伟达开源电脑代理NOCA爆火，支持桌面终端隔离执行",
-      "author": "NVIDIA/NOCA",
-      "engagement": "12.8k stars",
-      "posted_at": "2026-12-25T10:31:01+08:00",
-      "url": "https://github.com/NVIDIA/NOCA"
+      "summary": "美联社：芬兰总统称击落物体极可能是俄方巡航导弹",
+      "author": "@AP",
+      "engagement": "1.5k赞",
+      "posted_at": "2026-12-25T19:16:49+08:00",
+      "url": "https://x.com/AP/status/2136420899397996779"
     }
   ]
 }
