@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T03:05:33+08:00",
+  "updated_at": "2026-12-26T04:08:03+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "年内金银大跌创多年最差，美科技基金吸金580亿美元",
-      "科威特指无人机袭自伊拉克，也门油港遇袭且芬兰击落疑俄导弹",
-      "AI巨头联手白宫定安全框架，Coinbase失窃逾8000万"
+      "金银大跌与美区域银行创新低，美科技基金吸金580亿美元",
+      "科威特指无人机袭自伊拉克，芬兰击落疑俄巡航导弹",
+      "多国银行遇AI辅助网攻潮，Coinbase失窃8560万美元"
     ]
   },
   "alerts": [
@@ -25,27 +25,19 @@
       "title": "芬兰称此前击落的闯境物体极可能为俄罗斯巡航导弹",
       "posted_at": "2026-12-25T23:40:06+08:00",
       "url": "https://x.com/Reuters/status/2136487154658226394"
-    },
-    {
-      "severity": "high",
-      "category": "crypto",
-      "tag": "加密安全",
-      "title": "Coinbase证实漏洞致8560万美元公司资金被盗",
-      "posted_at": "2026-12-25T21:36:54+08:00",
-      "url": "https://x.com/lookonchain/status/2136456151743267327"
     }
   ],
   "items": [
     {
       "id": "20261226-01",
-      "category": "ai",
-      "tag": "AI监管",
-      "impact": "neutral",
-      "summary": "美媒：AI巨头正与白宫制定危险事件上报安全框架",
-      "author": "@theinformation",
-      "engagement": "0赞",
-      "posted_at": "2026-12-26T03:00:13+08:00",
-      "url": "https://x.com/theinformation/status/2136537517784490347"
+      "category": "macro",
+      "tag": "美区域银行",
+      "impact": "bearish",
+      "summary": "美区域银行相对标普500比率跌至0.016创新低",
+      "author": "@KobeissiLetter",
+      "engagement": "34赞",
+      "posted_at": "2026-12-26T04:04:22+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2136553660024828093"
     },
     {
       "id": "20261226-02",
@@ -54,7 +46,7 @@
       "impact": "bearish",
       "summary": "年内金价跌15.9%白银跌40%，双创多年最差年度表现",
       "author": "@KobeissiLetter",
-      "engagement": "189赞",
+      "engagement": "456赞",
       "posted_at": "2026-12-26T02:47:58+08:00",
       "url": "https://x.com/KobeissiLetter/status/2136534432320254425"
     },
@@ -65,7 +57,7 @@
       "impact": "bullish",
       "summary": "2026年美股科技基金已吸金580亿美元，居各板块之首",
       "author": "@KobeissiLetter",
-      "engagement": "401赞",
+      "engagement": "491赞",
       "posted_at": "2026-12-26T01:23:37+08:00",
       "url": "https://x.com/KobeissiLetter/status/2136513205052514393"
     },
@@ -76,7 +68,7 @@
       "impact": "neutral",
       "summary": "路透：科威特称针对本国的无人机袭击自伊拉克境内发动",
       "author": "@Reuters",
-      "engagement": "90赞",
+      "engagement": "111赞",
       "posted_at": "2026-12-26T01:20:10+08:00",
       "url": "https://x.com/Reuters/status/2136512338962354615"
     },
@@ -87,7 +79,7 @@
       "impact": "neutral",
       "summary": "FT：黑客门槛大幅降低，多国银行面临AI辅助网攻潮",
       "author": "@FT",
-      "engagement": "77赞",
+      "engagement": "95赞",
       "posted_at": "2026-12-26T00:53:00+08:00",
       "url": "https://x.com/FT/status/2136505503110824424"
     },
@@ -98,42 +90,42 @@
       "impact": "risk",
       "summary": "路透：军方消息称也门拉斯伊萨油港有船只遭袭",
       "author": "@Reuters",
-      "engagement": "30赞",
+      "engagement": "34赞",
       "posted_at": "2026-12-26T00:40:04+08:00",
       "url": "https://x.com/Reuters/status/2136502247815053610"
     },
     {
       "id": "20261226-07",
+      "category": "geopolitics",
+      "tag": "北约俄乌",
+      "impact": "neutral",
+      "summary": "路透：芬兰称此前击落的闯境物体极可能为俄巡航导弹",
+      "author": "@Reuters",
+      "engagement": "210赞",
+      "posted_at": "2026-12-25T23:40:06+08:00",
+      "url": "https://x.com/Reuters/status/2136487154658226394"
+    },
+    {
+      "id": "20261226-08",
       "category": "crypto",
       "tag": "BTC ETF",
       "impact": "bullish",
       "summary": "比特币ETF单日净流入1.09亿美元，增持2187枚",
       "author": "@lookonchain",
-      "engagement": "99赞",
+      "engagement": "102赞",
       "posted_at": "2026-12-25T22:22:59+08:00",
       "url": "https://x.com/lookonchain/status/2136467748725395531"
     },
     {
-      "id": "20261226-08",
+      "id": "20261226-09",
       "category": "breaking",
       "tag": "加密安全",
       "impact": "neutral",
-      "summary": "Coinbase证实漏洞致8000万美元公司资金被盗",
-      "author": "@WatcherGuru",
-      "engagement": "5.0k赞",
-      "posted_at": "2026-12-25T21:06:40+08:00",
-      "url": "https://x.com/WatcherGuru/status/2136448541086331070"
-    },
-    {
-      "id": "20261226-09",
-      "category": "macro",
-      "tag": "日本央行",
-      "impact": "neutral",
-      "summary": "路透：日本东京核心通胀创一年半新高，强化再加息预期",
-      "author": "@Reuters",
-      "engagement": "62赞",
-      "posted_at": "2026-12-25T15:20:05+08:00",
-      "url": "https://x.com/Reuters/status/2136361319963959663"
+      "summary": "Coinbase证实漏洞致8560万美元公司资金被盗",
+      "author": "@lookonchain",
+      "engagement": "345赞",
+      "posted_at": "2026-12-25T21:36:54+08:00",
+      "url": "https://x.com/lookonchain/status/2136456151743267327"
     },
     {
       "id": "20261226-10",
