@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T18:06:00+08:00",
+  "updated_at": "2026-12-25T19:03:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "霍尔木兹油轮触雷，克宫称俄乌停火运行但控乌违约",
-      "比特币重返5万美元，巨鲸斥资5375万USDC买入ETH",
-      "中国拟加码财政与东京通胀走高，AI开源代理NOCA爆火"
+      "霍尔木兹油轮触雷，芬兰称击落疑似俄导弹",
+      "中国央行重申适度宽松，日本创纪录预算引财政担忧",
+      "比特币重返5万美元，巨鲸大举增持ETH与日元稳定币落地"
     ]
   },
   "alerts": [
@@ -30,28 +30,72 @@
   "items": [
     {
       "id": "20261225-01",
-      "category": "crypto",
-      "tag": "ETH",
-      "impact": "bullish",
-      "summary": "神秘巨鲸花5375万USDC买入33874枚ETH",
-      "author": "@lookonchain",
-      "engagement": "13赞",
-      "posted_at": "2026-12-25T18:02:21+08:00",
-      "url": "https://x.com/lookonchain/status/2136402157163397363"
+      "category": "geopolitics",
+      "tag": "俄芬局势",
+      "impact": "neutral",
+      "summary": "芬兰总统称本周击落一枚疑似俄罗斯导弹",
+      "author": "@FirstSquawk",
+      "engagement": "4赞",
+      "posted_at": "2026-12-25T18:51:04+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136414417285968102"
     },
     {
       "id": "20261225-02",
       "category": "geopolitics",
-      "tag": "俄乌停火",
-      "impact": "risk",
-      "summary": "克宫称停火仍在运行，俄国防部控乌多次违约",
-      "author": "@FirstSquawk",
-      "engagement": "6赞",
-      "posted_at": "2026-12-25T17:45:50+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136398001971339501"
+      "tag": "日美防务",
+      "impact": "neutral",
+      "summary": "日本同意创纪录支付100亿美元驻日美军分摊费用",
+      "author": "@Reuters",
+      "engagement": "17赞",
+      "posted_at": "2026-12-25T18:35:03+08:00",
+      "url": "https://x.com/Reuters/status/2136410388560273569"
     },
     {
       "id": "20261225-03",
+      "category": "crypto",
+      "tag": "日元稳定币",
+      "impact": "neutral",
+      "summary": "SBI与Startale将于1月6日在以太坊推日元稳定币",
+      "author": "@Cointelegraph",
+      "engagement": "39赞",
+      "posted_at": "2026-12-25T18:30:50+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136409325933338677"
+    },
+    {
+      "id": "20261225-04",
+      "category": "crypto",
+      "tag": "ETH",
+      "impact": "bullish",
+      "summary": "疑似巨鲸提8600万美元并买入41791枚ETH",
+      "author": "@lookonchain",
+      "engagement": "75赞",
+      "posted_at": "2026-12-25T18:24:34+08:00",
+      "url": "https://x.com/lookonchain/status/2136407750443966845"
+    },
+    {
+      "id": "20261225-05",
+      "category": "macro",
+      "tag": "中国央行",
+      "impact": "neutral",
+      "summary": "中国央行重申维持适度宽松货币政策立场",
+      "author": "@FirstSquawk",
+      "engagement": "9赞",
+      "posted_at": "2026-12-25T18:16:15+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136405656181817498"
+    },
+    {
+      "id": "20261225-06",
+      "category": "macro",
+      "tag": "日本财政",
+      "impact": "neutral",
+      "summary": "日本创纪录预算依赖税收暴增，长期财政风险隐现",
+      "author": "@Reuters",
+      "engagement": "16赞",
+      "posted_at": "2026-12-25T18:10:04+08:00",
+      "url": "https://x.com/Reuters/status/2136404099717341348"
+    },
+    {
+      "id": "20261225-07",
       "category": "breaking",
       "tag": "韩国网络安全",
       "impact": "neutral",
@@ -62,59 +106,15 @@
       "url": "https://x.com/Reuters/status/2136380558871814608"
     },
     {
-      "id": "20261225-04",
-      "category": "crypto",
-      "tag": "加密安全",
-      "impact": "risk",
-      "summary": "今年全球加密黑客盗窃总额达96亿美元，创历史新高",
-      "author": "@Cointelegraph",
-      "engagement": "55赞",
-      "posted_at": "2026-12-25T16:00:48+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136371566984212587"
-    },
-    {
-      "id": "20261225-05",
+      "id": "20261225-08",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bullish",
       "summary": "比特币重返50000美元关口，适逢百亿美元期权到期",
       "author": "@WatcherGuru",
-      "engagement": "3.9k赞",
+      "engagement": "4.7k赞",
       "posted_at": "2026-12-25T15:55:29+08:00",
       "url": "https://x.com/WatcherGuru/status/2136370230561779856"
-    },
-    {
-      "id": "20261225-06",
-      "category": "macro",
-      "tag": "中国财政",
-      "impact": "neutral",
-      "summary": "中国计划明年加大财政支出，以进一步提振经济增长",
-      "author": "@Reuters",
-      "engagement": "41赞",
-      "posted_at": "2026-12-25T15:50:06+08:00",
-      "url": "https://x.com/Reuters/status/2136368876606652534"
-    },
-    {
-      "id": "20261225-07",
-      "category": "macro",
-      "tag": "东京通胀",
-      "impact": "neutral",
-      "summary": "东京核心通胀创一年半新高，强化日本央行继续加息预期",
-      "author": "@Reuters",
-      "engagement": "10赞",
-      "posted_at": "2026-12-25T15:20:05+08:00",
-      "url": "https://x.com/Reuters/status/2136361319963959663"
-    },
-    {
-      "id": "20261225-08",
-      "category": "geopolitics",
-      "tag": "中美芯片",
-      "impact": "risk",
-      "summary": "中国外交部敦促美方勿实施芯片法案，警告将坚决反制",
-      "author": "@FirstSquawk",
-      "engagement": "86赞",
-      "posted_at": "2026-12-25T15:09:57+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136358770485952543"
     },
     {
       "id": "20261225-09",
@@ -134,7 +134,7 @@
       "impact": "neutral",
       "summary": "马斯克：Grok 4.8选定1.8T循环模型并进RL",
       "author": "@elonmusk",
-      "engagement": "41.3k赞",
+      "engagement": "42.3k赞",
       "posted_at": "2026-12-25T06:08:59+08:00",
       "url": "https://x.com/elonmusk/status/2136222634945790377"
     }
