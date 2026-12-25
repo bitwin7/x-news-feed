@@ -1,40 +1,73 @@
 {
-  "updated_at": "2026-12-25T14:10:02+08:00",
+  "updated_at": "2026-12-25T15:07:26+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "108亿美元BTC/ETH期权今日到期，现货ETF单日净流入2.82亿",
-      "美收紧对华芯片管制拖累中国股市，土向印尼移交S-400引关注",
-      "东京通胀创年内最快巩固日银加息路径，日本加码稀土与AI预算"
+      "108亿美元BTC/ETH期权16时到期，ETF单日流入2.82亿",
+      "中国财政部称2027年加快支出，美芯片管制压制股市情绪",
+      "日本同意100亿美元驻日美军分摊费并加码AI与芯片预算"
     ]
   },
   "alerts": [],
   "items": [
     {
       "id": "20261225-01",
+      "category": "geopolitics",
+      "tag": "日美军费",
+      "impact": "neutral",
+      "summary": "路透：日本同意支付创纪录100亿美元驻日美军分摊费",
+      "author": "@Reuters",
+      "engagement": "12赞",
+      "posted_at": "2026-12-25T14:30:15+08:00",
+      "url": "https://x.com/Reuters/status/2136348781486502131"
+    },
+    {
+      "id": "20261225-02",
+      "category": "breaking",
+      "tag": "Navient",
+      "impact": "risk",
+      "summary": "美国学贷机构Navient调查疑似110万条记录遭窃",
+      "author": "@Reuters",
+      "engagement": "8赞",
+      "posted_at": "2026-12-25T14:10:04+08:00",
+      "url": "https://x.com/Reuters/status/2136343699814515133"
+    },
+    {
+      "id": "20261225-03",
       "category": "macro",
       "tag": "全球能源",
       "impact": "neutral",
       "summary": "FT：2026年能源进口国额外多付6800亿美元燃料费",
       "author": "@FT",
-      "engagement": "6赞",
+      "engagement": "23赞",
       "posted_at": "2026-12-25T13:57:02+08:00",
       "url": "https://x.com/FT/status/2136340420158263388"
     },
     {
-      "id": "20261225-02",
+      "id": "20261225-04",
       "category": "macro",
       "tag": "中国股市",
       "impact": "bearish",
       "summary": "美收紧芯片管制压制情绪，中国股市恐创两个月最差周表现",
       "author": "@CNBC",
-      "engagement": "12赞",
+      "engagement": "20赞",
       "posted_at": "2026-12-25T13:27:51+08:00",
       "url": "https://x.com/CNBC/status/2136333075743195437"
     },
     {
-      "id": "20261225-03",
+      "id": "20261225-05",
+      "category": "macro",
+      "tag": "中国财政",
+      "impact": "neutral",
+      "summary": "中国财政部称2027年将加快财政支出以提升政策效力",
+      "author": "@business",
+      "engagement": "26赞",
+      "posted_at": "2026-12-25T13:27:03+08:00",
+      "url": "https://x.com/business/status/2136332876966735964"
+    },
+    {
+      "id": "20261225-06",
       "category": "crypto",
       "tag": "BTC ETF",
       "impact": "bullish",
@@ -45,29 +78,18 @@
       "url": "https://x.com/WuBlockchain/status/2136331083956342980"
     },
     {
-      "id": "20261225-04",
+      "id": "20261225-07",
       "category": "crypto",
       "tag": "BTC/ETH期权",
       "impact": "neutral",
       "summary": "108.3亿美元BTC/ETH末季期权今日16时到期",
       "author": "@Cointelegraph",
-      "engagement": "116赞",
+      "engagement": "201赞",
       "posted_at": "2026-12-25T13:00:52+08:00",
       "url": "https://x.com/Cointelegraph/status/2136326286641381686"
     },
     {
-      "id": "20261225-05",
-      "category": "geopolitics",
-      "tag": "日本稀土",
-      "impact": "neutral",
-      "summary": "路透：日本拟投23亿美元在太平洋偏远岛屿开发稀土",
-      "author": "@Reuters",
-      "engagement": "19赞",
-      "posted_at": "2026-12-25T13:00:28+08:00",
-      "url": "https://x.com/Reuters/status/2136326187811049812"
-    },
-    {
-      "id": "20261225-06",
+      "id": "20261225-08",
       "category": "ai",
       "tag": "日本AI芯片",
       "impact": "neutral",
@@ -78,18 +100,7 @@
       "url": "https://x.com/business/status/2136311738920222998"
     },
     {
-      "id": "20261225-07",
-      "category": "breaking",
-      "tag": "印度银行",
-      "impact": "risk",
-      "summary": "印度银行因遭遇数据窃取企图暂停转账与新增收款人",
-      "author": "@business",
-      "engagement": "66赞",
-      "posted_at": "2026-12-25T11:51:03+08:00",
-      "url": "https://x.com/business/status/2136308717532422485"
-    },
-    {
-      "id": "20261225-08",
+      "id": "20261225-09",
       "category": "geopolitics",
       "tag": "俄制S-400",
       "impact": "neutral",
@@ -100,24 +111,13 @@
       "url": "https://x.com/Reuters/status/2136248077124071788"
     },
     {
-      "id": "20261225-09",
-      "category": "macro",
-      "tag": "日本通胀",
-      "impact": "neutral",
-      "summary": "东京12月通胀创年内最快，日本央行维持加息路径",
-      "author": "@business",
-      "engagement": "54赞",
-      "posted_at": "2026-12-25T07:42:03+08:00",
-      "url": "https://x.com/business/status/2136246054706188605"
-    },
-    {
       "id": "20261225-10",
       "category": "ai",
       "tag": "Grok 4.8",
       "impact": "neutral",
       "summary": "马斯克：Grok 4.8选定1.8T循环模型并进RL",
       "author": "@elonmusk",
-      "engagement": "35.2k赞",
+      "engagement": "36.9k赞",
       "posted_at": "2026-12-25T06:08:59+08:00",
       "url": "https://x.com/elonmusk/status/2136222634945790377"
     }
