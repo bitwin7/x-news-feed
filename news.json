@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T16:13:28+08:00",
+  "updated_at": "2026-12-25T17:13:00+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "比特币重返5万美元关口，百亿美元期权16时到期",
-      "中方警告坚决反制美芯片法案，东京通胀创一年半新高",
-      "日本新财年防务与AI芯片预算创新高，政务门户遭入侵"
+      "霍尔木兹油轮触雷起火，俄称乌24小时违停火3210次",
+      "比特币重返5万美元关口，今年加密黑客盗窃达96亿美元",
+      "韩海关疑遭AI黑客攻破，英伟达开源电脑代理NOCA爆火"
     ]
   },
   "alerts": [
@@ -30,39 +30,72 @@
   "items": [
     {
       "id": "20261225-01",
+      "category": "geopolitics",
+      "tag": "俄乌停火",
+      "impact": "risk",
+      "summary": "俄国防部称乌军过去24小时违反停火3210次",
+      "author": "@FirstSquawk",
+      "engagement": "1赞",
+      "posted_at": "2026-12-25T17:07:59+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136388475691950268"
+    },
+    {
+      "id": "20261225-02",
+      "category": "breaking",
+      "tag": "韩国网络安全",
+      "impact": "neutral",
+      "summary": "韩国海关疑遭AI黑客攻破，约86万旅客个人信息泄露",
+      "author": "@Reuters",
+      "engagement": "13赞",
+      "posted_at": "2026-12-25T16:36:31+08:00",
+      "url": "https://x.com/Reuters/status/2136380558871814608"
+    },
+    {
+      "id": "20261225-03",
+      "category": "crypto",
+      "tag": "加密安全",
+      "impact": "risk",
+      "summary": "今年全球加密黑客盗窃总额达96亿美元，创历史新高",
+      "author": "@Cointelegraph",
+      "engagement": "46赞",
+      "posted_at": "2026-12-25T16:00:48+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136371566984212587"
+    },
+    {
+      "id": "20261225-04",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bullish",
       "summary": "比特币重返50000美元关口，适逢百亿美元期权到期",
       "author": "@WatcherGuru",
-      "engagement": "650赞",
+      "engagement": "2.9k赞",
       "posted_at": "2026-12-25T15:55:29+08:00",
       "url": "https://x.com/WatcherGuru/status/2136370230561779856"
     },
     {
-      "id": "20261225-02",
+      "id": "20261225-05",
+      "category": "macro",
+      "tag": "中国财政",
+      "impact": "neutral",
+      "summary": "中国计划明年加大财政支出，以进一步提振经济增长",
+      "author": "@Reuters",
+      "engagement": "41赞",
+      "posted_at": "2026-12-25T15:50:06+08:00",
+      "url": "https://x.com/Reuters/status/2136368876606652534"
+    },
+    {
+      "id": "20261225-06",
       "category": "breaking",
       "tag": "日本政务",
       "impact": "neutral",
       "summary": "日本政务门户遭黑客入侵，约30万人敏感信息恐泄露",
       "author": "@business",
-      "engagement": "17赞",
+      "engagement": "59赞",
       "posted_at": "2026-12-25T15:36:03+08:00",
       "url": "https://x.com/business/status/2136365339805917334"
     },
     {
-      "id": "20261225-03",
-      "category": "geopolitics",
-      "tag": "日本防务",
-      "impact": "neutral",
-      "summary": "日本防卫省新财年预算拟达12.7万亿日元创历史新高",
-      "author": "@business",
-      "engagement": "19赞",
-      "posted_at": "2026-12-25T15:33:03+08:00",
-      "url": "https://x.com/business/status/2136364586701828141"
-    },
-    {
-      "id": "20261225-04",
+      "id": "20261225-07",
       "category": "macro",
       "tag": "东京通胀",
       "impact": "neutral",
@@ -73,59 +106,26 @@
       "url": "https://x.com/Reuters/status/2136361319963959663"
     },
     {
-      "id": "20261225-05",
+      "id": "20261225-08",
       "category": "geopolitics",
       "tag": "中美芯片",
       "impact": "risk",
       "summary": "中国外交部敦促美方勿实施芯片法案，警告将坚决反制",
       "author": "@FirstSquawk",
-      "engagement": "42赞",
+      "engagement": "72赞",
       "posted_at": "2026-12-25T15:09:57+08:00",
       "url": "https://x.com/FirstSquawk/status/2136358770485952543"
     },
     {
-      "id": "20261225-06",
-      "category": "macro",
-      "tag": "中国股市",
-      "impact": "bearish",
-      "summary": "美收紧芯片管制压制情绪，中国股市恐创两个月最差周表现",
-      "author": "@CNBC",
-      "engagement": "26赞",
-      "posted_at": "2026-12-25T13:27:51+08:00",
-      "url": "https://x.com/CNBC/status/2136333075743195437"
-    },
-    {
-      "id": "20261225-07",
-      "category": "macro",
-      "tag": "中国财政",
-      "impact": "neutral",
-      "summary": "中国财政部称2027年将加快财政支出以提升政策效力",
-      "author": "@business",
-      "engagement": "42赞",
-      "posted_at": "2026-12-25T13:27:03+08:00",
-      "url": "https://x.com/business/status/2136332876966735964"
-    },
-    {
-      "id": "20261225-08",
-      "category": "crypto",
-      "tag": "BTC ETF",
-      "impact": "bullish",
-      "summary": "比特币现货ETF 12月24日净流入2.82亿美元",
-      "author": "@WuBlockchain",
-      "engagement": "30赞",
-      "posted_at": "2026-12-25T13:19:56+08:00",
-      "url": "https://x.com/WuBlockchain/status/2136331083956342980"
-    },
-    {
       "id": "20261225-09",
       "category": "ai",
-      "tag": "日本AI芯片",
+      "tag": "开源Agent",
       "impact": "neutral",
-      "summary": "日本经产省获创纪录7.06万亿日元预算加码AI与芯片",
-      "author": "@business",
-      "engagement": "18赞",
-      "posted_at": "2026-12-25T12:03:03+08:00",
-      "url": "https://x.com/business/status/2136311738920222998"
+      "summary": "英伟达开源电脑代理NOCA爆火，支持桌面终端隔离执行",
+      "author": "NVIDIA/NOCA",
+      "engagement": "12.7k stars",
+      "posted_at": "2026-12-25T10:31:01+08:00",
+      "url": "https://github.com/NVIDIA/NOCA"
     },
     {
       "id": "20261225-10",
@@ -134,7 +134,7 @@
       "impact": "neutral",
       "summary": "马斯克：Grok 4.8选定1.8T循环模型并进RL",
       "author": "@elonmusk",
-      "engagement": "38.6k赞",
+      "engagement": "40.2k赞",
       "posted_at": "2026-12-25T06:08:59+08:00",
       "url": "https://x.com/elonmusk/status/2136222634945790377"
     }
