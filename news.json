@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-25T11:09:51+08:00",
+  "updated_at": "2026-12-25T12:08:40+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "美拟签对华AI芯片限令，软银5000亿美元数据中心融资现裂痕",
-      "日本批创纪录预算与东京通胀加速，央行维持加息路径",
-      "铜矿面临3320亿美元投资缺口，黄金走高至3639美元"
+      "日本缩减短债发行并批创纪录AI芯片预算，东京通胀加速",
+      "美拟签对华AI芯片限令，印度银行遭网络攻击暂停转账",
+      "币安转移50.6万枚BTC应对量子担忧，中国承诺提振消费"
     ]
   },
   "alerts": [
@@ -31,60 +31,71 @@
     {
       "id": "20261225-01",
       "category": "macro",
-      "tag": "铜",
+      "tag": "日本国债",
       "impact": "neutral",
-      "summary": "铜价回调之际，全球铜矿仍面临3320亿美元投资缺口",
-      "author": "@CNBC",
-      "engagement": "13赞",
-      "posted_at": "2026-12-25T10:29:16+08:00",
-      "url": "https://x.com/CNBC/status/2136288133872287814"
+      "summary": "日本财务省拟下财年缩减2年期国债发行并扩增零售债",
+      "author": "@business",
+      "engagement": "2赞",
+      "posted_at": "2026-12-25T12:06:03+08:00",
+      "url": "https://x.com/business/status/2136312491676160498"
     },
     {
       "id": "20261225-02",
+      "category": "ai",
+      "tag": "日本AI芯片",
+      "impact": "neutral",
+      "summary": "日本经产省获创纪录7.06万亿日元预算加码AI与芯片",
+      "author": "@business",
+      "engagement": "4赞",
+      "posted_at": "2026-12-25T12:03:03+08:00",
+      "url": "https://x.com/business/status/2136311738920222998"
+    },
+    {
+      "id": "20261225-03",
+      "category": "breaking",
+      "tag": "印度银行",
+      "impact": "risk",
+      "summary": "印度银行因遭遇数据窃取企图暂停转账与新增收款人",
+      "author": "@business",
+      "engagement": "9赞",
+      "posted_at": "2026-12-25T11:51:03+08:00",
+      "url": "https://x.com/business/status/2136308717532422485"
+    },
+    {
+      "id": "20261225-04",
+      "category": "macro",
+      "tag": "中国财政",
+      "impact": "neutral",
+      "summary": "中国财政部称2027年将发力提振消费与民间投资",
+      "author": "@FirstSquawk",
+      "engagement": "9赞",
+      "posted_at": "2026-12-25T11:43:01+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136306694670188714"
+    },
+    {
+      "id": "20261225-05",
+      "category": "geopolitics",
+      "tag": "俄乌局势",
+      "impact": "neutral",
+      "summary": "路透：乌前线士兵欢迎节日停火，但称仅是短暂喘息",
+      "author": "@Reuters",
+      "engagement": "48赞",
+      "posted_at": "2026-12-25T10:50:09+08:00",
+      "url": "https://x.com/Reuters/status/2136293389930844544"
+    },
+    {
+      "id": "20261225-06",
       "category": "ai",
       "tag": "AI基建",
       "impact": "neutral",
       "summary": "软银5000亿美元俄亥俄数据中心融资现裂痕，推进受阻",
       "author": "@business",
-      "engagement": "22赞",
+      "engagement": "45赞",
       "posted_at": "2026-12-25T10:06:03+08:00",
       "url": "https://x.com/business/status/2136282293043954014"
     },
     {
-      "id": "20261225-03",
-      "category": "macro",
-      "tag": "日本财政",
-      "impact": "neutral",
-      "summary": "日本内阁批准9370亿美元创纪录预算，加剧财政担忧",
-      "author": "@business",
-      "engagement": "49赞",
-      "posted_at": "2026-12-25T08:45:06+08:00",
-      "url": "https://x.com/business/status/2136261923415216311"
-    },
-    {
-      "id": "20261225-04",
-      "category": "geopolitics",
-      "tag": "美乌军援",
-      "impact": "neutral",
-      "summary": "特朗普称美将经北约盟友向乌提供新一批爱国者导弹",
-      "author": "@business",
-      "engagement": "82赞",
-      "posted_at": "2026-12-25T08:33:04+08:00",
-      "url": "https://x.com/business/status/2136258891000222176"
-    },
-    {
-      "id": "20261225-05",
-      "category": "geopolitics",
-      "tag": "美国关税",
-      "impact": "neutral",
-      "summary": "特朗普签署文件对无烟煤进口加征100%关税扶持美煤企",
-      "author": "@FirstSquawk",
-      "engagement": "60赞",
-      "posted_at": "2026-12-25T08:08:55+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136252817346351220"
-    },
-    {
-      "id": "20261225-06",
+      "id": "20261225-07",
       "category": "breaking",
       "tag": "AI芯片管制",
       "impact": "risk",
@@ -95,48 +106,37 @@
       "url": "https://x.com/Reuters/status/2136238007480893520"
     },
     {
-      "id": "20261225-07",
+      "id": "20261225-08",
       "category": "ai",
       "tag": "Grok 4.8",
       "impact": "neutral",
       "summary": "马斯克：Grok 4.8圣诞后发测，3.6T版已开训",
       "author": "@elonmusk",
-      "engagement": "28.4k赞",
+      "engagement": "31.1k赞",
       "posted_at": "2026-12-25T06:08:59+08:00",
       "url": "https://x.com/elonmusk/status/2136222634945790377"
     },
     {
-      "id": "20261225-08",
-      "category": "macro",
-      "tag": "黄金",
-      "impact": "bullish",
-      "summary": "现货黄金涨0.4%至3639美元，油价回落与美元走软提振",
-      "author": "@FirstSquawk",
-      "engagement": "11赞",
-      "posted_at": "2026-12-25T05:37:29+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136214707350688055"
-    },
-    {
       "id": "20261225-09",
-      "category": "crypto",
-      "tag": "加密银行",
-      "impact": "neutral",
-      "summary": "阿联酋资方退出特朗普家族拟建加密银行49%持股",
-      "author": "@CNBC",
-      "engagement": "65赞",
-      "posted_at": "2026-12-25T05:29:36+08:00",
-      "url": "https://x.com/CNBC/status/2136212722278629508"
-    },
-    {
-      "id": "20261225-10",
       "category": "crypto",
       "tag": "WalletConnect",
       "impact": "risk",
       "summary": "WalletConnect确认用户数据泄露，未波及交易",
       "author": "@Cointelegraph",
-      "engagement": "100赞",
+      "engagement": "112赞",
       "posted_at": "2026-12-25T05:00:34+08:00",
       "url": "https://x.com/Cointelegraph/status/2136205416396664970"
+    },
+    {
+      "id": "20261225-10",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "币安转移50.6万枚BTC至新地址，应对量子安全担忧",
+      "author": "@Cointelegraph",
+      "engagement": "563赞",
+      "posted_at": "2026-12-25T04:00:33+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136190313106382933"
     }
   ]
 }
