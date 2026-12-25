@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T23:12:00+08:00",
+  "updated_at": "2026-12-26T00:05:25+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "北约俄乌",
+      "title": "芬兰称此前击落的闯境物体极可能为俄罗斯巡航导弹",
+      "posted_at": "2026-12-25T23:40:06+08:00",
+      "url": "https://x.com/Reuters/status/2136487154658226394"
+    },
     {
       "severity": "high",
       "category": "crypto",
