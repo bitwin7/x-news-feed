@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T19:07:36+08:00",
+  "updated_at": "2026-12-26T19:12:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘紧张：霍尔木兹油轮触雷、俄重启对乌导弹袭击、韩国拟研核潜艇",
+      "地缘升温：霍尔木兹四油轮触雷起火、俄重启对乌导弹袭击、韩拟研核潜艇",
       "能源与加密：欧洲气库消耗放缓、BTC跌破4.9万美元、泰央行晤稳定币商",
       "AI与监管：中国推合法数据用于AI训练、WSJ曝朝鲜借美AI工具盗币"
     ]
@@ -31,57 +31,57 @@
     {
       "id": "20261226-01",
       "category": "breaking",
+      "tag": "原油航运",
+      "impact": "risk",
+      "summary": "伊朗军方称霍尔木兹海峡附近四艘油轮触雷起火",
+      "author": "@DeItaone",
+      "engagement": "36赞",
+      "posted_at": "2026-12-26T19:06:56+08:00",
+      "url": "https://x.com/DeItaone/status/2136780797038518575"
+    },
+    {
+      "id": "20261226-02",
+      "category": "breaking",
       "tag": "俄乌局势",
       "impact": "neutral",
       "summary": "FT：圣诞停火结束，俄军对乌克兰发动导弹袭击",
       "author": "@FT",
-      "engagement": "9赞",
+      "engagement": "52赞",
       "posted_at": "2026-12-26T17:53:00+08:00",
       "url": "https://x.com/FT/status/2136762193215369646"
     },
     {
-      "id": "20261226-02",
+      "id": "20261226-03",
       "category": "macro",
       "tag": "欧洲天然气",
       "impact": "neutral",
       "summary": "彭博：欧洲天然气库存消耗放缓，储量回升近2021年水平",
       "author": "@business",
-      "engagement": "6赞",
+      "engagement": "23赞",
       "posted_at": "2026-12-26T17:39:04+08:00",
       "url": "https://x.com/business/status/2136758685363745197"
     },
     {
-      "id": "20261226-03",
+      "id": "20261226-04",
       "category": "geopolitics",
       "tag": "半岛军情",
       "impact": "neutral",
       "summary": "路透：韩国拟启动核潜艇研发并寻求美国提供核燃料",
       "author": "@Reuters",
-      "engagement": "55赞",
+      "engagement": "79赞",
       "posted_at": "2026-12-26T16:45:04+08:00",
       "url": "https://x.com/Reuters/status/2136745097622381020"
     },
     {
-      "id": "20261226-04",
+      "id": "20261226-05",
       "category": "crypto",
       "tag": "稳定币",
       "impact": "neutral",
       "summary": "Tether与Circle晤泰国央行，稳定币禁令或放宽",
       "author": "@Cointelegraph",
-      "engagement": "164赞",
+      "engagement": "234赞",
       "posted_at": "2026-12-26T16:30:50+08:00",
       "url": "https://x.com/Cointelegraph/status/2136741513908367632"
-    },
-    {
-      "id": "20261226-05",
-      "category": "geopolitics",
-      "tag": "北约局势",
-      "impact": "neutral",
-      "summary": "芬兰总统称本国领空击落物极可能为俄制巡航导弹",
-      "author": "@FirstSquawk",
-      "engagement": "9赞",
-      "posted_at": "2026-12-26T15:17:50+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136723144618774873"
     },
     {
       "id": "20261226-06",
@@ -90,7 +90,7 @@
       "impact": "bearish",
       "summary": "比特币快速跌破49000美元，数小时前仍站稳5万上方",
       "author": "@Cointelegraph",
-      "engagement": "384赞",
+      "engagement": "447赞",
       "posted_at": "2026-12-26T14:28:54+08:00",
       "url": "https://x.com/Cointelegraph/status/2136710827256193160"
     },
@@ -107,7 +107,7 @@
     },
     {
       "id": "20261226-08",
-      "category": "breaking",
+      "category": "geopolitics",
       "tag": "美古局势",
       "impact": "neutral",
       "summary": "路透：美军舰现身古巴外海，外界对军事打击担忧升温",
@@ -134,7 +134,7 @@
       "impact": "neutral",
       "summary": "WSJ：朝鲜黑客利用美国AI工具诱骗受害者并换脸盗币",
       "author": "@WSJ",
-      "engagement": "96赞",
+      "engagement": "106赞",
       "posted_at": "2026-12-26T10:02:47+08:00",
       "url": "https://x.com/WSJ/status/2136643858586861947"
     }
