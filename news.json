@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T04:06:51+08:00",
+  "updated_at": "2026-12-27T05:08:37+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘风险升温：以军打击真主党、胡塞袭利雅得、美古紧张",
-      "宏观资产承压：全球实际房价创2008年来最长连跌、黄金跑输美债",
-      "加密与AI动态：USDC增发2.5亿、ETH质押解锁排队长、Alma星标破6000"
+      "地缘风险：泽连斯基预警新年前大袭、以黎紧张",
+      "宏观：美联邦债务创40.87万亿新高、黄金跑输美债",
+      "加密与AI：USDC增发、BTC量子风险地址骤降"
     ]
   },
   "alerts": [
@@ -31,6 +31,50 @@
     {
       "id": "20261227-01",
       "category": "geopolitics",
+      "tag": "黎巴嫩",
+      "impact": "neutral",
+      "summary": "法新社：真主党支持者封锁黎巴嫩主机场道路",
+      "author": "@AFP",
+      "engagement": "5赞",
+      "posted_at": "2026-12-27T04:45:00+08:00",
+      "url": "https://x.com/AFP/status/2136926338095218769"
+    },
+    {
+      "id": "20261227-02",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "177万枚BTC月内移出量子风险地址，创纪录",
+      "author": "@Cointelegraph",
+      "engagement": "90赞",
+      "posted_at": "2026-12-27T04:30:00+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136922705140044272"
+    },
+    {
+      "id": "20261227-03",
+      "category": "breaking",
+      "tag": "俄乌冲突",
+      "impact": "risk",
+      "summary": "泽连斯基警告俄或在新年前对乌发动大规模袭击",
+      "author": "@Reuters",
+      "engagement": "37赞",
+      "posted_at": "2026-12-27T04:25:00+08:00",
+      "url": "https://x.com/Reuters/status/2136921239449145359"
+    },
+    {
+      "id": "20261227-04",
+      "category": "macro",
+      "tag": "美债",
+      "impact": "neutral",
+      "summary": "美联邦债务Q4增6930亿美元，创40.87万亿新高",
+      "author": "@KobeissiLetter",
+      "engagement": "501赞",
+      "posted_at": "2026-12-27T04:10:00+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2136917535555547434"
+    },
+    {
+      "id": "20261227-05",
+      "category": "geopolitics",
       "tag": "以黎局势",
       "impact": "risk",
       "summary": "路透：以军称打击真主党一名高级成员",
@@ -40,7 +84,7 @@
       "url": "https://x.com/Reuters/status/2136911198218039599"
     },
     {
-      "id": "20261227-02",
+      "id": "20261227-06",
       "category": "crypto",
       "tag": "USDC",
       "impact": "neutral",
@@ -51,7 +95,7 @@
       "url": "https://x.com/Cointelegraph/status/2136907604735451192"
     },
     {
-      "id": "20261227-03",
+      "id": "20261227-07",
       "category": "ai",
       "tag": "开源AI",
       "impact": "neutral",
@@ -62,29 +106,7 @@
       "url": "https://github.com/yetone/alma"
     },
     {
-      "id": "20261227-04",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "Glassnode：BTC看跌期权溢价回落，避险缓和",
-      "author": "@Cointelegraph",
-      "engagement": "59赞",
-      "posted_at": "2026-12-27T02:30:48+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136892501201948796"
-    },
-    {
-      "id": "20261227-05",
-      "category": "geopolitics",
-      "tag": "伊拉克",
-      "impact": "neutral",
-      "summary": "路透：遭真主党旅威胁，伊拉克全国安全部队升至最高警戒",
-      "author": "@Reuters",
-      "engagement": "28赞",
-      "posted_at": "2026-12-27T02:20:05+08:00",
-      "url": "https://x.com/Reuters/status/2136889804163842456"
-    },
-    {
-      "id": "20261227-06",
+      "id": "20261227-08",
       "category": "macro",
       "tag": "黄金美债",
       "impact": "neutral",
@@ -95,18 +117,7 @@
       "url": "https://x.com/KobeissiLetter/status/2136869664907022775"
     },
     {
-      "id": "20261227-07",
-      "category": "breaking",
-      "tag": "俄乌冲突",
-      "impact": "neutral",
-      "summary": "路透：圣诞停火结束，俄军导弹无人机袭基辅致1死13伤",
-      "author": "@Reuters",
-      "engagement": "41赞",
-      "posted_at": "2026-12-27T00:10:00+08:00",
-      "url": "https://x.com/Reuters/status/2136857066673520829"
-    },
-    {
-      "id": "20261227-08",
+      "id": "20261227-09",
       "category": "ai",
       "tag": "AI安全",
       "impact": "neutral",
@@ -117,7 +128,7 @@
       "url": "https://x.com/WatcherGuru/status/2136852555804348517"
     },
     {
-      "id": "20261227-09",
+      "id": "20261227-10",
       "category": "crypto",
       "tag": "ETH",
       "impact": "bearish",
@@ -126,17 +137,6 @@
       "engagement": "198赞",
       "posted_at": "2026-12-26T23:47:13+08:00",
       "url": "https://x.com/Cointelegraph/status/2136851335228092846"
-    },
-    {
-      "id": "20261227-10",
-      "category": "macro",
-      "tag": "全球楼市",
-      "impact": "bearish",
-      "summary": "FT：全球实际房价录得2008年以来最长连跌周期",
-      "author": "@FT",
-      "engagement": "138赞",
-      "posted_at": "2026-12-26T22:33:01+08:00",
-      "url": "https://x.com/FT/status/2136832661846909358"
     }
   ]
 }
