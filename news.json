@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T23:05:00+08:00",
+  "updated_at": "2026-12-27T00:07:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘局势升级：伊拉克最高警戒、美舰现身古巴、霍尔木兹油轮触雷",
+      "中东局势升级：利雅得拦截导弹致2死、伊拉克最高警戒、霍尔木兹油轮触雷",
       "宏观与楼市：俄LNG赶在欧盟禁令前抢运、全球实际房价创2008年来最长连跌",
-      "加密与AI：2026加密市值蒸发1.2万亿、JPYC融资增至4100万、亚马逊洽谈AI代购"
+      "加密与开源AI：ETH质押退出队列暴增8倍、2026加密蒸发1.2万亿、Alma开源爆火"
     ]
   },
   "alerts": [
@@ -37,84 +37,106 @@
   ],
   "items": [
     {
-      "id": "20261226-01",
+      "id": "20261227-01",
+      "category": "ai",
+      "tag": "开源AI",
+      "impact": "neutral",
+      "summary": "跨平台AI智能体Alma开源两日斩获超6000星",
+      "author": "yetone/alma",
+      "engagement": "6.0k stars",
+      "posted_at": "2026-12-27T00:01:45+08:00",
+      "url": "https://github.com/yetone/alma"
+    },
+    {
+      "id": "20261227-02",
+      "category": "crypto",
+      "tag": "ETH",
+      "impact": "bearish",
+      "summary": "ETH质押退出规模近入场8倍，排队解锁耗时超22天",
+      "author": "@Cointelegraph",
+      "engagement": "51赞",
+      "posted_at": "2026-12-26T23:47:13+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136851335228092846"
+    },
+    {
+      "id": "20261227-03",
+      "category": "breaking",
+      "tag": "中东冲突",
+      "impact": "neutral",
+      "summary": "路透：沙特称利雅得拦截胡塞导弹弹片致两名女性身亡",
+      "author": "@Reuters",
+      "engagement": "59赞",
+      "posted_at": "2026-12-26T23:10:07+08:00",
+      "url": "https://x.com/Reuters/status/2136841997688193316"
+    },
+    {
+      "id": "20261227-04",
       "category": "macro",
       "tag": "欧洲天然气",
       "impact": "neutral",
       "summary": "彭博：欧盟禁令将至，俄液化天然气油轮赶在年底前抢运",
       "author": "@business",
-      "engagement": "4赞",
+      "engagement": "46赞",
       "posted_at": "2026-12-26T22:57:04+08:00",
       "url": "https://x.com/business/status/2136838713426542838"
     },
     {
-      "id": "20261226-02",
+      "id": "20261227-05",
       "category": "macro",
       "tag": "全球楼市",
       "impact": "bearish",
       "summary": "FT：全球实际房价录得2008年以来最长连跌纪录",
       "author": "@FT",
-      "engagement": "16赞",
+      "engagement": "43赞",
       "posted_at": "2026-12-26T22:33:01+08:00",
       "url": "https://x.com/FT/status/2136832661846909358"
     },
     {
-      "id": "20261226-03",
-      "category": "crypto",
-      "tag": "日元稳定币",
-      "impact": "neutral",
-      "summary": "日元稳定币JPYC将B轮融资增至约4100万美元",
-      "author": "@Cointelegraph",
-      "engagement": "99赞",
-      "posted_at": "2026-12-26T22:30:49+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136832107146092903"
-    },
-    {
-      "id": "20261226-04",
+      "id": "20261227-06",
       "category": "geopolitics",
       "tag": "伊拉克",
       "impact": "neutral",
       "summary": "路透：真主党旅威胁后，伊拉克全国安全部队升至最高警戒",
       "author": "@Reuters",
-      "engagement": "28赞",
+      "engagement": "49赞",
       "posted_at": "2026-12-26T22:10:07+08:00",
       "url": "https://x.com/Reuters/status/2136826899510841720"
     },
     {
-      "id": "20261226-05",
+      "id": "20261227-07",
       "category": "geopolitics",
       "tag": "美古局势",
       "impact": "neutral",
       "summary": "路透：美军舰圣诞期间现身古巴近海，当地担忧美军动武",
       "author": "@Reuters",
-      "engagement": "84赞",
+      "engagement": "199赞",
       "posted_at": "2026-12-26T22:10:00+08:00",
       "url": "https://x.com/Reuters/status/2136826868095451205"
     },
     {
-      "id": "20261226-06",
+      "id": "20261227-08",
       "category": "crypto",
       "tag": "加密市场",
       "impact": "bearish",
       "summary": "2026年加密货币总市值累计蒸发1.2万亿美元",
       "author": "@Cointelegraph",
-      "engagement": "177赞",
+      "engagement": "218赞",
       "posted_at": "2026-12-26T21:30:49+08:00",
       "url": "https://x.com/Cointelegraph/status/2136817009279004913"
     },
     {
-      "id": "20261226-07",
+      "id": "20261227-09",
       "category": "ai",
       "tag": "AI智能体",
       "impact": "neutral",
       "summary": "FT：亚马逊洽谈开放OpenAI与Meta的AI代购",
       "author": "@Cointelegraph",
-      "engagement": "145赞",
+      "engagement": "157赞",
       "posted_at": "2026-12-26T19:15:47+08:00",
       "url": "https://x.com/Cointelegraph/status/2136783026927398971"
     },
     {
-      "id": "20261226-08",
+      "id": "20261227-10",
       "category": "breaking",
       "tag": "原油航运",
       "impact": "risk",
@@ -123,28 +145,6 @@
       "engagement": "449赞",
       "posted_at": "2026-12-26T19:06:56+08:00",
       "url": "https://x.com/DeItaone/status/2136780797038518575"
-    },
-    {
-      "id": "20261226-09",
-      "category": "breaking",
-      "tag": "俄乌局势",
-      "impact": "neutral",
-      "summary": "FT：圣诞停火结束，俄军对乌克兰发动导弹袭击",
-      "author": "@FT",
-      "engagement": "125赞",
-      "posted_at": "2026-12-26T17:53:00+08:00",
-      "url": "https://x.com/FT/status/2136762193215369646"
-    },
-    {
-      "id": "20261226-10",
-      "category": "ai",
-      "tag": "AI政策",
-      "impact": "neutral",
-      "summary": "彭博：中国拟加快出台规则支持合法数据用于AI训练推理",
-      "author": "@business",
-      "engagement": "155赞",
-      "posted_at": "2026-12-26T12:06:03+08:00",
-      "url": "https://x.com/business/status/2136674880766595085"
     }
   ]
 }
