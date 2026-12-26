@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T02:04:49+08:00",
+  "updated_at": "2026-12-27T02:39:20+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "美古局势",
+      "title": "美空军十余架空中加油机调往佛罗里达，美古紧张升级",
+      "posted_at": "2026-12-27T01:48:03+08:00",
+      "url": "https://x.com/business/status/2136881743697203202"
+    },
     {
       "severity": "medium",
       "category": "geopolitics",
