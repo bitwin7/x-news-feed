@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:08:00+08:00",
+  "updated_at": "2026-12-26T09:34:58+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "美古局势",
+      "title": "美军舰现身古巴外海，外界对军事打击担忧升温",
+      "posted_at": "2026-12-26T09:20:09+08:00",
+      "url": "https://x.com/Reuters/status/2136633129691419126"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
