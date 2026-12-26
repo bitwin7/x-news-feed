@@ -1,57 +1,51 @@
 {
-  "updated_at": "2026-12-26T15:12:51+08:00",
+  "updated_at": "2026-12-26T16:12:27+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘风险：美军舰逼近古巴、基辅遇袭、美伊无谈判渠道",
-      "加密与贵金属承压：BTC跌破4.9万，金银创多年最差",
-      "宏观与AI安全：中国税收料创新高，朝鲜借AI盗窃加密"
+      "地缘升温：芬兰领空疑现俄导弹、基辅遇袭、美舰逼近古巴",
+      "加密与贵金属：BTC跌破4.9万，黄金创2013年来最差年度",
+      "AI博弈与安全：中方警告AI芯片法案、朝鲜借AI盗币4亿"
     ]
   },
-  "alerts": [
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "俄乌局势",
-      "title": "圣诞停火刚结束，基辅市长称基辅遭导弹袭击",
-      "posted_at": "2026-12-26T10:00:27+08:00",
-      "url": "https://x.com/Reuters/status/2136643269798822045"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "美古局势",
-      "title": "美军舰现身古巴外海，外界对军事打击担忧升温",
-      "posted_at": "2026-12-26T09:20:09+08:00",
-      "url": "https://x.com/Reuters/status/2136633129691419126"
-    }
-  ],
+  "alerts": [],
   "items": [
     {
       "id": "20261226-01",
+      "category": "geopolitics",
+      "tag": "北约局势",
+      "impact": "neutral",
+      "summary": "芬兰总统称本国领空击落物极可能为俄制巡航导弹",
+      "author": "@FirstSquawk",
+      "engagement": "9赞",
+      "posted_at": "2026-12-26T15:17:50+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136723144618774873"
+    },
+    {
+      "id": "20261226-02",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bearish",
       "summary": "比特币快速跌破49000美元，数小时前仍站稳5万上方",
       "author": "@Cointelegraph",
-      "engagement": "161赞",
+      "engagement": "270赞",
       "posted_at": "2026-12-26T14:28:54+08:00",
       "url": "https://x.com/Cointelegraph/status/2136710827256193160"
     },
     {
-      "id": "20261226-02",
+      "id": "20261226-03",
       "category": "geopolitics",
       "tag": "美伊局势",
       "impact": "neutral",
       "summary": "伊朗称目前与美国之间不存在严肃的谈判渠道",
       "author": "@FirstSquawk",
-      "engagement": "52赞",
+      "engagement": "93赞",
       "posted_at": "2026-12-26T14:01:47+08:00",
       "url": "https://x.com/FirstSquawk/status/2136704005317574706"
     },
     {
-      "id": "20261226-03",
+      "id": "20261226-04",
       "category": "macro",
       "tag": "中国财政",
       "impact": "neutral",
@@ -62,18 +56,18 @@
       "url": "https://x.com/FT/status/2136696788782330331"
     },
     {
-      "id": "20261226-04",
+      "id": "20261226-05",
       "category": "crypto",
       "tag": "加密安全",
       "impact": "neutral",
       "summary": "WSJ：朝鲜黑客借主流AI工具实施超4亿美元加密盗窃",
       "author": "@Cointelegraph",
-      "engagement": "191赞",
+      "engagement": "293赞",
       "posted_at": "2026-12-26T13:30:49+08:00",
       "url": "https://x.com/Cointelegraph/status/2136696213651014089"
     },
     {
-      "id": "20261226-05",
+      "id": "20261226-06",
       "category": "breaking",
       "tag": "美古局势",
       "impact": "neutral",
@@ -84,18 +78,18 @@
       "url": "https://x.com/Reuters/status/2136696026710843672"
     },
     {
-      "id": "20261226-06",
-      "category": "geopolitics",
-      "tag": "半岛安全",
+      "id": "20261226-07",
+      "category": "macro",
+      "tag": "黄金",
       "impact": "neutral",
-      "summary": "路透：韩国将启动核动力潜艇建造，寻求美国提供核燃料",
-      "author": "@Reuters",
-      "engagement": "156赞",
-      "posted_at": "2026-12-26T12:40:08+08:00",
-      "url": "https://x.com/Reuters/status/2136683457879146761"
+      "summary": "FT：金价创2013年来最差年度，华尔街看高至4500",
+      "author": "@Cointelegraph",
+      "engagement": "325赞",
+      "posted_at": "2026-12-26T10:00:50+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136643370046922955"
     },
     {
-      "id": "20261226-07",
+      "id": "20261226-08",
       "category": "breaking",
       "tag": "俄乌局势",
       "impact": "neutral",
@@ -106,7 +100,18 @@
       "url": "https://x.com/Reuters/status/2136643269798822045"
     },
     {
-      "id": "20261226-08",
+      "id": "20261226-09",
+      "category": "ai",
+      "tag": "AI芯片",
+      "impact": "risk",
+      "summary": "中方警告特朗普若签AI芯片限制法案将引发混乱",
+      "author": "@WatcherGuru",
+      "engagement": "3.0k赞",
+      "posted_at": "2026-12-26T06:25:07+08:00",
+      "url": "https://x.com/WatcherGuru/status/2136589079626100911"
+    },
+    {
+      "id": "20261226-10",
       "category": "ai",
       "tag": "AI治理",
       "impact": "neutral",
@@ -115,28 +120,6 @@
       "engagement": "5赞",
       "posted_at": "2026-12-26T06:00:10+08:00",
       "url": "https://x.com/theinformation/status/2136582804125130918"
-    },
-    {
-      "id": "20261226-09",
-      "category": "macro",
-      "tag": "黄金白银",
-      "impact": "bearish",
-      "summary": "年内金价跌15.9%白银跌40%，双创多年最差年度表现",
-      "author": "@KobeissiLetter",
-      "engagement": "983赞",
-      "posted_at": "2026-12-26T02:47:58+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2136534432320254425"
-    },
-    {
-      "id": "20261226-10",
-      "category": "ai",
-      "tag": "前沿模型",
-      "impact": "neutral",
-      "summary": "OpenAI限量向部分客户付费开放GPT-Ada模型",
-      "author": "@theinformation",
-      "engagement": "18赞",
-      "posted_at": "2026-12-26T02:30:05+08:00",
-      "url": "https://x.com/theinformation/status/2136529931735552338"
     }
   ]
 }
