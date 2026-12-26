@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26T20:10:36+08:00",
+  "updated_at": "2026-12-26T21:12:43+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "中东急剧升温：霍尔木兹四油轮触雷起火、沙特拦截胡塞巡航导弹",
+      "中东急剧升温：霍尔木兹油轮触雷、利雅得拦导弹、巴格达美使馆预警",
       "能源与加密：欧洲气库消耗放缓、BTC跌破4.9万美元、泰央行晤稳定币商",
       "AI与安全：中国拟推合法数据用于AI训练、WSJ曝朝鲜借美AI工具盗币"
     ]
@@ -39,24 +39,24 @@
     {
       "id": "20261226-01",
       "category": "geopolitics",
-      "tag": "中东局势",
+      "tag": "伊拉克",
       "impact": "neutral",
-      "summary": "沙特宣布拦截一枚胡塞武装射向利雅得方向的巡航导弹",
-      "author": "@FirstSquawk",
-      "engagement": "5赞",
-      "posted_at": "2026-12-26T19:48:56+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136791366739042418"
+      "summary": "路透：伊拉克真主党旅警告巴格达美使馆周边居民尽快撤离",
+      "author": "@Reuters",
+      "engagement": "18赞",
+      "posted_at": "2026-12-26T20:20:07+08:00",
+      "url": "https://x.com/Reuters/status/2136799214336151893"
     },
     {
       "id": "20261226-02",
       "category": "geopolitics",
-      "tag": "巴基斯坦",
+      "tag": "中东局势",
       "impact": "neutral",
-      "summary": "路透：巴基斯坦因巴里克矿区遇袭报道关停半岛台业务",
-      "author": "@Reuters",
-      "engagement": "93赞",
-      "posted_at": "2026-12-26T19:40:06+08:00",
-      "url": "https://x.com/Reuters/status/2136789145469030654"
+      "summary": "沙特宣布拦截一枚胡塞武装射向利雅得方向的巡航导弹",
+      "author": "@FirstSquawk",
+      "engagement": "12赞",
+      "posted_at": "2026-12-26T19:48:56+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136791366739042418"
     },
     {
       "id": "20261226-03",
@@ -65,7 +65,7 @@
       "impact": "risk",
       "summary": "伊朗军方称霍尔木兹海峡附近四艘油轮触雷起火",
       "author": "@DeItaone",
-      "engagement": "237赞",
+      "engagement": "339赞",
       "posted_at": "2026-12-26T19:06:56+08:00",
       "url": "https://x.com/DeItaone/status/2136780797038518575"
     },
@@ -76,7 +76,7 @@
       "impact": "neutral",
       "summary": "FT：圣诞停火结束，俄军对乌克兰发动导弹袭击",
       "author": "@FT",
-      "engagement": "77赞",
+      "engagement": "96赞",
       "posted_at": "2026-12-26T17:53:00+08:00",
       "url": "https://x.com/FT/status/2136762193215369646"
     },
@@ -98,7 +98,7 @@
       "impact": "neutral",
       "summary": "Tether与Circle晤泰国央行，稳定币禁令或放宽",
       "author": "@Cointelegraph",
-      "engagement": "285赞",
+      "engagement": "347赞",
       "posted_at": "2026-12-26T16:30:50+08:00",
       "url": "https://x.com/Cointelegraph/status/2136741513908367632"
     },
@@ -109,7 +109,7 @@
       "impact": "bearish",
       "summary": "比特币快速跌破49000美元，数小时前仍站稳5万上方",
       "author": "@Cointelegraph",
-      "engagement": "476赞",
+      "engagement": "516赞",
       "posted_at": "2026-12-26T14:28:54+08:00",
       "url": "https://x.com/Cointelegraph/status/2136710827256193160"
     },
@@ -120,7 +120,7 @@
       "impact": "neutral",
       "summary": "FT：中国加大对富人征税，全年税收料创3000亿美元纪录",
       "author": "@FT",
-      "engagement": "370赞",
+      "engagement": "927赞",
       "posted_at": "2026-12-26T13:33:07+08:00",
       "url": "https://x.com/FT/status/2136696788782330331"
     },
@@ -131,7 +131,7 @@
       "impact": "neutral",
       "summary": "彭博：中国拟加快出台规则支持合法数据用于AI训练推理",
       "author": "@business",
-      "engagement": "114赞",
+      "engagement": "147赞",
       "posted_at": "2026-12-26T12:06:03+08:00",
       "url": "https://x.com/business/status/2136674880766595085"
     },
@@ -142,7 +142,7 @@
       "impact": "neutral",
       "summary": "WSJ：朝鲜黑客利用美国AI工具诱骗受害者并换脸盗币",
       "author": "@WSJ",
-      "engagement": "111赞",
+      "engagement": "118赞",
       "posted_at": "2026-12-26T10:02:47+08:00",
       "url": "https://x.com/WSJ/status/2136643858586861947"
     }
