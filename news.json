@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T09:34:58+08:00",
+  "updated_at": "2026-12-26T10:08:46+08:00",
   "pulse": {
     "risk_tone": "中性偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "俄乌局势",
+      "title": "圣诞停火刚结束，基辅市长称基辅遭导弹袭击",
+      "posted_at": "2026-12-26T10:00:27+08:00",
+      "url": "https://x.com/Reuters/status/2136643269798822045"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
