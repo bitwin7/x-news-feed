@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T10:08:46+08:00",
+  "updated_at": "2026-12-26T10:11:40+08:00",
   "pulse": {
-    "risk_tone": "中性偏谨慎",
+    "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "中东紧张：科威特美军基地遇袭，霍尔木兹4油轮触雷",
-      "中美AI芯片限令引中方警告，美地区银行与金银承压",
-      "Lido传2.89亿美元质押ETH离线，OpenAI背900亿算力账单"
+      "地缘升温：基辅遭袭、美舰现身古巴外海、中东基地遇袭",
+      "中美AI芯片限令引警告，美地区银行与金银承压",
+      "Lido与Coinbase传安全事件，OpenAI背900亿算力账单"
     ]
   },
   "alerts": [
@@ -38,28 +38,50 @@
   "items": [
     {
       "id": "20261226-01",
+      "category": "breaking",
+      "tag": "俄乌局势",
+      "impact": "neutral",
+      "summary": "路透：圣诞停火结束，基辅市长称基辅遭导弹袭击",
+      "author": "@Reuters",
+      "engagement": "8赞",
+      "posted_at": "2026-12-26T10:00:27+08:00",
+      "url": "https://x.com/Reuters/status/2136643269798822045"
+    },
+    {
+      "id": "20261226-02",
+      "category": "geopolitics",
+      "tag": "美古局势",
+      "impact": "neutral",
+      "summary": "路透：美军舰现身古巴外海，军事打击担忧升温",
+      "author": "@Reuters",
+      "engagement": "410赞",
+      "posted_at": "2026-12-26T09:20:09+08:00",
+      "url": "https://x.com/Reuters/status/2136633129691419126"
+    },
+    {
+      "id": "20261226-03",
       "category": "crypto",
       "tag": "ETH质押",
       "impact": "risk",
       "summary": "Lido漏洞披露前两天，传2.89亿美元质押ETH离线",
       "author": "@Cointelegraph",
-      "engagement": "98赞",
+      "engagement": "130赞",
       "posted_at": "2026-12-26T08:00:50+08:00",
       "url": "https://x.com/Cointelegraph/status/2136613170290594127"
     },
     {
-      "id": "20261226-02",
+      "id": "20261226-04",
       "category": "geopolitics",
       "tag": "中美芯片",
       "impact": "risk",
       "summary": "中方警告：特朗普若签署对华AI芯片限令将引发混乱",
       "author": "@WatcherGuru",
-      "engagement": "1.7k赞",
+      "engagement": "2.0k赞",
       "posted_at": "2026-12-26T06:25:07+08:00",
       "url": "https://x.com/WatcherGuru/status/2136589079626100911"
     },
     {
-      "id": "20261226-03",
+      "id": "20261226-05",
       "category": "breaking",
       "tag": "中东局势",
       "impact": "neutral",
@@ -70,35 +92,13 @@
       "url": "https://x.com/Reuters/status/2136575234538926434"
     },
     {
-      "id": "20261226-04",
-      "category": "breaking",
-      "tag": "支付安全",
-      "impact": "neutral",
-      "summary": "路透：意大利支付商Nexi遭黑客入侵，支付数据被窃",
-      "author": "@Reuters",
-      "engagement": "61赞",
-      "posted_at": "2026-12-26T04:50:04+08:00",
-      "url": "https://x.com/Reuters/status/2136565161959752101"
-    },
-    {
-      "id": "20261226-05",
-      "category": "geopolitics",
-      "tag": "霍尔木兹油轮",
-      "impact": "risk",
-      "summary": "伊朗革命卫队称霍尔木兹海峡周五共4艘油轮触雷起火",
-      "author": "@anadoluagency",
-      "engagement": "1赞",
-      "posted_at": "2026-12-26T04:38:05+08:00",
-      "url": "https://x.com/anadoluagency/status/2136562143767965787"
-    },
-    {
       "id": "20261226-06",
       "category": "ai",
       "tag": "AI趋势",
       "impact": "neutral",
       "summary": "WSJ：大型研究称AI未减负反而推高职场工作强度",
       "author": "@WSJ",
-      "engagement": "429赞",
+      "engagement": "520赞",
       "posted_at": "2026-12-26T04:05:01+08:00",
       "url": "https://x.com/WSJ/status/2136553822692450671"
     },
@@ -109,42 +109,42 @@
       "impact": "bearish",
       "summary": "美地区银行相对标普500比率跌至0.016创历史新低",
       "author": "@KobeissiLetter",
-      "engagement": "539赞",
+      "engagement": "579赞",
       "posted_at": "2026-12-26T04:04:22+08:00",
       "url": "https://x.com/KobeissiLetter/status/2136553660024828093"
     },
     {
       "id": "20261226-08",
-      "category": "crypto",
-      "tag": "加密安全",
-      "impact": "neutral",
-      "summary": "币安钱包推100万美元赔付计划，覆盖跨链桥攻击损失",
-      "author": "@Cointelegraph",
-      "engagement": "204赞",
-      "posted_at": "2026-12-26T03:00:58+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136537704984695292"
-    },
-    {
-      "id": "20261226-09",
       "category": "macro",
       "tag": "黄金白银",
       "impact": "bearish",
       "summary": "年内金价跌15.9%白银跌40%，双创多年最差年度表现",
       "author": "@KobeissiLetter",
-      "engagement": "864赞",
+      "engagement": "911赞",
       "posted_at": "2026-12-26T02:47:58+08:00",
       "url": "https://x.com/KobeissiLetter/status/2136534432320254425"
     },
     {
-      "id": "20261226-10",
+      "id": "20261226-09",
       "category": "ai",
       "tag": "OpenAI",
       "impact": "neutral",
       "summary": "OpenAI面临900亿美元算力账单，承压拟明春上市",
       "author": "@theinformation",
-      "engagement": "21赞",
+      "engagement": "23赞",
       "posted_at": "2026-12-25T23:30:07+08:00",
       "url": "https://x.com/theinformation/status/2136484641842274634"
+    },
+    {
+      "id": "20261226-10",
+      "category": "crypto",
+      "tag": "Coinbase",
+      "impact": "risk",
+      "summary": "Coinbase确认圣诞遭漏洞窃取公司资金，用户资产无碍",
+      "author": "@Cointelegraph",
+      "engagement": "559赞",
+      "posted_at": "2026-12-25T20:58:07+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136446390372913542"
     }
   ]
 }
