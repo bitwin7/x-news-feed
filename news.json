@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T03:12:34+08:00",
+  "updated_at": "2026-12-27T03:40:23+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -13,18 +13,18 @@
     {
       "severity": "medium",
       "category": "geopolitics",
-      "tag": "美古局势",
-      "title": "美空军十余架空中加油机调往佛罗里达，美古紧张升级",
-      "posted_at": "2026-12-27T01:48:03+08:00",
-      "url": "https://x.com/business/status/2136881743697203202"
+      "tag": "沙特遇袭",
+      "title": "胡塞导弹袭利雅得被拦截，弹片坠落致两名女性身亡",
+      "posted_at": "2026-12-27T03:20:05+08:00",
+      "url": "https://x.com/Reuters/status/2136904903070998900"
     },
     {
       "severity": "medium",
       "category": "geopolitics",
-      "tag": "伊拉克",
-      "title": "伊拉克安全部门下令将警戒与战备升至最高级别",
-      "posted_at": "2026-12-26T21:38:36+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136818967247557118"
+      "tag": "美古局势",
+      "title": "美空军十余架空中加油机调往佛罗里达，美古紧张升级",
+      "posted_at": "2026-12-27T01:48:03+08:00",
+      "url": "https://x.com/business/status/2136881743697203202"
     }
   ],
   "items": [
