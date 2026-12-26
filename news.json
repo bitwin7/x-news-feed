@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T17:40:10+08:00",
+  "updated_at": "2026-12-26T18:07:29+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘升温：韩国拟研核潜艇、芬兰领空疑现俄导弹、美舰逼近古巴",
-      "能源与加密：挪威特罗尔气田突发检修、BTC跌破4.9万",
-      "AI与政策：中国推合法数据用于AI训练、中方警告美AI芯片法案"
+      "地缘紧张：霍尔木兹油轮触雷、俄重启对乌导弹袭击、韩国拟研核潜艇",
+      "能源与加密：欧洲气库消耗放缓、BTC跌破4.9万美元、泰央行晤稳定币商",
+      "AI与监管：中国推合法数据用于AI训练、WSJ曝朝鲜借美AI工具盗币"
     ]
   },
   "alerts": [
@@ -22,39 +22,50 @@
   "items": [
     {
       "id": "20261226-01",
+      "category": "breaking",
+      "tag": "俄乌局势",
+      "impact": "neutral",
+      "summary": "FT：圣诞停火结束，俄军对乌克兰发动导弹袭击",
+      "author": "@FT",
+      "engagement": "9赞",
+      "posted_at": "2026-12-26T17:53:00+08:00",
+      "url": "https://x.com/FT/status/2136762193215369646"
+    },
+    {
+      "id": "20261226-02",
+      "category": "macro",
+      "tag": "欧洲天然气",
+      "impact": "neutral",
+      "summary": "彭博：欧洲天然气库存消耗放缓，储量回升近2021年水平",
+      "author": "@business",
+      "engagement": "6赞",
+      "posted_at": "2026-12-26T17:39:04+08:00",
+      "url": "https://x.com/business/status/2136758685363745197"
+    },
+    {
+      "id": "20261226-03",
       "category": "geopolitics",
       "tag": "半岛军情",
       "impact": "neutral",
       "summary": "路透：韩国拟启动核潜艇研发并寻求美国提供核燃料",
       "author": "@Reuters",
-      "engagement": "16赞",
+      "engagement": "55赞",
       "posted_at": "2026-12-26T16:45:04+08:00",
       "url": "https://x.com/Reuters/status/2136745097622381020"
     },
     {
-      "id": "20261226-02",
+      "id": "20261226-04",
       "category": "crypto",
       "tag": "稳定币",
       "impact": "neutral",
       "summary": "Tether与Circle晤泰国央行，稳定币禁令或放宽",
       "author": "@Cointelegraph",
-      "engagement": "75赞",
+      "engagement": "164赞",
       "posted_at": "2026-12-26T16:30:50+08:00",
       "url": "https://x.com/Cointelegraph/status/2136741513908367632"
     },
     {
-      "id": "20261226-03",
-      "category": "macro",
-      "tag": "欧洲天然气",
-      "impact": "bullish",
-      "summary": "挪威特罗尔气田计划外检修，今日起日减供气1200万方",
-      "author": "@FirstSquawk",
-      "engagement": "3赞",
-      "posted_at": "2026-12-26T16:15:29+08:00",
-      "url": "https://x.com/FirstSquawk/status/2136737652171002213"
-    },
-    {
-      "id": "20261226-04",
+      "id": "20261226-05",
       "category": "geopolitics",
       "tag": "北约局势",
       "impact": "neutral",
@@ -65,18 +76,18 @@
       "url": "https://x.com/FirstSquawk/status/2136723144618774873"
     },
     {
-      "id": "20261226-05",
+      "id": "20261226-06",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bearish",
       "summary": "比特币快速跌破49000美元，数小时前仍站稳5万上方",
       "author": "@Cointelegraph",
-      "engagement": "339赞",
+      "engagement": "384赞",
       "posted_at": "2026-12-26T14:28:54+08:00",
       "url": "https://x.com/Cointelegraph/status/2136710827256193160"
     },
     {
-      "id": "20261226-06",
+      "id": "20261226-07",
       "category": "macro",
       "tag": "中国财政",
       "impact": "neutral",
@@ -87,7 +98,7 @@
       "url": "https://x.com/FT/status/2136696788782330331"
     },
     {
-      "id": "20261226-07",
+      "id": "20261226-08",
       "category": "breaking",
       "tag": "美古局势",
       "impact": "neutral",
@@ -98,7 +109,7 @@
       "url": "https://x.com/Reuters/status/2136696026710843672"
     },
     {
-      "id": "20261226-08",
+      "id": "20261226-09",
       "category": "ai",
       "tag": "AI政策",
       "impact": "neutral",
@@ -109,26 +120,15 @@
       "url": "https://x.com/business/status/2136674880766595085"
     },
     {
-      "id": "20261226-09",
-      "category": "breaking",
-      "tag": "俄乌局势",
-      "impact": "neutral",
-      "summary": "路透：圣诞停火结束，基辅市长称基辅遭导弹袭击",
-      "author": "@Reuters",
-      "engagement": "61赞",
-      "posted_at": "2026-12-26T10:00:27+08:00",
-      "url": "https://x.com/Reuters/status/2136643269798822045"
-    },
-    {
       "id": "20261226-10",
       "category": "ai",
-      "tag": "AI芯片",
-      "impact": "risk",
-      "summary": "中方警告特朗普若签AI芯片限制法案将引发混乱",
-      "author": "@WatcherGuru",
-      "engagement": "3.0k赞",
-      "posted_at": "2026-12-26T06:25:07+08:00",
-      "url": "https://x.com/WatcherGuru/status/2136589079626100911"
+      "tag": "AI安全",
+      "impact": "neutral",
+      "summary": "WSJ：朝鲜黑客利用美国AI工具诱骗受害者并换脸盗币",
+      "author": "@WSJ",
+      "engagement": "96赞",
+      "posted_at": "2026-12-26T10:02:47+08:00",
+      "url": "https://x.com/WSJ/status/2136643858586861947"
     }
   ]
 }
