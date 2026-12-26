@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-26T19:42:00+08:00",
+  "updated_at": "2026-12-26T20:10:36+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘升温：霍尔木兹四油轮触雷起火、俄重启对乌导弹袭击、韩拟研核潜艇",
+      "中东急剧升温：霍尔木兹四油轮触雷起火、沙特拦截胡塞巡航导弹",
       "能源与加密：欧洲气库消耗放缓、BTC跌破4.9万美元、泰央行晤稳定币商",
-      "AI与监管：中国推合法数据用于AI训练、WSJ曝朝鲜借美AI工具盗币"
+      "AI与安全：中国拟推合法数据用于AI训练、WSJ曝朝鲜借美AI工具盗币"
     ]
   },
   "alerts": [
@@ -38,28 +38,50 @@
   "items": [
     {
       "id": "20261226-01",
+      "category": "geopolitics",
+      "tag": "中东局势",
+      "impact": "neutral",
+      "summary": "沙特宣布拦截一枚胡塞武装射向利雅得方向的巡航导弹",
+      "author": "@FirstSquawk",
+      "engagement": "5赞",
+      "posted_at": "2026-12-26T19:48:56+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136791366739042418"
+    },
+    {
+      "id": "20261226-02",
+      "category": "geopolitics",
+      "tag": "巴基斯坦",
+      "impact": "neutral",
+      "summary": "路透：巴基斯坦因巴里克矿区遇袭报道关停半岛台业务",
+      "author": "@Reuters",
+      "engagement": "93赞",
+      "posted_at": "2026-12-26T19:40:06+08:00",
+      "url": "https://x.com/Reuters/status/2136789145469030654"
+    },
+    {
+      "id": "20261226-03",
       "category": "breaking",
       "tag": "原油航运",
       "impact": "risk",
       "summary": "伊朗军方称霍尔木兹海峡附近四艘油轮触雷起火",
       "author": "@DeItaone",
-      "engagement": "36赞",
+      "engagement": "237赞",
       "posted_at": "2026-12-26T19:06:56+08:00",
       "url": "https://x.com/DeItaone/status/2136780797038518575"
     },
     {
-      "id": "20261226-02",
+      "id": "20261226-04",
       "category": "breaking",
       "tag": "俄乌局势",
       "impact": "neutral",
       "summary": "FT：圣诞停火结束，俄军对乌克兰发动导弹袭击",
       "author": "@FT",
-      "engagement": "52赞",
+      "engagement": "77赞",
       "posted_at": "2026-12-26T17:53:00+08:00",
       "url": "https://x.com/FT/status/2136762193215369646"
     },
     {
-      "id": "20261226-03",
+      "id": "20261226-05",
       "category": "macro",
       "tag": "欧洲天然气",
       "impact": "neutral",
@@ -70,40 +92,29 @@
       "url": "https://x.com/business/status/2136758685363745197"
     },
     {
-      "id": "20261226-04",
-      "category": "geopolitics",
-      "tag": "半岛军情",
-      "impact": "neutral",
-      "summary": "路透：韩国拟启动核潜艇研发并寻求美国提供核燃料",
-      "author": "@Reuters",
-      "engagement": "79赞",
-      "posted_at": "2026-12-26T16:45:04+08:00",
-      "url": "https://x.com/Reuters/status/2136745097622381020"
-    },
-    {
-      "id": "20261226-05",
+      "id": "20261226-06",
       "category": "crypto",
       "tag": "稳定币",
       "impact": "neutral",
       "summary": "Tether与Circle晤泰国央行，稳定币禁令或放宽",
       "author": "@Cointelegraph",
-      "engagement": "234赞",
+      "engagement": "285赞",
       "posted_at": "2026-12-26T16:30:50+08:00",
       "url": "https://x.com/Cointelegraph/status/2136741513908367632"
     },
     {
-      "id": "20261226-06",
+      "id": "20261226-07",
       "category": "crypto",
       "tag": "BTC",
       "impact": "bearish",
       "summary": "比特币快速跌破49000美元，数小时前仍站稳5万上方",
       "author": "@Cointelegraph",
-      "engagement": "447赞",
+      "engagement": "476赞",
       "posted_at": "2026-12-26T14:28:54+08:00",
       "url": "https://x.com/Cointelegraph/status/2136710827256193160"
     },
     {
-      "id": "20261226-07",
+      "id": "20261226-08",
       "category": "macro",
       "tag": "中国财政",
       "impact": "neutral",
@@ -112,17 +123,6 @@
       "engagement": "370赞",
       "posted_at": "2026-12-26T13:33:07+08:00",
       "url": "https://x.com/FT/status/2136696788782330331"
-    },
-    {
-      "id": "20261226-08",
-      "category": "geopolitics",
-      "tag": "美古局势",
-      "impact": "neutral",
-      "summary": "路透：美军舰现身古巴外海，外界对军事打击担忧升温",
-      "author": "@Reuters",
-      "engagement": "367赞",
-      "posted_at": "2026-12-26T13:30:05+08:00",
-      "url": "https://x.com/Reuters/status/2136696026710843672"
     },
     {
       "id": "20261226-09",
@@ -142,7 +142,7 @@
       "impact": "neutral",
       "summary": "WSJ：朝鲜黑客利用美国AI工具诱骗受害者并换脸盗币",
       "author": "@WSJ",
-      "engagement": "106赞",
+      "engagement": "111赞",
       "posted_at": "2026-12-26T10:02:47+08:00",
       "url": "https://x.com/WSJ/status/2136643858586861947"
     }
