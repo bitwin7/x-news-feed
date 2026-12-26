@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:42:40+08:00",
+  "updated_at": "2026-12-27T06:04:20+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "crypto",
+      "tag": "Coinbase被盗",
+      "title": "Coinbase遭黑客利用充值漏洞盗走公司资金",
+      "posted_at": "2026-12-27T06:03:04+08:00",
+      "url": "https://x.com/business/status/2136945920566595591"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "波兰称一架俄罗斯无人机坠落其境内",
       "posted_at": "2026-12-27T05:10:08+08:00",
       "url": "https://x.com/Reuters/status/2136932599679365609"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "沙特遇袭",
-      "title": "胡塞导弹袭利雅得被拦截，弹片坠落致两名女性身亡",
-      "posted_at": "2026-12-27T03:20:05+08:00",
-      "url": "https://x.com/Reuters/status/2136904903070998900"
     }
   ],
   "items": [
