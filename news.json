@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T06:04:20+08:00",
+  "updated_at": "2026-12-27T06:08:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘风险：泽连斯基预警新年前大袭、以黎紧张",
+      "地缘风险：俄袭基辅停火破裂、以黎冲突升级",
       "宏观：美联邦债务创40.87万亿新高、黄金跑输美债",
-      "加密与AI：USDC增发、BTC量子风险地址骤降"
+      "加密：Coinbase遭黑客、BTC量子风险地址骤降"
     ]
   },
   "alerts": [
@@ -38,6 +38,17 @@
   "items": [
     {
       "id": "20261227-01",
+      "category": "crypto",
+      "tag": "Coinbase",
+      "impact": "bearish",
+      "summary": "彭博：Coinbase遭黑客利用充值漏洞盗取公司资金",
+      "author": "@business",
+      "engagement": "1赞",
+      "posted_at": "2026-12-27T06:03:04+08:00",
+      "url": "https://x.com/business/status/2136945920566595591"
+    },
+    {
+      "id": "20261227-02",
       "category": "geopolitics",
       "tag": "黎巴嫩",
       "impact": "neutral",
@@ -48,7 +59,7 @@
       "url": "https://x.com/AFP/status/2136926338095218769"
     },
     {
-      "id": "20261227-02",
+      "id": "20261227-03",
       "category": "crypto",
       "tag": "BTC",
       "impact": "neutral",
@@ -59,7 +70,7 @@
       "url": "https://x.com/Cointelegraph/status/2136922705140044272"
     },
     {
-      "id": "20261227-03",
+      "id": "20261227-04",
       "category": "breaking",
       "tag": "俄乌冲突",
       "impact": "risk",
@@ -70,7 +81,7 @@
       "url": "https://x.com/Reuters/status/2136921239449145359"
     },
     {
-      "id": "20261227-04",
+      "id": "20261227-05",
       "category": "macro",
       "tag": "美债",
       "impact": "neutral",
@@ -81,7 +92,7 @@
       "url": "https://x.com/KobeissiLetter/status/2136917535555547434"
     },
     {
-      "id": "20261227-05",
+      "id": "20261227-06",
       "category": "geopolitics",
       "tag": "以黎局势",
       "impact": "risk",
@@ -92,7 +103,7 @@
       "url": "https://x.com/Reuters/status/2136911198218039599"
     },
     {
-      "id": "20261227-06",
+      "id": "20261227-07",
       "category": "crypto",
       "tag": "USDC",
       "impact": "neutral",
@@ -103,7 +114,7 @@
       "url": "https://x.com/Cointelegraph/status/2136907604735451192"
     },
     {
-      "id": "20261227-07",
+      "id": "20261227-08",
       "category": "ai",
       "tag": "开源AI",
       "impact": "neutral",
@@ -114,7 +125,7 @@
       "url": "https://github.com/yetone/alma"
     },
     {
-      "id": "20261227-08",
+      "id": "20261227-09",
       "category": "macro",
       "tag": "黄金美债",
       "impact": "neutral",
@@ -125,7 +136,7 @@
       "url": "https://x.com/KobeissiLetter/status/2136869664907022775"
     },
     {
-      "id": "20261227-09",
+      "id": "20261227-10",
       "category": "ai",
       "tag": "AI安全",
       "impact": "neutral",
@@ -134,17 +145,6 @@
       "engagement": "4.1k赞",
       "posted_at": "2026-12-26T23:52:04+08:00",
       "url": "https://x.com/WatcherGuru/status/2136852555804348517"
-    },
-    {
-      "id": "20261227-10",
-      "category": "crypto",
-      "tag": "ETH",
-      "impact": "bearish",
-      "summary": "ETH质押退出规模近入场8倍，排队解锁耗时超22天",
-      "author": "@Cointelegraph",
-      "engagement": "198赞",
-      "posted_at": "2026-12-26T23:47:13+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136851335228092846"
     }
   ]
 }
