@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T17:04:57+08:00",
+  "updated_at": "2026-12-26T17:40:10+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -9,7 +9,16 @@
       "AI与政策：中国推合法数据用于AI训练、中方警告美AI芯片法案"
     ]
   },
-  "alerts": [],
+  "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "霍尔木兹",
+      "title": "伊朗称一油轮周六在霍尔木兹海峡东部触雷",
+      "posted_at": "2026-12-26T17:04:39+08:00",
+      "url": "https://x.com/FirstSquawk/status/2136750023207772484"
+    }
+  ],
   "items": [
     {
       "id": "20261226-01",
