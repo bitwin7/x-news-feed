@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T05:08:37+08:00",
+  "updated_at": "2026-12-27T05:42:40+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -11,20 +11,28 @@
   },
   "alerts": [
     {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "基辅遇袭",
+      "title": "停火48小时后，俄导弹再度袭击基辅",
+      "posted_at": "2026-12-27T05:30:06+08:00",
+      "url": "https://x.com/Reuters/status/2136937621532094733"
+    },
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "俄机入波",
+      "title": "波兰称一架俄罗斯无人机坠落其境内",
+      "posted_at": "2026-12-27T05:10:08+08:00",
+      "url": "https://x.com/Reuters/status/2136932599679365609"
+    },
+    {
       "severity": "medium",
       "category": "geopolitics",
       "tag": "沙特遇袭",
       "title": "胡塞导弹袭利雅得被拦截，弹片坠落致两名女性身亡",
       "posted_at": "2026-12-27T03:20:05+08:00",
       "url": "https://x.com/Reuters/status/2136904903070998900"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "美古局势",
-      "title": "美空军十余架空中加油机调往佛罗里达，美古紧张升级",
-      "posted_at": "2026-12-27T01:48:03+08:00",
-      "url": "https://x.com/business/status/2136881743697203202"
     }
   ],
   "items": [
