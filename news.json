@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T03:04:54+08:00",
+  "updated_at": "2026-12-28T03:11:41+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：苏埃对峙、美禁对索汇款",
+      "地缘：芯片法案台海警告、美古对峙",
       "网攻：塞浦路斯银行、沃达丰遇袭",
-      "加密：BTC三冲5万未果、ETF净流出"
+      "宏观：美M2创新高、BTC未站稳5万"
     ]
   },
   "alerts": [
@@ -37,6 +37,17 @@
   ],
   "items": [
     {
+      "id": "20261228-06",
+      "category": "macro",
+      "tag": "美元M2",
+      "impact": "neutral",
+      "summary": "美国M2货币供应创新高达23.62万亿美元",
+      "author": "@Cointelegraph",
+      "engagement": "43赞",
+      "posted_at": "2026-12-28T03:00:58+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137262480774607290"
+    },
+    {
       "id": "20261228-05",
       "category": "geopolitics",
       "tag": "美索汇款",
@@ -57,17 +68,6 @@
       "engagement": "1.6k赞",
       "posted_at": "2026-12-28T01:14:11+08:00",
       "url": "https://x.com/WatcherGuru/status/2137235607814619241"
-    },
-    {
-      "id": "20261228-03",
-      "category": "geopolitics",
-      "tag": "苏丹埃塞",
-      "impact": "neutral",
-      "summary": "苏丹宣布埃塞俄比亚为侵略国",
-      "author": "@FirstSquawk",
-      "engagement": "0赞",
-      "posted_at": "2026-12-28T00:45:45+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137228452537454913"
     },
     {
       "id": "20261228-02",
