@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T22:05:00+08:00",
+  "updated_at": "2026-12-27T22:10:42+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "沙特遇袭",
+      "title": "胡塞武装袭击沙特吉达输电站变压器",
+      "posted_at": "2026-12-27T21:44:16+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137182782044750142"
+    },
     {
       "severity": "medium",
       "category": "ai",
