@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T14:40:04+08:00",
+  "updated_at": "2026-12-27T15:02:43+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：俄无人机入波、美古紧张升级",
+      "地缘：美军加油机调佛州、俄无人机入波",
       "宏观：美核心PCE走高、中国拟稳股市",
-      "加密：年内被盗超百亿、Coinbase遭盗"
+      "加密：年内被盗超百亿、BTC年跌44%"
     ]
   },
   "alerts": [
@@ -36,6 +36,17 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-21",
+      "category": "geopolitics",
+      "tag": "美古局势",
+      "impact": "neutral",
+      "summary": "美军一天内调动至少22架加油机至佛罗里达",
+      "author": "@unusual_whales",
+      "engagement": "572赞",
+      "posted_at": "2026-12-27T14:14:00+08:00",
+      "url": "https://x.com/unusual_whales/status/2137069466097680406"
+    },
     {
       "id": "20261227-20",
       "category": "macro",
@@ -114,6 +125,17 @@
       "url": "https://x.com/Reuters/status/2137003055484670048"
     },
     {
+      "id": "20261227-22",
+      "category": "geopolitics",
+      "tag": "俄无人机入波",
+      "impact": "neutral",
+      "summary": "波兰称一架俄罗斯无人机坠落其境内",
+      "author": "@Reuters",
+      "engagement": "路透快讯",
+      "posted_at": "2026-12-27T09:20:06+08:00",
+      "url": "https://x.com/Reuters/status/2136995503560688115"
+    },
+    {
       "id": "20261227-11",
       "category": "ai",
       "tag": "微软",
@@ -123,28 +145,6 @@
       "engagement": "48赞",
       "posted_at": "2026-12-27T09:01:00+08:00",
       "url": "https://x.com/unusual_whales/status/2136990697525817812"
-    },
-    {
-      "id": "20261227-12",
-      "category": "ai",
-      "tag": "SK海力士",
-      "impact": "bullish",
-      "summary": "SK海力士启动HBM4E芯片量产，与三星竞争升温",
-      "author": "@Reuters",
-      "engagement": "14赞",
-      "posted_at": "2026-12-27T08:35:07+08:00",
-      "url": "https://x.com/Reuters/status/2136984184434332159"
-    },
-    {
-      "id": "20261227-06",
-      "category": "crypto",
-      "tag": "Coinbase",
-      "impact": "bearish",
-      "summary": "彭博：Coinbase遭黑客利用充值漏洞盗取公司资金",
-      "author": "@business",
-      "engagement": "1赞",
-      "posted_at": "2026-12-27T06:03:04+08:00",
-      "url": "https://x.com/business/status/2136945920566595591"
     }
   ]
 }
