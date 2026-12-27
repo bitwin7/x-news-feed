@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T01:08:43+08:00",
+  "updated_at": "2026-12-28T02:10:29+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：海湾油轮遇袭、苏丹斥埃塞侵略",
-      "宏观：海湾股市承压、塞浦路斯银行遭网攻",
-      "加密：BTC三冲5万未果、ETF年度净流出"
+      "地缘：苏埃对峙、美禁对索汇款",
+      "网攻：塞浦路斯银行、沃达丰遇袭",
+      "加密：BTC三冲5万未果、ETF净流出"
     ]
   },
   "alerts": [
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261228-05",
+      "category": "geopolitics",
+      "tag": "美索汇款",
+      "impact": "neutral",
+      "summary": "特朗普宣布将禁止美国向索马里汇款",
+      "author": "@DeItaone",
+      "engagement": "307赞",
+      "posted_at": "2026-12-28T01:19:40+08:00",
+      "url": "https://x.com/DeItaone/status/2137236988415688811"
+    },
+    {
+      "id": "20261228-04",
+      "category": "breaking",
+      "tag": "沃达丰",
+      "impact": "bearish",
+      "summary": "欧洲第二大电信商沃达丰遭网络攻击",
+      "author": "@WatcherGuru",
+      "engagement": "1.6k赞",
+      "posted_at": "2026-12-28T01:14:11+08:00",
+      "url": "https://x.com/WatcherGuru/status/2137235607814619241"
+    },
     {
       "id": "20261228-03",
       "category": "geopolitics",
@@ -81,17 +103,6 @@
       "url": "https://x.com/FirstSquawk/status/2137211232008708147"
     },
     {
-      "id": "20261227-38",
-      "category": "macro",
-      "tag": "Yes Bank",
-      "impact": "bullish",
-      "summary": "日本三井住友金融拟收购印度Yes Bank",
-      "author": "@Reuters",
-      "engagement": "22赞",
-      "posted_at": "2026-12-27T22:30:20+08:00",
-      "url": "https://x.com/Reuters/status/2137194374819651885"
-    },
-    {
       "id": "20261227-34",
       "category": "macro",
       "tag": "海湾股市",
@@ -112,17 +123,6 @@
       "engagement": "13赞",
       "posted_at": "2026-12-27T21:00:58+08:00",
       "url": "https://x.com/Cointelegraph/status/2137171884793831904"
-    },
-    {
-      "id": "20261227-30",
-      "category": "geopolitics",
-      "tag": "俄乌和谈",
-      "impact": "neutral",
-      "summary": "普京称信任特朗普，呼吁尽快实现乌克兰和平",
-      "author": "@DeItaone",
-      "engagement": "162赞",
-      "posted_at": "2026-12-27T19:32:33+08:00",
-      "url": "https://x.com/DeItaone/status/2137149633302331430"
     },
     {
       "id": "20261227-31",
