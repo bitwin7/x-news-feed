@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:10:00+08:00",
+  "updated_at": "2026-12-27T20:42:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "ai",
+      "tag": "HBM4E",
+      "title": "SK海力士提前量产HBM4E，AI内存竞赛加剧",
+      "posted_at": "2026-12-27T20:21:12+08:00",
+      "url": "https://x.com/DeItaone/status/2137161877754949873"
+    },
     {
       "severity": "medium",
       "category": "macro",
