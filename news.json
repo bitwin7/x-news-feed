@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T07:09:32+08:00",
+  "updated_at": "2026-12-28T07:41:31+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "macro",
+      "tag": "美股期货",
+      "title": "美古紧张升温，美股期货开盘走低",
+      "posted_at": "2026-12-28T07:33:49+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2137331143741411639"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "特朗普拒签芯片出口管制法案，称伤中美关系",
       "posted_at": "2026-12-28T05:50:04+08:00",
       "url": "https://x.com/FirstSquawk/status/2137305036053233717"
-    },
-    {
-      "severity": "medium",
-      "category": "macro",
-      "tag": "美联储",
-      "title": "特朗普称美联储是美国最危险的敌人",
-      "posted_at": "2026-12-28T05:28:40+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2137299651623878771"
     }
   ],
   "items": [
