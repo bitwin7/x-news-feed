@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:34:45+08:00",
+  "updated_at": "2026-12-28T03:04:54+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "芯片法案",
+      "title": "白宫警告芯片法案或致中国对台动武",
+      "posted_at": "2026-12-28T02:48:44+08:00",
+      "url": "https://x.com/DeItaone/status/2137259400884847077"
+    },
     {
       "severity": "medium",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "苏丹宣布埃塞俄比亚为侵略国",
       "posted_at": "2026-12-28T00:45:45+08:00",
       "url": "https://x.com/FirstSquawk/status/2137228452537454913"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "油轮遇袭",
-      "title": "沙特外海一艘油轮遭不明弹体击中",
-      "posted_at": "2026-12-27T23:37:50+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137211359876256091"
     }
   ],
   "items": [
