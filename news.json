@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T05:10:25+08:00",
+  "updated_at": "2026-12-28T05:37:55+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "macro",
+      "tag": "美联储",
+      "title": "特朗普称美联储是美国最危险的敌人",
+      "posted_at": "2026-12-28T05:28:40+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2137299651623878771"
+    },
     {
       "severity": "medium",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "白宫警告芯片法案或致中国对台动武",
       "posted_at": "2026-12-28T02:48:44+08:00",
       "url": "https://x.com/DeItaone/status/2137259400884847077"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "美古对峙",
-      "title": "美军在古巴附近增兵，外界猜测或将动武",
-      "posted_at": "2026-12-28T02:33:01+08:00",
-      "url": "https://x.com/FT/status/2137255448994603493"
     }
   ],
   "items": [
