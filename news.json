@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T13:11:14+08:00",
+  "updated_at": "2026-12-27T14:06:06+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
       "地缘：俄无人机入波、美古紧张升级",
-      "AI：SK海力士量产HBM4E、微软警示风险",
+      "宏观：美核心PCE走高、中国拟稳股市",
       "加密：年内被盗超百亿、Coinbase遭盗"
     ]
   },
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-20",
+      "category": "macro",
+      "tag": "A股",
+      "impact": "bullish",
+      "summary": "中证协报告提议平准基金联动央行流动性稳股市",
+      "author": "@business",
+      "engagement": "6赞",
+      "posted_at": "2026-12-27T13:45:05+08:00",
+      "url": "https://x.com/business/status/2137062189164831026"
+    },
+    {
+      "id": "20261227-19",
+      "category": "macro",
+      "tag": "美通胀",
+      "impact": "bearish",
+      "summary": "美核心PCE升至3.4%创2023年来新高，远超2%目标",
+      "author": "@Cointelegraph",
+      "engagement": "34赞",
+      "posted_at": "2026-12-27T13:30:49+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137058599775965688"
+    },
     {
       "id": "20261227-18",
       "category": "crypto",
@@ -114,17 +136,6 @@
       "url": "https://x.com/Reuters/status/2136984184434332159"
     },
     {
-      "category": "macro",
-      "tag": "铜",
-      "impact": "bullish",
-      "summary": "智利法院延长英美资源铜矿停产，铜供应趋紧",
-      "author": "@Reuters",
-      "engagement": "85赞",
-      "posted_at": "2026-12-27T07:00:35+08:00",
-      "url": "https://x.com/Reuters/status/2136960394149208556",
-      "id": "20261227-03"
-    },
-    {
       "id": "20261227-06",
       "category": "crypto",
       "tag": "Coinbase",
@@ -134,17 +145,6 @@
       "engagement": "1赞",
       "posted_at": "2026-12-27T06:03:04+08:00",
       "url": "https://x.com/business/status/2136945920566595591"
-    },
-    {
-      "id": "20261227-08",
-      "category": "breaking",
-      "tag": "俄乌冲突",
-      "impact": "risk",
-      "summary": "泽连斯基警告俄或在新年前对乌发动大规模袭击",
-      "author": "@Reuters",
-      "engagement": "37赞",
-      "posted_at": "2026-12-27T04:25:00+08:00",
-      "url": "https://x.com/Reuters/status/2136921239449145359"
     }
   ]
 }
