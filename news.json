@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:10:29+08:00",
+  "updated_at": "2026-12-28T02:34:45+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "美古对峙",
+      "title": "美军在古巴附近增兵，外界猜测或将动武",
+      "posted_at": "2026-12-28T02:33:01+08:00",
+      "url": "https://x.com/FT/status/2137255448994603493"
+    },
     {
       "severity": "medium",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "沙特外海一艘油轮遭不明弹体击中",
       "posted_at": "2026-12-27T23:37:50+08:00",
       "url": "https://x.com/FirstSquawk/status/2137211359876256091"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "沙胡冲突",
-      "title": "沙特空袭也门致11死，沙胡冲突升级",
-      "posted_at": "2026-12-27T23:20:10+08:00",
-      "url": "https://x.com/Reuters/status/2137206915562176717"
     }
   ],
   "items": [
