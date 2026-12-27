@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T20:42:00+08:00",
+  "updated_at": "2026-12-27T21:04:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -36,6 +36,17 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-33",
+      "category": "ai",
+      "tag": "AI裁员",
+      "impact": "neutral",
+      "summary": "美企今年将14.2万个裁员归因于AI，同比增160%",
+      "author": "@Cointelegraph",
+      "engagement": "13赞",
+      "posted_at": "2026-12-27T21:00:58+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137171884793831904"
+    },
     {
       "id": "20261227-30",
       "category": "geopolitics",
@@ -101,17 +112,6 @@
       "engagement": "7赞",
       "posted_at": "2026-12-27T16:45:07+08:00",
       "url": "https://x.com/Reuters/status/2137107496389005775"
-    },
-    {
-      "id": "20261227-32",
-      "category": "ai",
-      "tag": "AI黑客",
-      "impact": "neutral",
-      "summary": "财新：AI驱动黑客攻击中国逾50家支付机构",
-      "author": "@Reuters",
-      "engagement": "126赞",
-      "posted_at": "2026-12-27T14:10:07+08:00",
-      "url": "https://x.com/Reuters/status/2137068488267104450"
     },
     {
       "id": "20261227-20",
