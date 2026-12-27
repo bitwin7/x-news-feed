@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T19:04:00+08:00",
+  "updated_at": "2026-12-27T20:10:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：以军空袭黎巴嫩、伊朗扩核",
+      "地缘：以黎冲突升级、普京盼俄乌和平",
       "宏观：美核心PCE走高、中国拟稳股市",
       "加密：BTC ETF首现年度净流出、被盗超百亿"
     ]
@@ -25,17 +25,31 @@
       "title": "真主党证实其军事指挥官遭以军空袭身亡",
       "posted_at": "2026-12-27T14:57:25+08:00",
       "url": "https://x.com/FirstSquawk/status/2137080393958572352"
-    },
-    {
-      "severity": "medium",
-      "category": "ai",
-      "tag": "AI黑客",
-      "title": "财新：AI驱动黑客攻击中国逾50家支付机构",
-      "posted_at": "2026-12-27T14:10:07+08:00",
-      "url": "https://x.com/Reuters/status/2137068488267104450"
     }
   ],
   "items": [
+    {
+      "id": "20261227-30",
+      "category": "geopolitics",
+      "tag": "俄乌和谈",
+      "impact": "neutral",
+      "summary": "普京称信任特朗普，呼吁尽快实现乌克兰和平",
+      "author": "@DeItaone",
+      "engagement": "162赞",
+      "posted_at": "2026-12-27T19:32:33+08:00",
+      "url": "https://x.com/DeItaone/status/2137149633302331430"
+    },
+    {
+      "id": "20261227-31",
+      "category": "ai",
+      "tag": "美光",
+      "impact": "bullish",
+      "summary": "美光上季利润472亿美元，一年前仅52亿",
+      "author": "@Cointelegraph",
+      "engagement": "72赞",
+      "posted_at": "2026-12-27T19:15:48+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137145418890793215"
+    },
     {
       "id": "20261227-28",
       "category": "geopolitics",
@@ -81,26 +95,15 @@
       "url": "https://x.com/Reuters/status/2137107496389005775"
     },
     {
-      "id": "20261227-23",
-      "category": "geopolitics",
-      "tag": "中东局势",
-      "impact": "risk",
-      "summary": "胡塞武装袭击沙特首都利雅得致2死逾20伤",
-      "author": "@business",
-      "engagement": "9赞",
-      "posted_at": "2026-12-27T15:39:04+08:00",
-      "url": "https://x.com/business/status/2137090873686982797"
-    },
-    {
-      "id": "20261227-24",
+      "id": "20261227-32",
       "category": "ai",
-      "tag": "AI算力",
+      "tag": "AI黑客",
       "impact": "neutral",
-      "summary": "全球数据中心三季度支出同比增95%，电力成瓶颈",
-      "author": "@Cointelegraph",
-      "engagement": "33赞",
-      "posted_at": "2026-12-27T15:30:48+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137088793941250398"
+      "summary": "财新：AI驱动黑客攻击中国逾50家支付机构",
+      "author": "@Reuters",
+      "engagement": "126赞",
+      "posted_at": "2026-12-27T14:10:07+08:00",
+      "url": "https://x.com/Reuters/status/2137068488267104450"
     },
     {
       "id": "20261227-20",
@@ -134,17 +137,6 @@
       "engagement": "53赞",
       "posted_at": "2026-12-27T12:30:49+08:00",
       "url": "https://x.com/Cointelegraph/status/2137043501137240098"
-    },
-    {
-      "id": "20261227-17",
-      "category": "ai",
-      "tag": "TSLA",
-      "impact": "bullish",
-      "summary": "特斯拉向私人买家交付首辆无方向盘Cybercab",
-      "author": "@Cointelegraph",
-      "engagement": "43赞",
-      "posted_at": "2026-12-27T11:30:49+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137028402901135726"
     }
   ]
 }
