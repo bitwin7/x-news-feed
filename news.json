@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:08:00+08:00",
+  "updated_at": "2026-12-27T09:39:34+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "俄无人机入波",
+      "title": "波兰称一架俄罗斯无人机坠落其境内",
+      "posted_at": "2026-12-27T09:20:06+08:00",
+      "url": "https://x.com/Reuters/status/2136995503560688115"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "Coinbase遭黑客利用充值漏洞盗走公司资金",
       "posted_at": "2026-12-27T06:03:04+08:00",
       "url": "https://x.com/business/status/2136945920566595591"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "基辅遇袭",
-      "title": "停火48小时后，俄导弹再度袭击基辅",
-      "posted_at": "2026-12-27T05:30:06+08:00",
-      "url": "https://x.com/Reuters/status/2136937621532094733"
     }
   ],
   "items": [
