@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T15:02:43+08:00",
+  "updated_at": "2026-12-27T15:10:56+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "真主党指挥官",
+      "title": "真主党证实其军事指挥官遭以军空袭身亡",
+      "posted_at": "2026-12-27T14:57:25+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137080393958572352"
+    },
     {
       "severity": "medium",
       "category": "ai",
@@ -25,14 +33,6 @@
       "title": "韩国央行明年利率指引删去降息表述",
       "posted_at": "2026-12-27T11:45:05+08:00",
       "url": "https://x.com/business/status/2137031992684249295"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "古巴燃油",
-      "title": "美国与多米尼加扣押运往古巴的7万加仑柴油",
-      "posted_at": "2026-12-27T10:01:45+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2137005984522358821"
     }
   ],
   "items": [
