@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T18:01:00+08:00",
+  "updated_at": "2026-12-27T18:12:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "macro",
+      "tag": "中美贸易",
+      "title": "中国商务部完成两项对美贸易壁垒调查",
+      "posted_at": "2026-12-27T18:07:26+08:00",
+      "url": "https://x.com/DeItaone/status/2137128213033730453"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
