@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-28T00:12:00+08:00",
+  "updated_at": "2026-12-28T01:10:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：海湾油轮再遇袭、沙胡冲突升级",
-      "宏观：海湾股市承压、日银行跨境并购",
+      "地缘：海湾油轮遇袭、苏丹斥埃塞侵略",
+      "宏观：海湾股市承压、塞浦路斯银行遭网攻",
       "加密：BTC三冲5万未果、ETF年度净流出"
     ]
   },
@@ -37,6 +37,28 @@
   ],
   "items": [
     {
+      "id": "20261228-03",
+      "category": "geopolitics",
+      "tag": "苏丹埃塞",
+      "impact": "neutral",
+      "summary": "苏丹宣布埃塞俄比亚为侵略国",
+      "author": "@FirstSquawk",
+      "engagement": "0赞",
+      "posted_at": "2026-12-28T00:45:45+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137228452537454913"
+    },
+    {
+      "id": "20261228-02",
+      "category": "breaking",
+      "tag": "塞浦路斯银行",
+      "impact": "bearish",
+      "summary": "塞浦路斯银行遭网络攻击，暂停网银等服务",
+      "author": "@WatcherGuru",
+      "engagement": "1.1k赞",
+      "posted_at": "2026-12-28T00:40:30+08:00",
+      "url": "https://x.com/WatcherGuru/status/2137227131969011873"
+    },
+    {
       "id": "20261228-01",
       "category": "crypto",
       "tag": "BTC",
@@ -48,17 +70,6 @@
       "url": "https://x.com/Cointelegraph/status/2137217205011988502"
     },
     {
-      "id": "20261227-41",
-      "category": "geopolitics",
-      "tag": "油轮遇袭",
-      "impact": "risk",
-      "summary": "沙特朱拜勒外海油轮遭不明弹体击中",
-      "author": "@FirstSquawk",
-      "engagement": "13赞",
-      "posted_at": "2026-12-27T23:37:50+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137211359876256091"
-    },
-    {
       "id": "20261227-42",
       "category": "geopolitics",
       "tag": "伊朗核计划",
@@ -68,17 +79,6 @@
       "engagement": "22赞",
       "posted_at": "2026-12-27T23:37:19+08:00",
       "url": "https://x.com/FirstSquawk/status/2137211232008708147"
-    },
-    {
-      "id": "20261227-39",
-      "category": "breaking",
-      "tag": "喀麦隆踩踏",
-      "impact": "neutral",
-      "summary": "喀麦隆体育场演唱会前踩踏，至少21人死亡",
-      "author": "@Reuters",
-      "engagement": "16赞",
-      "posted_at": "2026-12-27T22:50:07+08:00",
-      "url": "https://x.com/Reuters/status/2137199350602199215"
     },
     {
       "id": "20261227-38",
