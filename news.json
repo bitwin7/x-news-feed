@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T23:08:00+08:00",
+  "updated_at": "2026-12-27T23:37:57+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "沙胡冲突",
+      "title": "沙特空袭也门致11死，沙胡冲突升级",
+      "posted_at": "2026-12-27T23:20:10+08:00",
+      "url": "https://x.com/Reuters/status/2137206915562176717"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "SK海力士提前量产HBM4E，AI内存竞赛加剧",
       "posted_at": "2026-12-27T20:21:12+08:00",
       "url": "https://x.com/DeItaone/status/2137161877754949873"
-    },
-    {
-      "severity": "medium",
-      "category": "macro",
-      "tag": "中美贸易",
-      "title": "中国商务部完成两项对美贸易壁垒调查",
-      "posted_at": "2026-12-27T18:07:26+08:00",
-      "url": "https://x.com/DeItaone/status/2137128213033730453"
     }
   ],
   "items": [
