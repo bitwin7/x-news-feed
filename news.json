@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T14:06:06+08:00",
+  "updated_at": "2026-12-27T14:40:04+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "ai",
+      "tag": "AI黑客",
+      "title": "财新：AI驱动黑客攻击中国逾50家支付机构",
+      "posted_at": "2026-12-27T14:10:07+08:00",
+      "url": "https://x.com/Reuters/status/2137068488267104450"
+    },
     {
       "severity": "medium",
       "category": "macro",
@@ -25,14 +33,6 @@
       "title": "美国与多米尼加扣押运往古巴的7万加仑柴油",
       "posted_at": "2026-12-27T10:01:45+08:00",
       "url": "https://x.com/KobeissiLetter/status/2137005984522358821"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "俄无人机入波",
-      "title": "波兰称一架俄罗斯无人机坠落其境内",
-      "posted_at": "2026-12-27T09:20:06+08:00",
-      "url": "https://x.com/Reuters/status/2136995503560688115"
     }
   ],
   "items": [
