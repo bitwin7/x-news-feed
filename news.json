@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T09:39:34+08:00",
+  "updated_at": "2026-12-27T10:06:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "古巴燃油",
+      "title": "美国与多米尼加扣押运往古巴的7万加仑柴油",
+      "posted_at": "2026-12-27T10:01:45+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2137005984522358821"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "以军空袭黎巴嫩山区，目标真主党总参谋长",
       "posted_at": "2026-12-27T06:54:04+08:00",
       "url": "https://x.com/FirstSquawk/status/2136958753354469844"
-    },
-    {
-      "severity": "high",
-      "category": "crypto",
-      "tag": "Coinbase被盗",
-      "title": "Coinbase遭黑客利用充值漏洞盗走公司资金",
-      "posted_at": "2026-12-27T06:03:04+08:00",
-      "url": "https://x.com/business/status/2136945920566595591"
     }
   ],
   "items": [
