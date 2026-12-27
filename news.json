@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-27T10:06:00+08:00",
+  "updated_at": "2026-12-27T10:09:53+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：以袭真主党高层、美加压古巴",
+      "地缘：以袭真主党高层、美古紧张升级",
       "AI：SK海力士量产HBM4E、微软警示风险",
-      "加密：Coinbase遭黑客盗取资金"
+      "加密：Coinbase遭盗、量子安全讨论"
     ]
   },
   "alerts": [
@@ -37,6 +37,28 @@
   ],
   "items": [
     {
+      "id": "20261227-13",
+      "category": "macro",
+      "tag": "中国工业",
+      "impact": "neutral",
+      "summary": "中国1-11月工业利润增14.8%，11月增速放缓",
+      "author": "@Reuters",
+      "engagement": "4赞",
+      "posted_at": "2026-12-27T09:50:06+08:00",
+      "url": "https://x.com/Reuters/status/2137003055484670048"
+    },
+    {
+      "id": "20261227-14",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "Adam Back提议BTC可选退出现有签名以防量子风险",
+      "author": "@Cointelegraph",
+      "engagement": "70赞",
+      "posted_at": "2026-12-27T09:30:50+08:00",
+      "url": "https://x.com/Cointelegraph/status/2136998205476782271"
+    },
+    {
       "id": "20261227-11",
       "category": "ai",
       "tag": "微软",
@@ -57,17 +79,6 @@
       "engagement": "14赞",
       "posted_at": "2026-12-27T08:35:07+08:00",
       "url": "https://x.com/Reuters/status/2136984184434332159"
-    },
-    {
-      "category": "geopolitics",
-      "tag": "美古局势",
-      "impact": "neutral",
-      "summary": "多米尼加扣押运往古巴柴油，美对哈瓦那加压",
-      "author": "@business",
-      "engagement": "158赞",
-      "posted_at": "2026-12-27T07:06:03+08:00",
-      "url": "https://x.com/business/status/2136961770040242665",
-      "id": "20261227-01"
     },
     {
       "category": "ai",
@@ -134,17 +145,6 @@
       "engagement": "37赞",
       "posted_at": "2026-12-27T04:25:00+08:00",
       "url": "https://x.com/Reuters/status/2136921239449145359"
-    },
-    {
-      "id": "20261227-10",
-      "category": "ai",
-      "tag": "开源AI",
-      "impact": "neutral",
-      "summary": "跨平台AI智能体Alma开源热议，星标破6000",
-      "author": "yetone/alma",
-      "engagement": "6.1k stars",
-      "posted_at": "2026-12-27T03:02:14+08:00",
-      "url": "https://github.com/yetone/alma"
     }
   ]
 }
