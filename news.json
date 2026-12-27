@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T15:10:56+08:00",
+  "updated_at": "2026-12-27T16:02:01+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：美军加油机调佛州、俄无人机入波",
+      "地缘：胡塞袭利雅得、美军加油机调佛州",
       "宏观：美核心PCE走高、中国拟稳股市",
       "加密：年内被盗超百亿、BTC年跌44%"
     ]
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-23",
+      "category": "geopolitics",
+      "tag": "中东局势",
+      "impact": "risk",
+      "summary": "胡塞武装袭击沙特首都利雅得致2死逾20伤",
+      "author": "@business",
+      "engagement": "9赞",
+      "posted_at": "2026-12-27T15:39:04+08:00",
+      "url": "https://x.com/business/status/2137090873686982797"
+    },
+    {
+      "id": "20261227-24",
+      "category": "ai",
+      "tag": "AI算力",
+      "impact": "neutral",
+      "summary": "全球数据中心三季度支出同比增95%，电力成瓶颈",
+      "author": "@Cointelegraph",
+      "engagement": "33赞",
+      "posted_at": "2026-12-27T15:30:48+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137088793941250398"
+    },
     {
       "id": "20261227-21",
       "category": "geopolitics",
@@ -114,17 +136,6 @@
       "url": "https://x.com/Cointelegraph/status/2137013301280223559"
     },
     {
-      "id": "20261227-13",
-      "category": "macro",
-      "tag": "中国工业",
-      "impact": "neutral",
-      "summary": "中国1-11月工业利润增14.8%，11月增速放缓",
-      "author": "@Reuters",
-      "engagement": "4赞",
-      "posted_at": "2026-12-27T09:50:06+08:00",
-      "url": "https://x.com/Reuters/status/2137003055484670048"
-    },
-    {
       "id": "20261227-22",
       "category": "geopolitics",
       "tag": "俄无人机入波",
@@ -134,17 +145,6 @@
       "engagement": "路透快讯",
       "posted_at": "2026-12-27T09:20:06+08:00",
       "url": "https://x.com/Reuters/status/2136995503560688115"
-    },
-    {
-      "id": "20261227-11",
-      "category": "ai",
-      "tag": "微软",
-      "impact": "neutral",
-      "summary": "微软总裁警告AI事故或60天内冲击美关键基础设施",
-      "author": "@unusual_whales",
-      "engagement": "48赞",
-      "posted_at": "2026-12-27T09:01:00+08:00",
-      "url": "https://x.com/unusual_whales/status/2136990697525817812"
     }
   ]
 }
