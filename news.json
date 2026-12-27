@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T12:04:16+08:00",
+  "updated_at": "2026-12-27T12:07:25+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-16",
+      "category": "breaking",
+      "tag": "支付安全",
+      "impact": "neutral",
+      "summary": "黑客借AI工具攻击中国逾50家支付机构结算账户",
+      "author": "@business",
+      "engagement": "18赞",
+      "posted_at": "2026-12-27T11:48:04+08:00",
+      "url": "https://x.com/business/status/2137032739995996593"
+    },
+    {
+      "id": "20261227-17",
+      "category": "ai",
+      "tag": "TSLA",
+      "impact": "bullish",
+      "summary": "特斯拉向私人买家交付首辆无方向盘Cybercab",
+      "author": "@Cointelegraph",
+      "engagement": "43赞",
+      "posted_at": "2026-12-27T11:30:49+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137028402901135726"
+    },
     {
       "id": "20261227-15",
       "category": "crypto",
@@ -92,17 +114,6 @@
       "url": "https://x.com/Reuters/status/2136984184434332159"
     },
     {
-      "category": "ai",
-      "tag": "Anthropic",
-      "impact": "neutral",
-      "summary": "Anthropic称内部同时运行约4.3万个AI智能体",
-      "author": "@unusual_whales",
-      "engagement": "243赞",
-      "posted_at": "2026-12-27T07:01:00+08:00",
-      "url": "https://x.com/unusual_whales/status/2136960498675462594",
-      "id": "20261227-02"
-    },
-    {
       "category": "macro",
       "tag": "铜",
       "impact": "bullish",
@@ -112,17 +123,6 @@
       "posted_at": "2026-12-27T07:00:35+08:00",
       "url": "https://x.com/Reuters/status/2136960394149208556",
       "id": "20261227-03"
-    },
-    {
-      "category": "macro",
-      "tag": "美M2",
-      "impact": "neutral",
-      "summary": "美11月M2增910亿美元，创23.62万亿新高",
-      "author": "@KobeissiLetter",
-      "engagement": "177赞",
-      "posted_at": "2026-12-27T06:54:49+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2136958941519052909",
-      "id": "20261227-04"
     },
     {
       "id": "20261227-06",
