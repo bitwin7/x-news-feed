@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T16:02:01+08:00",
+  "updated_at": "2026-12-27T17:01:33+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -36,6 +36,17 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-25",
+      "category": "breaking",
+      "tag": "埃博拉疫情",
+      "impact": "neutral",
+      "summary": "刚果（金）政府数据：埃博拉病例已超1.4万例",
+      "author": "@Reuters",
+      "engagement": "7赞",
+      "posted_at": "2026-12-27T16:45:07+08:00",
+      "url": "https://x.com/Reuters/status/2137107496389005775"
+    },
     {
       "id": "20261227-23",
       "category": "geopolitics",
@@ -134,17 +145,6 @@
       "engagement": "86赞",
       "posted_at": "2026-12-27T10:30:49+08:00",
       "url": "https://x.com/Cointelegraph/status/2137013301280223559"
-    },
-    {
-      "id": "20261227-22",
-      "category": "geopolitics",
-      "tag": "俄无人机入波",
-      "impact": "neutral",
-      "summary": "波兰称一架俄罗斯无人机坠落其境内",
-      "author": "@Reuters",
-      "engagement": "路透快讯",
-      "posted_at": "2026-12-27T09:20:06+08:00",
-      "url": "https://x.com/Reuters/status/2136995503560688115"
     }
   ]
 }
