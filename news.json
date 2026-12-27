@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-27T10:09:53+08:00",
+  "updated_at": "2026-12-27T11:05:10+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -36,6 +36,17 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-15",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "bearish",
+      "summary": "BTC今年跌约44%，或首次连续两年年线收跌",
+      "author": "@Cointelegraph",
+      "engagement": "86赞",
+      "posted_at": "2026-12-27T10:30:49+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137013301280223559"
+    },
     {
       "id": "20261227-13",
       "category": "macro",
@@ -123,17 +134,6 @@
       "engagement": "1赞",
       "posted_at": "2026-12-27T06:03:04+08:00",
       "url": "https://x.com/business/status/2136945920566595591"
-    },
-    {
-      "id": "20261227-07",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "177万枚BTC月内移出量子风险地址，创纪录",
-      "author": "@Cointelegraph",
-      "engagement": "90赞",
-      "posted_at": "2026-12-27T04:30:00+08:00",
-      "url": "https://x.com/Cointelegraph/status/2136922705140044272"
     },
     {
       "id": "20261227-08",
