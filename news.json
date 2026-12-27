@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T22:10:42+08:00",
+  "updated_at": "2026-12-27T23:08:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
       "地缘：中东多线升级、胡塞袭沙特",
-      "宏观：海湾股市承压、美核心PCE走高",
+      "宏观：海湾股市承压、日银行跨境并购",
       "加密：BTC ETF年度净流出、被盗创纪录"
     ]
   },
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-39",
+      "category": "breaking",
+      "tag": "喀麦隆踩踏",
+      "impact": "neutral",
+      "summary": "喀麦隆体育场演唱会前踩踏，至少21人死亡",
+      "author": "@Reuters",
+      "engagement": "16赞",
+      "posted_at": "2026-12-27T22:50:07+08:00",
+      "url": "https://x.com/Reuters/status/2137199350602199215"
+    },
+    {
+      "id": "20261227-38",
+      "category": "macro",
+      "tag": "Yes Bank",
+      "impact": "bullish",
+      "summary": "日本三井住友金融拟收购印度Yes Bank",
+      "author": "@Reuters",
+      "engagement": "22赞",
+      "posted_at": "2026-12-27T22:30:20+08:00",
+      "url": "https://x.com/Reuters/status/2137194374819651885"
+    },
     {
       "id": "20261227-35",
       "category": "geopolitics",
@@ -112,28 +134,6 @@
       "engagement": "7赞",
       "posted_at": "2026-12-27T16:45:07+08:00",
       "url": "https://x.com/Reuters/status/2137107496389005775"
-    },
-    {
-      "id": "20261227-37",
-      "category": "geopolitics",
-      "tag": "真主党指挥官",
-      "impact": "risk",
-      "summary": "真主党证实其军事指挥官遭以军空袭身亡",
-      "author": "@FirstSquawk",
-      "engagement": "44赞",
-      "posted_at": "2026-12-27T14:57:25+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137080393958572352"
-    },
-    {
-      "id": "20261227-19",
-      "category": "macro",
-      "tag": "美通胀",
-      "impact": "bearish",
-      "summary": "美核心PCE升至3.4%创2023年来新高，远超2%目标",
-      "author": "@Cointelegraph",
-      "engagement": "34赞",
-      "posted_at": "2026-12-27T13:30:49+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137058599775965688"
     },
     {
       "id": "20261227-18",
