@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-27T18:12:00+08:00",
+  "updated_at": "2026-12-27T19:04:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：胡塞袭利雅得、美军加油机调佛州",
+      "地缘：以军空袭黎巴嫩、伊朗扩核",
       "宏观：美核心PCE走高、中国拟稳股市",
       "加密：BTC ETF首现年度净流出、被盗超百亿"
     ]
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-28",
+      "category": "geopolitics",
+      "tag": "伊朗核",
+      "impact": "risk",
+      "summary": "伊朗原子能组织：将以更快速度推进核活动",
+      "author": "@DeItaone",
+      "engagement": "126赞",
+      "posted_at": "2026-12-27T18:06:10+08:00",
+      "url": "https://x.com/DeItaone/status/2137127895944372394"
+    },
+    {
+      "id": "20261227-29",
+      "category": "geopolitics",
+      "tag": "以黎冲突",
+      "impact": "risk",
+      "summary": "以军对黎巴嫩东部发动逾17次空袭",
+      "author": "@DeItaone",
+      "engagement": "132赞",
+      "posted_at": "2026-12-27T18:05:14+08:00",
+      "url": "https://x.com/DeItaone/status/2137127657686851699"
+    },
     {
       "id": "20261227-26",
       "category": "crypto",
@@ -81,17 +103,6 @@
       "url": "https://x.com/Cointelegraph/status/2137088793941250398"
     },
     {
-      "id": "20261227-21",
-      "category": "geopolitics",
-      "tag": "美古局势",
-      "impact": "neutral",
-      "summary": "美军一天内调动至少22架加油机至佛罗里达",
-      "author": "@unusual_whales",
-      "engagement": "572赞",
-      "posted_at": "2026-12-27T14:14:00+08:00",
-      "url": "https://x.com/unusual_whales/status/2137069466097680406"
-    },
-    {
       "id": "20261227-20",
       "category": "macro",
       "tag": "A股",
@@ -123,17 +134,6 @@
       "engagement": "53赞",
       "posted_at": "2026-12-27T12:30:49+08:00",
       "url": "https://x.com/Cointelegraph/status/2137043501137240098"
-    },
-    {
-      "id": "20261227-27",
-      "category": "macro",
-      "tag": "韩央行转向",
-      "impact": "neutral",
-      "summary": "韩国央行明年利率指引删去进一步加息表述",
-      "author": "@business",
-      "engagement": "40赞",
-      "posted_at": "2026-12-27T11:45:05+08:00",
-      "url": "https://x.com/business/status/2137031992684249295"
     },
     {
       "id": "20261227-17",
