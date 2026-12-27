@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T00:11:52+08:00",
+  "updated_at": "2026-12-28T00:12:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：中东多线升级、胡塞袭沙特",
+      "地缘：海湾油轮再遇袭、沙胡冲突升级",
       "宏观：海湾股市承压、日银行跨境并购",
-      "加密：BTC ETF年度净流出、被盗创纪录"
+      "加密：BTC三冲5万未果、ETF年度净流出"
     ]
   },
   "alerts": [
@@ -37,6 +37,39 @@
   ],
   "items": [
     {
+      "id": "20261228-01",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "BTC本月第三次冲击5万美元未能站稳",
+      "author": "@Cointelegraph",
+      "engagement": "38赞",
+      "posted_at": "2026-12-28T00:01:03+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137217205011988502"
+    },
+    {
+      "id": "20261227-41",
+      "category": "geopolitics",
+      "tag": "油轮遇袭",
+      "impact": "risk",
+      "summary": "沙特朱拜勒外海油轮遭不明弹体击中",
+      "author": "@FirstSquawk",
+      "engagement": "13赞",
+      "posted_at": "2026-12-27T23:37:50+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137211359876256091"
+    },
+    {
+      "id": "20261227-42",
+      "category": "geopolitics",
+      "tag": "伊朗核计划",
+      "impact": "neutral",
+      "summary": "伊朗誓言核计划将比美以空袭前更强",
+      "author": "@FirstSquawk",
+      "engagement": "22赞",
+      "posted_at": "2026-12-27T23:37:19+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137211232008708147"
+    },
+    {
       "id": "20261227-39",
       "category": "breaking",
       "tag": "喀麦隆踩踏",
@@ -57,17 +90,6 @@
       "engagement": "22赞",
       "posted_at": "2026-12-27T22:30:20+08:00",
       "url": "https://x.com/Reuters/status/2137194374819651885"
-    },
-    {
-      "id": "20261227-35",
-      "category": "geopolitics",
-      "tag": "胡塞武装",
-      "impact": "risk",
-      "summary": "沙特称胡塞袭击吉达输电站变压器",
-      "author": "@FirstSquawk",
-      "engagement": "4赞",
-      "posted_at": "2026-12-27T21:44:16+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137182782044750142"
     },
     {
       "id": "20261227-34",
@@ -123,28 +145,6 @@
       "engagement": "66赞",
       "posted_at": "2026-12-27T17:30:49+08:00",
       "url": "https://x.com/Cointelegraph/status/2137118998386868234"
-    },
-    {
-      "id": "20261227-25",
-      "category": "breaking",
-      "tag": "埃博拉疫情",
-      "impact": "neutral",
-      "summary": "刚果（金）政府数据：埃博拉病例已超1.4万例",
-      "author": "@Reuters",
-      "engagement": "7赞",
-      "posted_at": "2026-12-27T16:45:07+08:00",
-      "url": "https://x.com/Reuters/status/2137107496389005775"
-    },
-    {
-      "id": "20261227-18",
-      "category": "crypto",
-      "tag": "加密安全",
-      "impact": "neutral",
-      "summary": "今年加密货币被盗超100亿美元创纪录，朝鲜占近80亿",
-      "author": "@Cointelegraph",
-      "engagement": "53赞",
-      "posted_at": "2026-12-27T12:30:49+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137043501137240098"
     }
   ]
 }
