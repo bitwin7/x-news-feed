@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-27T08:06:00+08:00",
+  "updated_at": "2026-12-27T09:08:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
       "地缘：以袭真主党高层、美加压古巴",
-      "宏观：美M2创新高、智利铜矿停产",
+      "AI：SK海力士量产HBM4E、微软警示风险",
       "加密：Coinbase遭黑客盗取资金"
     ]
   },
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261227-11",
+      "category": "ai",
+      "tag": "微软",
+      "impact": "neutral",
+      "summary": "微软总裁警告AI事故或60天内冲击美关键基础设施",
+      "author": "@unusual_whales",
+      "engagement": "48赞",
+      "posted_at": "2026-12-27T09:01:00+08:00",
+      "url": "https://x.com/unusual_whales/status/2136990697525817812"
+    },
+    {
+      "id": "20261227-12",
+      "category": "ai",
+      "tag": "SK海力士",
+      "impact": "bullish",
+      "summary": "SK海力士启动HBM4E芯片量产，与三星竞争升温",
+      "author": "@Reuters",
+      "engagement": "14赞",
+      "posted_at": "2026-12-27T08:35:07+08:00",
+      "url": "https://x.com/Reuters/status/2136984184434332159"
+    },
     {
       "category": "geopolitics",
       "tag": "美古局势",
@@ -81,17 +103,6 @@
       "id": "20261227-04"
     },
     {
-      "category": "geopolitics",
-      "tag": "美古局势",
-      "impact": "risk",
-      "summary": "路透：美军舰现身古巴近海，外界担忧军事打击",
-      "author": "@Reuters",
-      "engagement": "74赞",
-      "posted_at": "2026-12-27T06:30:04+08:00",
-      "url": "https://x.com/Reuters/status/2136952713896169919",
-      "id": "20261227-05"
-    },
-    {
       "id": "20261227-06",
       "category": "crypto",
       "tag": "Coinbase",
@@ -123,17 +134,6 @@
       "engagement": "37赞",
       "posted_at": "2026-12-27T04:25:00+08:00",
       "url": "https://x.com/Reuters/status/2136921239449145359"
-    },
-    {
-      "id": "20261227-09",
-      "category": "macro",
-      "tag": "美债",
-      "impact": "neutral",
-      "summary": "美联邦债务Q4增6930亿美元，创40.87万亿新高",
-      "author": "@KobeissiLetter",
-      "engagement": "501赞",
-      "posted_at": "2026-12-27T04:10:00+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2136917535555547434"
     },
     {
       "id": "20261227-10",
