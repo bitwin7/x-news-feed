@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T08:40:13+08:00",
+  "updated_at": "2026-12-28T09:10:20+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：美古紧张、以袭贝鲁特、胡塞袭沙",
-      "宏观：美股期货走低、油价回落",
-      "科技：芯片法案风波、Mistral安全事件"
+      "地缘：美伊谈判、以袭贝鲁特、胡塞袭沙",
+      "宏观：芯片管制拖累期货、油金回落",
+      "科技：银行网安事件频发、Mistral安全事件"
     ]
   },
   "alerts": [
@@ -36,6 +36,50 @@
     }
   ],
   "items": [
+    {
+      "id": "20261228-21",
+      "category": "ai",
+      "tag": "芯片管制",
+      "impact": "bearish",
+      "summary": "特朗普将放行对华AI芯片出口限制法案",
+      "author": "@business",
+      "engagement": "6赞",
+      "posted_at": "2026-12-28T09:05:00+08:00",
+      "url": "https://x.com/business/status/2137354107279098053"
+    },
+    {
+      "id": "20261228-20",
+      "category": "breaking",
+      "tag": "银行网安",
+      "impact": "risk",
+      "summary": "马银行新加坡网银遭袭，约1160名客户受影响",
+      "author": "@Cointelegraph",
+      "engagement": "27赞",
+      "posted_at": "2026-12-28T09:00:00+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137353050360623449"
+    },
+    {
+      "id": "20261228-18",
+      "category": "macro",
+      "tag": "美股期货",
+      "impact": "bearish",
+      "summary": "芯片管制担忧拖累亚股与美股期货走低",
+      "author": "@FirstSquawk",
+      "engagement": "26赞",
+      "posted_at": "2026-12-28T08:34:00+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137346375453196704"
+    },
+    {
+      "id": "20261228-22",
+      "category": "macro",
+      "tag": "黄金",
+      "impact": "bearish",
+      "summary": "中东冲突再起，金价周初小幅走低",
+      "author": "@business",
+      "engagement": "10赞",
+      "posted_at": "2026-12-28T08:12:00+08:00",
+      "url": "https://x.com/business/status/2137340767894925619"
+    },
     {
       "id": "20261228-15",
       "category": "macro",
@@ -70,17 +114,6 @@
       "url": "https://x.com/Reuters/status/2137330214644363701"
     },
     {
-      "id": "20261228-14",
-      "category": "macro",
-      "tag": "白银",
-      "impact": "neutral",
-      "summary": "白银年内跌39%，或创1981年来最差年度",
-      "author": "@Cointelegraph",
-      "engagement": "8赞",
-      "posted_at": "2026-12-28T06:00:52+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137307754972746219"
-    },
-    {
       "id": "20261228-12",
       "category": "ai",
       "tag": "GOOGL",
@@ -90,39 +123,6 @@
       "engagement": "148赞",
       "posted_at": "2026-12-28T05:36:33+08:00",
       "url": "https://x.com/DeItaone/status/2137301633490936271"
-    },
-    {
-      "id": "20261228-10",
-      "category": "breaking",
-      "tag": "银行网安",
-      "impact": "risk",
-      "summary": "圣诞期间10国银行报告网络攻击或可疑活动",
-      "author": "@Cointelegraph",
-      "engagement": "21赞",
-      "posted_at": "2026-12-28T05:00:52+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137292655054778661"
-    },
-    {
-      "id": "20261228-08",
-      "category": "geopolitics",
-      "tag": "美伊谈判",
-      "impact": "neutral",
-      "summary": "伊朗官员：美国本月致信要求直接谈判",
-      "author": "@DeItaone",
-      "engagement": "37赞",
-      "posted_at": "2026-12-28T03:58:46+08:00",
-      "url": "https://x.com/DeItaone/status/2137277026255933847"
-    },
-    {
-      "id": "20261228-06",
-      "category": "macro",
-      "tag": "美元M2",
-      "impact": "neutral",
-      "summary": "美国M2货币供应创新高达23.62万亿美元",
-      "author": "@Cointelegraph",
-      "engagement": "43赞",
-      "posted_at": "2026-12-28T03:00:58+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137262480774607290"
     },
     {
       "id": "20261228-01",
