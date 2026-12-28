@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T01:12:00+08:00",
+  "updated_at": "2026-12-29T01:12:53+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
     "themes": [
-      "地缘：美袭古巴称未结束",
-      "市场：美股低开、油价回落",
-      "芯片：长鑫除名冲击存储股"
+      "地缘：美称古巴目标已达成",
+      "能源：霍尔木兹油轮遇袭",
+      "市场：美股芯片股走低"
     ]
   },
   "alerts": [
@@ -37,48 +37,70 @@
   ],
   "items": [
     {
-      "id": "20261228-53",
-      "category": "breaking",
-      "tag": "三星",
-      "impact": "risk",
-      "summary": "议员称黑客经供应商入侵三星电子系统",
-      "author": "@Reuters",
-      "engagement": "20赞",
-      "posted_at": "2026-12-28T18:45:04+08:00",
-      "url": "https://x.com/Reuters/status/2137500073034502624"
-    },
-    {
-      "id": "20261228-71",
+      "id": "20261229-02",
       "category": "geopolitics",
       "tag": "美袭古巴",
       "impact": "neutral",
-      "summary": "特朗普称对古巴行动未结束，或「一路到底」",
-      "author": "@DeItaone",
-      "engagement": "348赞",
-      "posted_at": "2026-12-28T23:23:37+08:00",
-      "url": "https://x.com/DeItaone/status/2137570169061052859"
+      "summary": "特朗普称对古巴军事目标已达成，暂无需再行动",
+      "author": "@Reuters",
+      "engagement": "12赞",
+      "posted_at": "2026-12-29T00:53:25+08:00",
+      "url": "https://x.com/Reuters/status/2137592771716497595"
     },
     {
-      "id": "20261228-70",
+      "id": "20261229-01",
       "category": "geopolitics",
-      "tag": "伊朗",
-      "impact": "neutral",
-      "summary": "特朗普称伊朗处于最后阶段，美未与伊开战",
-      "author": "@DeItaone",
-      "engagement": "114赞",
-      "posted_at": "2026-12-28T23:00:56+08:00",
-      "url": "https://x.com/DeItaone/status/2137564460508479589"
+      "tag": "霍尔木兹",
+      "impact": "risk",
+      "summary": "霍尔木兹海峡一艘油轮遇袭，一名船员受伤",
+      "author": "@FirstSquawk",
+      "engagement": "4赞",
+      "posted_at": "2026-12-29T00:51:37+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137592315640516794"
     },
     {
-      "id": "20261228-63",
-      "category": "geopolitics",
-      "tag": "加拿大汽车",
+      "id": "20261229-05",
+      "category": "macro",
+      "tag": "天然气",
       "impact": "bearish",
-      "summary": "特朗普或1月1日将加拿大汽车关税提至50%",
-      "author": "@CNBC",
+      "summary": "暖冬致美国天然气暴跌15%，创2月来最大跌幅",
+      "author": "@zerohedge",
+      "engagement": "111赞",
+      "posted_at": "2026-12-29T00:39:24+08:00",
+      "url": "https://x.com/zerohedge/status/2137589240179687615"
+    },
+    {
+      "id": "20261229-06",
+      "category": "macro",
+      "tag": "美债",
+      "impact": "neutral",
+      "summary": "美2年期国债拍卖得标利率4.864%，小幅尾部",
+      "author": "@FirstSquawk",
+      "engagement": "3赞",
+      "posted_at": "2026-12-29T00:33:19+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137587709510332673"
+    },
+    {
+      "id": "20261229-04",
+      "category": "macro",
+      "tag": "美股",
+      "impact": "bearish",
+      "summary": "涉华法案担忧叠加袭古巴，美股下跌芯片股走低",
+      "author": "@Reuters",
       "engagement": "20赞",
-      "posted_at": "2026-12-28T21:19:51+08:00",
-      "url": "https://x.com/CNBC/status/2137539022733889927"
+      "posted_at": "2026-12-29T00:20:15+08:00",
+      "url": "https://x.com/Reuters/status/2137584422060773440"
+    },
+    {
+      "id": "20261229-03",
+      "category": "geopolitics",
+      "tag": "俄芬",
+      "impact": "neutral",
+      "summary": "普京就俄导弹侵入芬兰领空致歉，称属意外",
+      "author": "@FirstSquawk",
+      "engagement": "39赞",
+      "posted_at": "2026-12-29T00:19:17+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137584180674658383"
     },
     {
       "id": "20261228-64",
@@ -92,37 +114,15 @@
       "url": "https://x.com/zerohedge/status/2137548103913980275"
     },
     {
-      "id": "20261228-61",
-      "category": "ai",
-      "tag": "OpenAI",
-      "impact": "neutral",
-      "summary": "OpenAI四季度营收未达目标，增速放缓",
-      "author": "@LiveSquawk",
-      "engagement": "10赞",
-      "posted_at": "2026-12-28T20:40:08+08:00",
-      "url": "https://x.com/LiveSquawk/status/2137529030375063729"
-    },
-    {
-      "id": "20261228-68",
-      "category": "macro",
-      "tag": "美股",
-      "impact": "bearish",
-      "summary": "美袭古巴后美股低开，标普跌0.43%",
-      "author": "@FirstSquawk",
-      "engagement": "17赞",
-      "posted_at": "2026-12-28T22:32:01+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137557183755878488"
-    },
-    {
-      "id": "20261228-72",
-      "category": "macro",
-      "tag": "原油",
-      "impact": "bearish",
-      "summary": "美袭古巴后油价冲高回落，布油美油跌超1美元",
-      "author": "@DeItaone",
-      "engagement": "115赞",
-      "posted_at": "2026-12-28T23:15:03+08:00",
-      "url": "https://x.com/DeItaone/status/2137568015096926223"
+      "id": "20261228-66",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "bullish",
+      "summary": "比特币ETF单日净流入2912枚BTC约1.41亿美元",
+      "author": "@lookonchain",
+      "engagement": "41赞",
+      "posted_at": "2026-12-28T21:38:59+08:00",
+      "url": "https://x.com/lookonchain/status/2137543839288308008"
     },
     {
       "id": "20261228-58",
@@ -136,15 +136,15 @@
       "url": "https://x.com/FirstSquawk/status/2137532713326575678"
     },
     {
-      "id": "20261228-66",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "bullish",
-      "summary": "比特币ETF单日净流入2912枚BTC约1.41亿美元",
-      "author": "@lookonchain",
-      "engagement": "41赞",
-      "posted_at": "2026-12-28T21:38:59+08:00",
-      "url": "https://x.com/lookonchain/status/2137543839288308008"
+      "id": "20261228-61",
+      "category": "ai",
+      "tag": "OpenAI",
+      "impact": "neutral",
+      "summary": "OpenAI四季度营收未达目标，增速放缓",
+      "author": "@LiveSquawk",
+      "engagement": "10赞",
+      "posted_at": "2026-12-28T20:40:08+08:00",
+      "url": "https://x.com/LiveSquawk/status/2137529030375063729"
     }
   ]
 }
