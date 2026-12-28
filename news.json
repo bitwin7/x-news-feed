@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:10:24+08:00",
+  "updated_at": "2026-12-28T22:18:35+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -11,28 +11,28 @@
   },
   "alerts": [
     {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "古巴断交",
+      "title": "古巴宣布与美国断绝外交关系",
+      "posted_at": "2026-12-28T22:05:59+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137550634077577380"
+    },
+    {
+      "severity": "medium",
+      "category": "ai",
+      "tag": "长鑫除名",
+      "title": "美将长鑫存储移出1260H清单，美光跌5%",
+      "posted_at": "2026-12-28T21:50:23+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137546709609930833"
+    },
+    {
       "severity": "medium",
       "category": "crypto",
       "tag": "比特币破5万",
       "title": "美袭古巴后比特币跌破5万美元",
       "posted_at": "2026-12-28T20:54:46+08:00",
       "url": "https://x.com/FirstSquawk/status/2137532713326575678"
-    },
-    {
-      "severity": "medium",
-      "category": "breaking",
-      "tag": "马银行遭袭",
-      "title": "马来亚银行遭网络攻击，限制新加坡网银",
-      "posted_at": "2026-12-28T20:35:03+08:00",
-      "url": "https://x.com/Reuters/status/2137527751510819318"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "伊朗霍尔木兹",
-      "title": "伊朗称七项条件获满足即开谈并重开霍尔木兹",
-      "posted_at": "2026-12-28T16:44:00+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137469665672863840"
     }
   ],
   "items": [
