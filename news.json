@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T02:02:26+08:00",
+  "updated_at": "2026-12-29T03:21:40+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
     "themes": [
-      "地缘：美称古巴目标已达成",
-      "能源：霍尔木兹油轮遇袭",
-      "市场：美股芯片股走低"
+      "台海：特朗普称攻台不可避免",
+      "利率：1月加息预期升至88%",
+      "古巴：美称或再发动打击"
     ]
   },
   "alerts": [
@@ -37,15 +37,59 @@
   ],
   "items": [
     {
-      "id": "20261229-02",
+      "id": "20261229-09",
+      "category": "macro",
+      "tag": "美联储",
+      "impact": "neutral",
+      "summary": "市场押注美联储1月加息概率升至88%创新高",
+      "author": "@KobeissiLetter",
+      "engagement": "102赞",
+      "posted_at": "2026-12-29T03:17:09+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2137628942278500849"
+    },
+    {
+      "id": "20261229-08",
       "category": "geopolitics",
       "tag": "美袭古巴",
       "impact": "neutral",
-      "summary": "特朗普称对古巴军事目标已达成，暂无需再行动",
+      "summary": "特朗普称对古巴尚未结束，暗示或再发动打击",
       "author": "@Reuters",
-      "engagement": "12赞",
-      "posted_at": "2026-12-29T00:53:25+08:00",
-      "url": "https://x.com/Reuters/status/2137592771716497595"
+      "engagement": "10赞",
+      "posted_at": "2026-12-29T03:15:41+08:00",
+      "url": "https://x.com/Reuters/status/2137628572655435903"
+    },
+    {
+      "id": "20261229-07",
+      "category": "geopolitics",
+      "tag": "台海",
+      "impact": "risk",
+      "summary": "特朗普称中国攻台不可避免，偏离美长期政策",
+      "author": "@WSJ",
+      "engagement": "15赞",
+      "posted_at": "2026-12-29T03:06:02+08:00",
+      "url": "https://x.com/WSJ/status/2137626142534160704"
+    },
+    {
+      "id": "20261229-11",
+      "category": "macro",
+      "tag": "美债",
+      "impact": "neutral",
+      "summary": "美5年期国债拍卖得标4.888%，连续14个月尾部",
+      "author": "@FirstSquawk",
+      "engagement": "3赞",
+      "posted_at": "2026-12-29T02:16:48+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137613754653426141"
+    },
+    {
+      "id": "20261229-10",
+      "category": "ai",
+      "tag": "OpenAI",
+      "impact": "neutral",
+      "summary": "OpenAI明年收入缺口或达440亿美元",
+      "author": "@zerohedge",
+      "engagement": "175赞",
+      "posted_at": "2026-12-29T02:00:11+08:00",
+      "url": "https://x.com/zerohedge/status/2137609572965658647"
     },
     {
       "id": "20261229-01",
@@ -59,28 +103,6 @@
       "url": "https://x.com/FirstSquawk/status/2137592315640516794"
     },
     {
-      "id": "20261229-05",
-      "category": "macro",
-      "tag": "天然气",
-      "impact": "bearish",
-      "summary": "暖冬致美国天然气暴跌15%，创2月来最大跌幅",
-      "author": "@zerohedge",
-      "engagement": "111赞",
-      "posted_at": "2026-12-29T00:39:24+08:00",
-      "url": "https://x.com/zerohedge/status/2137589240179687615"
-    },
-    {
-      "id": "20261229-06",
-      "category": "macro",
-      "tag": "美债",
-      "impact": "neutral",
-      "summary": "美2年期国债拍卖得标利率4.864%，小幅尾部",
-      "author": "@FirstSquawk",
-      "engagement": "3赞",
-      "posted_at": "2026-12-29T00:33:19+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137587709510332673"
-    },
-    {
       "id": "20261229-04",
       "category": "macro",
       "tag": "美股",
@@ -90,17 +112,6 @@
       "engagement": "20赞",
       "posted_at": "2026-12-29T00:20:15+08:00",
       "url": "https://x.com/Reuters/status/2137584422060773440"
-    },
-    {
-      "id": "20261229-03",
-      "category": "geopolitics",
-      "tag": "俄芬",
-      "impact": "neutral",
-      "summary": "普京就俄导弹侵入芬兰领空致歉，称属意外",
-      "author": "@FirstSquawk",
-      "engagement": "39赞",
-      "posted_at": "2026-12-29T00:19:17+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137584180674658383"
     },
     {
       "id": "20261228-64",
@@ -134,17 +145,6 @@
       "engagement": "16赞",
       "posted_at": "2026-12-28T20:54:46+08:00",
       "url": "https://x.com/FirstSquawk/status/2137532713326575678"
-    },
-    {
-      "id": "20261228-61",
-      "category": "ai",
-      "tag": "OpenAI",
-      "impact": "neutral",
-      "summary": "OpenAI四季度营收未达目标，增速放缓",
-      "author": "@LiveSquawk",
-      "engagement": "10赞",
-      "posted_at": "2026-12-28T20:40:08+08:00",
-      "url": "https://x.com/LiveSquawk/status/2137529030375063729"
     }
   ]
 }
