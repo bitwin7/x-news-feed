@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:06:00+08:00",
+  "updated_at": "2026-12-28T13:42:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -11,28 +11,28 @@
   },
   "alerts": [
     {
+      "severity": "high",
+      "category": "crypto",
+      "tag": "Mt.Gox转币",
+      "title": "Mt.Gox一小时内转移34358枚BTC",
+      "posted_at": "2026-12-28T13:20:25+08:00",
+      "url": "https://x.com/lookonchain/status/2137418372161946020"
+    },
+    {
+      "severity": "medium",
+      "category": "ai",
+      "tag": "OpenAI营收",
+      "title": "FT：OpenAI四季度营收增长未达目标",
+      "posted_at": "2026-12-28T13:04:25+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137414343428022648"
+    },
+    {
       "severity": "medium",
       "category": "geopolitics",
       "tag": "俄袭敖德萨",
       "title": "俄军称袭击乌克兰敖德萨一艘货船",
       "posted_at": "2026-12-28T13:02:09+08:00",
       "url": "https://x.com/FirstSquawk/status/2137413772277117252"
-    },
-    {
-      "severity": "medium",
-      "category": "ai",
-      "tag": "Mistral安全",
-      "title": "法国Mistral称安全事件波及沙盒",
-      "posted_at": "2026-12-28T12:50:04+08:00",
-      "url": "https://x.com/Reuters/status/2137410732136247571"
-    },
-    {
-      "severity": "high",
-      "category": "ai",
-      "tag": "AI芯片法案",
-      "title": "特朗普不签对华AI芯片法案但允其生效",
-      "posted_at": "2026-12-28T10:30:07+08:00",
-      "url": "https://x.com/Reuters/status/2137375511726706992"
     }
   ],
   "items": [
