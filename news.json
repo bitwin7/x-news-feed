@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T13:42:00+08:00",
+  "updated_at": "2026-12-28T14:10:36+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：美伊谈判、俄袭敖德萨港",
-      "宏观：特朗普抨击美联储、欧元疲弱",
-      "风险：多地银行遭网攻"
+      "地缘：美伊直谈、俄袭敖德萨港",
+      "宏观：油价回落、美联储遭抨击",
+      "加密：Mt.Gox转币、巨鲸异动"
     ]
   },
   "alerts": [
@@ -36,6 +36,28 @@
     }
   ],
   "items": [
+    {
+      "id": "20261228-35",
+      "category": "ai",
+      "tag": "中国AI立法",
+      "impact": "neutral",
+      "summary": "中国AI法草案提交全国人大常委会首次审议",
+      "author": "@Reuters",
+      "engagement": "5赞",
+      "posted_at": "2026-12-28T13:50:06+08:00",
+      "url": "https://x.com/Reuters/status/2137425841504043174"
+    },
+    {
+      "id": "20261228-34",
+      "category": "macro",
+      "tag": "原油",
+      "impact": "bearish",
+      "summary": "美推动与伊朗直接谈判，中东紧张缓解油价下跌",
+      "author": "@Reuters",
+      "engagement": "26赞",
+      "posted_at": "2026-12-28T13:30:12+08:00",
+      "url": "https://x.com/Reuters/status/2137420833530228750"
+    },
     {
       "id": "20261228-33",
       "category": "geopolitics",
@@ -81,17 +103,6 @@
       "url": "https://x.com/Reuters/status/2137405738494390479"
     },
     {
-      "id": "20261228-28",
-      "category": "crypto",
-      "tag": "ETH",
-      "impact": "bullish",
-      "summary": "曾暴跌中抛售ETH的巨鲸以1640美元回购1.1万枚",
-      "author": "@lookonchain",
-      "engagement": "66赞",
-      "posted_at": "2026-12-28T11:21:00+08:00",
-      "url": "https://x.com/lookonchain/status/2137388362080432160"
-    },
-    {
       "id": "20261228-29",
       "category": "crypto",
       "tag": "BTC",
@@ -134,17 +145,6 @@
       "engagement": "31赞",
       "posted_at": "2026-12-28T09:05:00+08:00",
       "url": "https://x.com/business/status/2137354107279098053"
-    },
-    {
-      "id": "20261228-20",
-      "category": "breaking",
-      "tag": "银行网安",
-      "impact": "risk",
-      "summary": "马银行新加坡网银遭袭，约1160名客户受影响",
-      "author": "@Cointelegraph",
-      "engagement": "127赞",
-      "posted_at": "2026-12-28T09:00:00+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137353050360623449"
     }
   ]
 }
