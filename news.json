@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T15:42:50+08:00",
+  "updated_at": "2026-12-28T16:03:11+08:00",
   "pulse": {
-    "risk_tone": "偏谨慎",
-    "risk_level": "cautious",
+    "risk_tone": "避险升温",
+    "risk_level": "risk_off",
     "themes": [
-      "地缘：俄拒永久停火、美伊直谈",
-      "宏观：金价油价回落、加息押注",
-      "风险：三星及多地银行遭网攻"
+      "地缘：美军打击古巴、伊朗设谈判前提",
+      "宏观：油价反弹、金价回落",
+      "风险：特朗普涉台表态、网攻频发"
     ]
   },
   "alerts": [
@@ -36,6 +36,39 @@
     }
   ],
   "items": [
+    {
+      "id": "20261228-38",
+      "category": "macro",
+      "tag": "原油",
+      "impact": "bullish",
+      "summary": "美原油期货涨1%至每桶81.79美元",
+      "author": "@FirstSquawk",
+      "engagement": "8赞",
+      "posted_at": "2026-12-28T15:52:04+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137456534124925256"
+    },
+    {
+      "id": "20261228-39",
+      "category": "geopolitics",
+      "tag": "台海",
+      "impact": "neutral",
+      "summary": "特朗普发文称台湾是中国的一部分",
+      "author": "@Reuters",
+      "engagement": "81赞",
+      "posted_at": "2026-12-28T15:45:07+08:00",
+      "url": "https://x.com/Reuters/status/2137454784017842449"
+    },
+    {
+      "id": "20261228-40",
+      "category": "geopolitics",
+      "tag": "美伊谈判",
+      "impact": "neutral",
+      "summary": "伊朗：美方不满足要求就不会举行谈判",
+      "author": "@FirstSquawk",
+      "engagement": "22赞",
+      "posted_at": "2026-12-28T15:44:58+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137454748181893400"
+    },
     {
       "id": "20261228-36",
       "category": "macro",
@@ -81,17 +114,6 @@
       "url": "https://x.com/Reuters/status/2137420833530228750"
     },
     {
-      "id": "20261228-33",
-      "category": "geopolitics",
-      "tag": "俄乌",
-      "impact": "neutral",
-      "summary": "俄军称打击敖德萨货船及伊兹梅尔港",
-      "author": "@FirstSquawk",
-      "engagement": "1赞",
-      "posted_at": "2026-12-28T13:02:00+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137413772277117252"
-    },
-    {
       "id": "20261228-31",
       "category": "breaking",
       "tag": "银行网安",
@@ -114,17 +136,6 @@
       "url": "https://x.com/whale_alert/status/2137410799853248643"
     },
     {
-      "id": "20261228-30",
-      "category": "macro",
-      "tag": "欧元",
-      "impact": "bearish",
-      "summary": "欧元或录2015年来最差年度，日元防干预",
-      "author": "@Reuters",
-      "engagement": "11赞",
-      "posted_at": "2026-12-28T12:30:00+08:00",
-      "url": "https://x.com/Reuters/status/2137405738494390479"
-    },
-    {
       "id": "20261228-29",
       "category": "crypto",
       "tag": "BTC",
@@ -134,17 +145,6 @@
       "engagement": "18赞",
       "posted_at": "2026-12-28T11:07:00+08:00",
       "url": "https://x.com/WuBlockchain/status/2137385013843014122"
-    },
-    {
-      "id": "20261228-21",
-      "category": "ai",
-      "tag": "芯片管制",
-      "impact": "bearish",
-      "summary": "特朗普将放行对华AI芯片出口限制法案",
-      "author": "@business",
-      "engagement": "31赞",
-      "posted_at": "2026-12-28T09:05:00+08:00",
-      "url": "https://x.com/business/status/2137354107279098053"
     }
   ]
 }
