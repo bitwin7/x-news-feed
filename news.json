@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T22:18:35+08:00",
+  "updated_at": "2026-12-28T23:44:14+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "macro",
+      "tag": "美油破80",
+      "title": "美袭古巴后美油跌破80美元",
+      "posted_at": "2026-12-28T23:31:08+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2137572063263039555"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "美将长鑫存储移出1260H清单，美光跌5%",
       "posted_at": "2026-12-28T21:50:23+08:00",
       "url": "https://x.com/FirstSquawk/status/2137546709609930833"
-    },
-    {
-      "severity": "medium",
-      "category": "crypto",
-      "tag": "比特币破5万",
-      "title": "美袭古巴后比特币跌破5万美元",
-      "posted_at": "2026-12-28T20:54:46+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137532713326575678"
     }
   ],
   "items": [
