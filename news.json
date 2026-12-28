@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T16:03:11+08:00",
+  "updated_at": "2026-12-28T16:12:28+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "特朗普涉台",
+      "title": "特朗普发帖称台湾是中国一部分",
+      "posted_at": "2026-12-28T15:45:00+08:00",
+      "url": "https://x.com/Reuters/status/2137454784017842449"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "议员称黑客经供应商入侵三星电子系统",
       "posted_at": "2026-12-28T14:40:06+08:00",
       "url": "https://x.com/Reuters/status/2137438425112326609"
-    },
-    {
-      "severity": "medium",
-      "category": "ai",
-      "tag": "中国AI立法",
-      "title": "中国AI法草案提交最高立法机关首审",
-      "posted_at": "2026-12-28T13:50:06+08:00",
-      "url": "https://x.com/Reuters/status/2137425841504043174"
     }
   ],
   "items": [
