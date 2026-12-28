@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T13:02:59+08:00",
+  "updated_at": "2026-12-28T13:06:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -12,11 +12,19 @@
   "alerts": [
     {
       "severity": "medium",
-      "category": "macro",
-      "tag": "黄金下跌",
-      "title": "现货黄金跌近1%至3604美元",
-      "posted_at": "2026-12-28T10:33:53+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137376462797975759"
+      "category": "geopolitics",
+      "tag": "俄袭敖德萨",
+      "title": "俄军称袭击乌克兰敖德萨一艘货船",
+      "posted_at": "2026-12-28T13:02:09+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137413772277117252"
+    },
+    {
+      "severity": "medium",
+      "category": "ai",
+      "tag": "Mistral安全",
+      "title": "法国Mistral称安全事件波及沙盒",
+      "posted_at": "2026-12-28T12:50:04+08:00",
+      "url": "https://x.com/Reuters/status/2137410732136247571"
     },
     {
       "severity": "high",
@@ -25,14 +33,6 @@
       "title": "特朗普不签对华AI芯片法案但允其生效",
       "posted_at": "2026-12-28T10:30:07+08:00",
       "url": "https://x.com/Reuters/status/2137375511726706992"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "美伊谈判",
-      "title": "伊朗高官称美方要求与伊朗直接谈判",
-      "posted_at": "2026-12-28T08:35:03+08:00",
-      "url": "https://x.com/Reuters/status/2137346557158547926"
     }
   ],
   "items": [
