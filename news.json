@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T08:07:10+08:00",
+  "updated_at": "2026-12-28T08:40:13+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "美伊谈判",
+      "title": "伊朗高官称美方要求与伊朗直接谈判",
+      "posted_at": "2026-12-28T08:35:03+08:00",
+      "url": "https://x.com/Reuters/status/2137346557158547926"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "胡塞武装称袭击沙特一座发电站",
       "posted_at": "2026-12-28T07:45:06+08:00",
       "url": "https://x.com/Reuters/status/2137333986426835337"
-    },
-    {
-      "severity": "medium",
-      "category": "macro",
-      "tag": "美股期货",
-      "title": "美古紧张升温，美股期货开盘走低",
-      "posted_at": "2026-12-28T07:33:49+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2137331143741411639"
     }
   ],
   "items": [
