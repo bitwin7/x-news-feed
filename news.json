@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T21:05:37+08:00",
+  "updated_at": "2026-12-28T21:08:55+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "crypto",
+      "tag": "比特币破5万",
+      "title": "美袭古巴后比特币跌破5万美元",
+      "posted_at": "2026-12-28T20:54:46+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137532713326575678"
+    },
     {
       "severity": "medium",
       "category": "breaking",
@@ -25,14 +33,6 @@
       "title": "伊朗称七项条件获满足即开谈并重开霍尔木兹",
       "posted_at": "2026-12-28T16:44:00+08:00",
       "url": "https://x.com/FirstSquawk/status/2137469665672863840"
-    },
-    {
-      "severity": "medium",
-      "category": "ai",
-      "tag": "对华芯片法",
-      "title": "特朗普将放行限制对华AI芯片法案",
-      "posted_at": "2026-12-28T16:20:00+08:00",
-      "url": "https://x.com/Reuters/status/2137463562989879359"
     }
   ],
   "items": [
