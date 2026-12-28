@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T08:02:38+08:00",
+  "updated_at": "2026-12-28T08:07:10+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：芯片管制法案、美伊美古紧张",
-      "宏观：特朗普抨击美联储、白银年跌39%",
-      "网安：多国银行遭网攻"
+      "地缘：美古紧张、以袭贝鲁特、胡塞袭沙",
+      "宏观：美股期货走低、油价回落",
+      "科技：芯片法案风波、Mistral安全事件"
     ]
   },
   "alerts": [
@@ -37,6 +37,39 @@
   ],
   "items": [
     {
+      "id": "20261228-15",
+      "category": "macro",
+      "tag": "原油",
+      "impact": "bearish",
+      "summary": "布伦特原油跌1%至89.89美元，WTI跌至80.24",
+      "author": "@FirstSquawk",
+      "engagement": "7赞",
+      "posted_at": "2026-12-28T08:04:02+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137338751135404217"
+    },
+    {
+      "id": "20261228-16",
+      "category": "ai",
+      "tag": "Mistral",
+      "impact": "risk",
+      "summary": "Mistral称Vibe沙箱遭未授权访问，数小时内已控制",
+      "author": "@FirstSquawk",
+      "engagement": "4赞",
+      "posted_at": "2026-12-28T07:58:16+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137337298278858801"
+    },
+    {
+      "id": "20261228-17",
+      "category": "geopolitics",
+      "tag": "美古关系",
+      "impact": "neutral",
+      "summary": "美民主党及部分共和党人警告特朗普勿攻打古巴",
+      "author": "@Reuters",
+      "engagement": "41赞",
+      "posted_at": "2026-12-28T07:30:07+08:00",
+      "url": "https://x.com/Reuters/status/2137330214644363701"
+    },
+    {
       "id": "20261228-14",
       "category": "macro",
       "tag": "白银",
@@ -46,17 +79,6 @@
       "engagement": "8赞",
       "posted_at": "2026-12-28T06:00:52+08:00",
       "url": "https://x.com/Cointelegraph/status/2137307754972746219"
-    },
-    {
-      "id": "20261228-13",
-      "category": "geopolitics",
-      "tag": "芯片管制",
-      "impact": "neutral",
-      "summary": "特朗普不签芯片出口管制法案，但允许其成法",
-      "author": "@business",
-      "engagement": "19赞",
-      "posted_at": "2026-12-28T05:48:03+08:00",
-      "url": "https://x.com/business/status/2137304528810643607"
     },
     {
       "id": "20261228-12",
@@ -70,17 +92,6 @@
       "url": "https://x.com/DeItaone/status/2137301633490936271"
     },
     {
-      "id": "20261228-11",
-      "category": "geopolitics",
-      "tag": "美古对峙",
-      "impact": "risk",
-      "summary": "特朗普称古巴在造无人机导弹，称有机会「解放古巴」",
-      "author": "@FirstSquawk",
-      "engagement": "10赞",
-      "posted_at": "2026-12-28T05:04:00+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137293444347576741"
-    },
-    {
       "id": "20261228-10",
       "category": "breaking",
       "tag": "银行网安",
@@ -90,17 +101,6 @@
       "engagement": "21赞",
       "posted_at": "2026-12-28T05:00:52+08:00",
       "url": "https://x.com/Cointelegraph/status/2137292655054778661"
-    },
-    {
-      "id": "20261228-09",
-      "category": "ai",
-      "tag": "AI编程",
-      "impact": "neutral",
-      "summary": "OKX CEO：AI已取代公司99%人工编码",
-      "author": "@Cointelegraph",
-      "engagement": "6赞",
-      "posted_at": "2026-12-28T04:00:55+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137277568747217317"
     },
     {
       "id": "20261228-08",
