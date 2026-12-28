@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T03:21:40+08:00",
+  "updated_at": "2026-12-29T04:05:31+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -12,27 +12,27 @@
   "alerts": [
     {
       "severity": "medium",
+      "category": "macro",
+      "tag": "1月加息",
+      "title": "市场押注美联储1月加息概率升至88%",
+      "posted_at": "2026-12-29T03:17:09+08:00",
+      "url": "https://x.com/KobeissiLetter/status/2137628942278500849"
+    },
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "古巴再袭",
+      "title": "特朗普称对古巴还没完，不排除再次空袭",
+      "posted_at": "2026-12-29T03:15:41+08:00",
+      "url": "https://x.com/Reuters/status/2137628572655435903"
+    },
+    {
+      "severity": "medium",
       "category": "geopolitics",
       "tag": "俄弹入芬",
       "title": "普京承认俄导弹误入芬兰领空",
       "posted_at": "2026-12-29T01:51:03+08:00",
       "url": "https://x.com/FT/status/2137607274772234630"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "油轮遇袭",
-      "title": "霍尔木兹海峡一艘油轮遇袭，一名船员受伤",
-      "posted_at": "2026-12-29T00:51:37+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137592315640516794"
-    },
-    {
-      "severity": "medium",
-      "category": "macro",
-      "tag": "美油破80",
-      "title": "美袭古巴后美油跌破80美元",
-      "posted_at": "2026-12-28T23:31:08+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2137572063263039555"
     }
   ],
   "items": [
