@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T17:04:14+08:00",
+  "updated_at": "2026-12-28T17:09:21+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "伊朗霍尔木兹",
+      "title": "伊朗称七项条件获满足即开谈并重开霍尔木兹",
+      "posted_at": "2026-12-28T16:44:00+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137469665672863840"
+    },
     {
       "severity": "medium",
       "category": "ai",
@@ -25,14 +33,6 @@
       "title": "特朗普发帖称台湾是中国一部分",
       "posted_at": "2026-12-28T15:45:00+08:00",
       "url": "https://x.com/Reuters/status/2137454784017842449"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "美袭古巴",
-      "title": "特朗普称美军对古巴发动精确打击",
-      "posted_at": "2026-12-28T15:25:59+08:00",
-      "url": "https://x.com/Reuters/status/2137449972337709169"
     }
   ],
   "items": [
