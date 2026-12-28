@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T17:09:21+08:00",
+  "updated_at": "2026-12-28T18:11:16+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
     "themes": [
-      "地缘：美袭古巴后称不再打击",
-      "宏观：美元避险走强、油价反弹",
-      "伊朗：七项条件换谈判及开海峡"
+      "地缘：美袭古巴后称古巴愿谈",
+      "宏观：美股期货走低、美元走强",
+      "加密：圣诞黑客事件频发"
     ]
   },
   "alerts": [
@@ -37,6 +37,50 @@
   ],
   "items": [
     {
+      "id": "20261228-45",
+      "category": "geopolitics",
+      "tag": "美袭古巴",
+      "impact": "neutral",
+      "summary": "特朗普称遭美军打击后古巴已准备好谈判",
+      "author": "@DeItaone",
+      "engagement": "279赞",
+      "posted_at": "2026-12-28T17:09:00+08:00",
+      "url": "https://x.com/DeItaone/status/2137475897292947917"
+    },
+    {
+      "id": "20261228-46",
+      "category": "crypto",
+      "tag": "加密安全",
+      "impact": "risk",
+      "summary": "圣诞三天至少13个加密项目遭黑客攻击",
+      "author": "@Cointelegraph",
+      "engagement": "25赞",
+      "posted_at": "2026-12-28T18:01:07+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137489012646387984"
+    },
+    {
+      "id": "20261228-47",
+      "category": "macro",
+      "tag": "美股期货",
+      "impact": "bearish",
+      "summary": "对华AI芯片法案叠加美袭古巴，美股期货走低",
+      "author": "@business",
+      "engagement": "8赞",
+      "posted_at": "2026-12-28T17:51:03+08:00",
+      "url": "https://x.com/business/status/2137486479160950963"
+    },
+    {
+      "id": "20261228-48",
+      "category": "macro",
+      "tag": "原油",
+      "impact": "bearish",
+      "summary": "美伊谈判预期抵消油轮遇袭，布油小幅走低",
+      "author": "@Reuters",
+      "engagement": "17赞",
+      "posted_at": "2026-12-28T17:35:03+08:00",
+      "url": "https://x.com/Reuters/status/2137482452826271790"
+    },
+    {
       "id": "20261228-41",
       "category": "macro",
       "tag": "美元",
@@ -48,17 +92,6 @@
       "url": "https://x.com/business/status/2137470623026741428"
     },
     {
-      "id": "20261228-42",
-      "category": "geopolitics",
-      "tag": "美袭古巴",
-      "impact": "neutral",
-      "summary": "特朗普称美方不打算再次打击古巴",
-      "author": "@DeItaone",
-      "engagement": "177赞",
-      "posted_at": "2026-12-28T16:45:04+08:00",
-      "url": "https://x.com/DeItaone/status/2137469872615350679"
-    },
-    {
       "id": "20261228-43",
       "category": "geopolitics",
       "tag": "霍尔木兹",
@@ -68,17 +101,6 @@
       "engagement": "141赞",
       "posted_at": "2026-12-28T16:44:01+08:00",
       "url": "https://x.com/DeItaone/status/2137469609200714005"
-    },
-    {
-      "id": "20261228-38",
-      "category": "macro",
-      "tag": "原油",
-      "impact": "bullish",
-      "summary": "美原油期货涨1%至每桶81.79美元",
-      "author": "@FirstSquawk",
-      "engagement": "8赞",
-      "posted_at": "2026-12-28T15:52:04+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137456534124925256"
     },
     {
       "id": "20261228-36",
@@ -112,28 +134,6 @@
       "engagement": "4赞",
       "posted_at": "2026-12-28T13:00:00+08:00",
       "url": "https://x.com/Cointelegraph/status/2137413444852670479"
-    },
-    {
-      "id": "20261228-32",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "1.8万枚BTC（约8.7亿美元）链上大额转移",
-      "author": "@whale_alert",
-      "engagement": "25赞",
-      "posted_at": "2026-12-28T12:50:00+08:00",
-      "url": "https://x.com/whale_alert/status/2137410799853248643"
-    },
-    {
-      "id": "20261228-29",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "BTC挖矿难度年内降14.6%，或首现年度下降",
-      "author": "@WuBlockchain",
-      "engagement": "18赞",
-      "posted_at": "2026-12-28T11:07:00+08:00",
-      "url": "https://x.com/WuBlockchain/status/2137385013843014122"
     },
     {
       "id": "20261228-44",
