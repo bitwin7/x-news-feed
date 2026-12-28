@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T04:05:31+08:00",
+  "updated_at": "2026-12-29T06:03:32+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "high",
+      "category": "geopolitics",
+      "tag": "油轮再袭",
+      "title": "霍尔木兹海峡又一油轮遭不明弹药击中",
+      "posted_at": "2026-12-29T05:36:41+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137664054391132571"
+    },
     {
       "severity": "medium",
       "category": "macro",
@@ -25,14 +33,6 @@
       "title": "特朗普称对古巴还没完，不排除再次空袭",
       "posted_at": "2026-12-29T03:15:41+08:00",
       "url": "https://x.com/Reuters/status/2137628572655435903"
-    },
-    {
-      "severity": "medium",
-      "category": "geopolitics",
-      "tag": "俄弹入芬",
-      "title": "普京承认俄导弹误入芬兰领空",
-      "posted_at": "2026-12-29T01:51:03+08:00",
-      "url": "https://x.com/FT/status/2137607274772234630"
     }
   ],
   "items": [
