@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T12:09:30+08:00",
+  "updated_at": "2026-12-28T13:02:59+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
     "themes": [
-      "地缘：美伊谈判、阿曼油轮遇袭",
-      "宏观：特朗普抨击美联储、金价跌",
-      "科技：对华芯片法案将生效"
+      "地缘：美伊谈判、俄袭敖德萨港",
+      "宏观：特朗普抨击美联储、欧元疲弱",
+      "风险：多地银行遭网攻"
     ]
   },
   "alerts": [
@@ -36,6 +36,50 @@
     }
   ],
   "items": [
+    {
+      "id": "20261228-33",
+      "category": "geopolitics",
+      "tag": "俄乌",
+      "impact": "neutral",
+      "summary": "俄军称打击敖德萨货船及伊兹梅尔港",
+      "author": "@FirstSquawk",
+      "engagement": "1赞",
+      "posted_at": "2026-12-28T13:02:00+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137413772277117252"
+    },
+    {
+      "id": "20261228-31",
+      "category": "breaking",
+      "tag": "银行网安",
+      "impact": "risk",
+      "summary": "塞浦路斯银行疑遭网攻，网银暂停服务",
+      "author": "@Cointelegraph",
+      "engagement": "4赞",
+      "posted_at": "2026-12-28T13:00:00+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137413444852670479"
+    },
+    {
+      "id": "20261228-32",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "1.8万枚BTC（约8.7亿美元）链上大额转移",
+      "author": "@whale_alert",
+      "engagement": "25赞",
+      "posted_at": "2026-12-28T12:50:00+08:00",
+      "url": "https://x.com/whale_alert/status/2137410799853248643"
+    },
+    {
+      "id": "20261228-30",
+      "category": "macro",
+      "tag": "欧元",
+      "impact": "bearish",
+      "summary": "欧元或录2015年来最差年度，日元防干预",
+      "author": "@Reuters",
+      "engagement": "11赞",
+      "posted_at": "2026-12-28T12:30:00+08:00",
+      "url": "https://x.com/Reuters/status/2137405738494390479"
+    },
     {
       "id": "20261228-28",
       "category": "crypto",
@@ -81,17 +125,6 @@
       "url": "https://x.com/Reuters/status/2137372987326071003"
     },
     {
-      "id": "20261228-23",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "bullish",
-      "summary": "Metaplanet两天增持7832枚BTC",
-      "author": "@lookonchain",
-      "engagement": "36赞",
-      "posted_at": "2026-12-28T09:32:00+08:00",
-      "url": "https://x.com/lookonchain/status/2137361117433442538"
-    },
-    {
       "id": "20261228-21",
       "category": "ai",
       "tag": "芯片管制",
@@ -112,39 +145,6 @@
       "engagement": "127赞",
       "posted_at": "2026-12-28T09:00:00+08:00",
       "url": "https://x.com/Cointelegraph/status/2137353050360623449"
-    },
-    {
-      "id": "20261228-18",
-      "category": "macro",
-      "tag": "美股期货",
-      "impact": "bearish",
-      "summary": "芯片管制担忧拖累亚股与美股期货走低",
-      "author": "@FirstSquawk",
-      "engagement": "26赞",
-      "posted_at": "2026-12-28T08:34:00+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137346375453196704"
-    },
-    {
-      "id": "20261228-15",
-      "category": "macro",
-      "tag": "原油",
-      "impact": "bearish",
-      "summary": "布伦特原油跌1%至89.89美元，WTI跌至80.24",
-      "author": "@FirstSquawk",
-      "engagement": "7赞",
-      "posted_at": "2026-12-28T08:04:02+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137338751135404217"
-    },
-    {
-      "id": "20261228-17",
-      "category": "geopolitics",
-      "tag": "美古关系",
-      "impact": "neutral",
-      "summary": "美民主党及部分共和党人警告特朗普勿攻打古巴",
-      "author": "@Reuters",
-      "engagement": "41赞",
-      "posted_at": "2026-12-28T07:30:07+08:00",
-      "url": "https://x.com/Reuters/status/2137330214644363701"
     }
   ]
 }
