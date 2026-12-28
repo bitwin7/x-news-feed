@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T11:15:00+08:00",
+  "updated_at": "2026-12-28T12:09:30+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -37,6 +37,28 @@
   ],
   "items": [
     {
+      "id": "20261228-28",
+      "category": "crypto",
+      "tag": "ETH",
+      "impact": "bullish",
+      "summary": "曾暴跌中抛售ETH的巨鲸以1640美元回购1.1万枚",
+      "author": "@lookonchain",
+      "engagement": "66赞",
+      "posted_at": "2026-12-28T11:21:00+08:00",
+      "url": "https://x.com/lookonchain/status/2137388362080432160"
+    },
+    {
+      "id": "20261228-29",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "neutral",
+      "summary": "BTC挖矿难度年内降14.6%，或首现年度下降",
+      "author": "@WuBlockchain",
+      "engagement": "18赞",
+      "posted_at": "2026-12-28T11:07:00+08:00",
+      "url": "https://x.com/WuBlockchain/status/2137385013843014122"
+    },
+    {
       "id": "20261228-26",
       "category": "macro",
       "tag": "美联储",
@@ -46,17 +68,6 @@
       "engagement": "705赞",
       "posted_at": "2026-12-28T10:36:00+08:00",
       "url": "https://x.com/WatcherGuru/status/2137377112197644295"
-    },
-    {
-      "id": "20261228-25",
-      "category": "macro",
-      "tag": "黄金",
-      "impact": "bearish",
-      "summary": "现货黄金跌近1%至3604美元/盎司",
-      "author": "@FirstSquawk",
-      "engagement": "30赞",
-      "posted_at": "2026-12-28T10:33:00+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137376462797975759"
     },
     {
       "id": "20261228-27",
@@ -134,17 +145,6 @@
       "engagement": "41赞",
       "posted_at": "2026-12-28T07:30:07+08:00",
       "url": "https://x.com/Reuters/status/2137330214644363701"
-    },
-    {
-      "id": "20261228-01",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "neutral",
-      "summary": "BTC本月第三次冲击5万美元未能站稳",
-      "author": "@Cointelegraph",
-      "engagement": "38赞",
-      "posted_at": "2026-12-28T00:01:03+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137217205011988502"
     }
   ]
 }
