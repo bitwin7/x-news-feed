@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T14:13:00+08:00",
+  "updated_at": "2026-12-28T14:44:00+08:00",
   "pulse": {
     "risk_tone": "偏谨慎",
     "risk_level": "cautious",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "breaking",
+      "tag": "三星遭入侵",
+      "title": "议员称黑客经供应商入侵三星电子系统",
+      "posted_at": "2026-12-28T14:40:06+08:00",
+      "url": "https://x.com/Reuters/status/2137438425112326609"
+    },
     {
       "severity": "medium",
       "category": "ai",
@@ -25,14 +33,6 @@
       "title": "Mt.Gox一小时内转移34358枚BTC",
       "posted_at": "2026-12-28T13:20:25+08:00",
       "url": "https://x.com/lookonchain/status/2137418372161946020"
-    },
-    {
-      "severity": "medium",
-      "category": "ai",
-      "tag": "OpenAI营收",
-      "title": "FT：OpenAI四季度营收增长未达目标",
-      "posted_at": "2026-12-28T13:04:25+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137414343428022648"
     }
   ],
   "items": [
