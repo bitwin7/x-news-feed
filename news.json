@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T01:12:53+08:00",
+  "updated_at": "2026-12-29T02:02:26+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -10,6 +10,14 @@
     ]
   },
   "alerts": [
+    {
+      "severity": "medium",
+      "category": "geopolitics",
+      "tag": "俄弹入芬",
+      "title": "普京承认俄导弹误入芬兰领空",
+      "posted_at": "2026-12-29T01:51:03+08:00",
+      "url": "https://x.com/FT/status/2137607274772234630"
+    },
     {
       "severity": "high",
       "category": "geopolitics",
@@ -25,14 +33,6 @@
       "title": "美袭古巴后美油跌破80美元",
       "posted_at": "2026-12-28T23:31:08+08:00",
       "url": "https://x.com/KobeissiLetter/status/2137572063263039555"
-    },
-    {
-      "severity": "high",
-      "category": "geopolitics",
-      "tag": "古巴断交",
-      "title": "古巴宣布与美国断绝外交关系",
-      "posted_at": "2026-12-28T22:05:59+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137550634077577380"
     }
   ],
   "items": [
