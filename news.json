@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-29T06:03:32+08:00",
+  "updated_at": "2026-12-29T06:26:03+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
     "themes": [
-      "台海：特朗普称攻台不可避免",
+      "古巴：美军空袭军用船厂",
       "利率：1月加息预期升至88%",
-      "古巴：美称或再发动打击"
+      "台海：特朗普称攻台不可避免"
     ]
   },
   "alerts": [
@@ -37,6 +37,39 @@
   ],
   "items": [
     {
+      "id": "20261229-12",
+      "category": "geopolitics",
+      "tag": "美袭古巴",
+      "impact": "risk",
+      "summary": "美军空袭古巴军用船厂，称摧毁其导弹无人机项目",
+      "author": "@AP",
+      "engagement": "80赞",
+      "posted_at": "2026-12-29T05:40:36+08:00",
+      "url": "https://x.com/AP/status/2137665040534650974"
+    },
+    {
+      "id": "20261229-13",
+      "category": "macro",
+      "tag": "黄金",
+      "impact": "bearish",
+      "summary": "美元走强，现货黄金一度跌1.6%至3581美元",
+      "author": "@FirstSquawk",
+      "engagement": "44赞",
+      "posted_at": "2026-12-29T04:44:20+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137650883152466305"
+    },
+    {
+      "id": "20261229-14",
+      "category": "crypto",
+      "tag": "BTC",
+      "impact": "bearish",
+      "summary": "Mt.Gox休眠钱包转出约16.6亿美元比特币",
+      "author": "@CoinDesk",
+      "engagement": "28赞",
+      "posted_at": "2026-12-29T04:19:00+08:00",
+      "url": "https://x.com/CoinDesk/status/2137644505385877889"
+    },
+    {
       "id": "20261229-09",
       "category": "macro",
       "tag": "美联储",
@@ -48,17 +81,6 @@
       "url": "https://x.com/KobeissiLetter/status/2137628942278500849"
     },
     {
-      "id": "20261229-08",
-      "category": "geopolitics",
-      "tag": "美袭古巴",
-      "impact": "neutral",
-      "summary": "特朗普称对古巴尚未结束，暗示或再发动打击",
-      "author": "@Reuters",
-      "engagement": "10赞",
-      "posted_at": "2026-12-29T03:15:41+08:00",
-      "url": "https://x.com/Reuters/status/2137628572655435903"
-    },
-    {
       "id": "20261229-07",
       "category": "geopolitics",
       "tag": "台海",
@@ -68,17 +90,6 @@
       "engagement": "15赞",
       "posted_at": "2026-12-29T03:06:02+08:00",
       "url": "https://x.com/WSJ/status/2137626142534160704"
-    },
-    {
-      "id": "20261229-11",
-      "category": "macro",
-      "tag": "美债",
-      "impact": "neutral",
-      "summary": "美5年期国债拍卖得标4.888%，连续14个月尾部",
-      "author": "@FirstSquawk",
-      "engagement": "3赞",
-      "posted_at": "2026-12-29T02:16:48+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137613754653426141"
     },
     {
       "id": "20261229-10",
@@ -134,17 +145,6 @@
       "engagement": "41赞",
       "posted_at": "2026-12-28T21:38:59+08:00",
       "url": "https://x.com/lookonchain/status/2137543839288308008"
-    },
-    {
-      "id": "20261228-58",
-      "category": "crypto",
-      "tag": "BTC",
-      "impact": "bearish",
-      "summary": "美袭古巴后比特币跌幅扩大，跌破5万美元",
-      "author": "@FirstSquawk",
-      "engagement": "16赞",
-      "posted_at": "2026-12-28T20:54:46+08:00",
-      "url": "https://x.com/FirstSquawk/status/2137532713326575678"
     }
   ]
 }
