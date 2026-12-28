@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-28T18:11:16+08:00",
+  "updated_at": "2026-12-28T19:11:11+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
     "themes": [
-      "地缘：美袭古巴后称古巴愿谈",
-      "宏观：美股期货走低、美元走强",
-      "加密：圣诞黑客事件频发"
+      "地缘：古巴谴责美方袭击",
+      "宏观：美元坚挺压制金价",
+      "安全：网攻与加密黑客频发"
     ]
   },
   "alerts": [
@@ -37,6 +37,17 @@
   ],
   "items": [
     {
+      "id": "20261228-49",
+      "category": "geopolitics",
+      "tag": "美袭古巴",
+      "impact": "neutral",
+      "summary": "古巴外交部：美方袭击毫无理由，属侵略行径",
+      "author": "@DeItaone",
+      "engagement": "272赞",
+      "posted_at": "2026-12-28T18:28:42+08:00",
+      "url": "https://x.com/DeItaone/status/2137495954433421520"
+    },
+    {
       "id": "20261228-45",
       "category": "geopolitics",
       "tag": "美袭古巴",
@@ -48,15 +59,48 @@
       "url": "https://x.com/DeItaone/status/2137475897292947917"
     },
     {
-      "id": "20261228-46",
-      "category": "crypto",
-      "tag": "加密安全",
-      "impact": "risk",
-      "summary": "圣诞三天至少13个加密项目遭黑客攻击",
-      "author": "@Cointelegraph",
-      "engagement": "25赞",
-      "posted_at": "2026-12-28T18:01:07+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137489012646387984"
+      "id": "20261228-50",
+      "category": "ai",
+      "tag": "NVDA",
+      "impact": "neutral",
+      "summary": "英伟达重组AI芯片系统级测试团队",
+      "author": "@DeItaone",
+      "engagement": "146赞",
+      "posted_at": "2026-12-28T18:18:14+08:00",
+      "url": "https://x.com/DeItaone/status/2137493316925038925"
+    },
+    {
+      "id": "20261228-35",
+      "category": "ai",
+      "tag": "中国AI立法",
+      "impact": "neutral",
+      "summary": "中国AI法草案提交全国人大常委会首次审议",
+      "author": "@Reuters",
+      "engagement": "5赞",
+      "posted_at": "2026-12-28T13:50:06+08:00",
+      "url": "https://x.com/Reuters/status/2137425841504043174"
+    },
+    {
+      "id": "20261228-51",
+      "category": "macro",
+      "tag": "美股",
+      "impact": "bullish",
+      "summary": "美股基金单周流入344.5亿美元，五周最大",
+      "author": "@DeItaone",
+      "engagement": "89赞",
+      "posted_at": "2026-12-28T18:15:54+08:00",
+      "url": "https://x.com/DeItaone/status/2137492729361834412"
+    },
+    {
+      "id": "20261228-52",
+      "category": "macro",
+      "tag": "黄金",
+      "impact": "bearish",
+      "summary": "美元坚挺叠加加息押注，金价继续承压",
+      "author": "@Reuters",
+      "engagement": "29赞",
+      "posted_at": "2026-12-28T18:35:03+08:00",
+      "url": "https://x.com/Reuters/status/2137497552119328818"
     },
     {
       "id": "20261228-47",
@@ -81,70 +125,26 @@
       "url": "https://x.com/Reuters/status/2137482452826271790"
     },
     {
-      "id": "20261228-41",
-      "category": "macro",
-      "tag": "美元",
-      "impact": "bullish",
-      "summary": "美袭古巴引发避险，美元兑主要货币走强",
-      "author": "@business",
-      "engagement": "7赞",
-      "posted_at": "2026-12-28T16:48:03+08:00",
-      "url": "https://x.com/business/status/2137470623026741428"
-    },
-    {
-      "id": "20261228-43",
-      "category": "geopolitics",
-      "tag": "霍尔木兹",
-      "impact": "neutral",
-      "summary": "伊朗：七项条件满足则开谈并重开霍尔木兹",
-      "author": "@DeItaone",
-      "engagement": "141赞",
-      "posted_at": "2026-12-28T16:44:01+08:00",
-      "url": "https://x.com/DeItaone/status/2137469609200714005"
-    },
-    {
-      "id": "20261228-36",
-      "category": "macro",
-      "tag": "黄金",
-      "impact": "bearish",
-      "summary": "联储加息押注与美元走强，金价跌1%",
-      "author": "@Reuters",
-      "engagement": "24赞",
-      "posted_at": "2026-12-28T14:30:16+08:00",
-      "url": "https://x.com/Reuters/status/2137435950934356126"
-    },
-    {
-      "id": "20261228-35",
-      "category": "ai",
-      "tag": "中国AI立法",
-      "impact": "neutral",
-      "summary": "中国AI法草案提交全国人大常委会首次审议",
-      "author": "@Reuters",
-      "engagement": "5赞",
-      "posted_at": "2026-12-28T13:50:06+08:00",
-      "url": "https://x.com/Reuters/status/2137425841504043174"
-    },
-    {
-      "id": "20261228-31",
-      "category": "breaking",
-      "tag": "银行网安",
+      "id": "20261228-46",
+      "category": "crypto",
+      "tag": "加密安全",
       "impact": "risk",
-      "summary": "塞浦路斯银行疑遭网攻，网银暂停服务",
+      "summary": "圣诞三天至少13个加密项目遭黑客攻击",
       "author": "@Cointelegraph",
-      "engagement": "4赞",
-      "posted_at": "2026-12-28T13:00:00+08:00",
-      "url": "https://x.com/Cointelegraph/status/2137413444852670479"
+      "engagement": "25赞",
+      "posted_at": "2026-12-28T18:01:07+08:00",
+      "url": "https://x.com/Cointelegraph/status/2137489012646387984"
     },
     {
-      "id": "20261228-44",
-      "category": "ai",
-      "tag": "OpenAI",
-      "impact": "neutral",
-      "summary": "ChatGPT被曝开发内置Spotify音乐播放器",
-      "author": "@testingcatalog",
-      "engagement": "366赞",
-      "posted_at": "2026-12-28T07:04:37+08:00",
-      "url": "https://x.com/testingcatalog/status/2137323797128569327"
+      "id": "20261228-53",
+      "category": "breaking",
+      "tag": "三星",
+      "impact": "risk",
+      "summary": "议员称黑客经供应商入侵三星电子系统",
+      "author": "@Reuters",
+      "engagement": "20赞",
+      "posted_at": "2026-12-28T18:45:04+08:00",
+      "url": "https://x.com/Reuters/status/2137500073034502624"
     }
   ]
 }
