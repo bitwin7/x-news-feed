@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T06:26:03+08:00",
+  "updated_at": "2026-12-29T08:08:00+08:00",
   "pulse": {
     "risk_tone": "避险升温",
     "risk_level": "risk_off",
@@ -13,18 +13,18 @@
     {
       "severity": "high",
       "category": "geopolitics",
+      "tag": "霍峡排雷",
+      "title": "美军摧毁疑在霍尔木兹布雷的伊朗海上无人机",
+      "posted_at": "2026-12-29T07:33:37+08:00",
+      "url": "https://x.com/FirstSquawk/status/2137693484245213675"
+    },
+    {
+      "severity": "high",
+      "category": "geopolitics",
       "tag": "油轮再袭",
       "title": "霍尔木兹海峡又一油轮遭不明弹药击中",
       "posted_at": "2026-12-29T05:36:41+08:00",
       "url": "https://x.com/FirstSquawk/status/2137664054391132571"
-    },
-    {
-      "severity": "medium",
-      "category": "macro",
-      "tag": "1月加息",
-      "title": "市场押注美联储1月加息概率升至88%",
-      "posted_at": "2026-12-29T03:17:09+08:00",
-      "url": "https://x.com/KobeissiLetter/status/2137628942278500849"
     },
     {
       "severity": "high",
